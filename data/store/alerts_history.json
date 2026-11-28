@@ -1,5 +1,22 @@
 [
  {
+  "id": "8f4d5740c1cf",
+  "indicator": "cp-mar_rojo",
+  "name": "Punto crítico logístico",
+  "group": "logistica",
+  "date": "2026-11-28",
+  "rule": "evento_riesgo",
+  "severity": "alto",
+  "title": "Mar Rojo / Bab el-Mandeb: 3 titular(es) en las últimas horas",
+  "evidence": "Titular principal: “Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh” (jpost.com). Señal de prensa: confirmar con la autoridad o naviera.",
+  "action": "Consultar con navieras/agentes el impacto en tiempos de tránsito",
+  "source": "jpost.com",
+  "url": "http://www.jpost.com/middle-east/article-916404",
+  "frequency": "evento",
+  "official": false,
+  "first_seen": "2026-11-28T17:42:55-06:00"
+ },
+ {
   "id": "097234c688e0",
   "indicator": "cp-mar_rojo",
   "name": "Punto crítico logístico",
