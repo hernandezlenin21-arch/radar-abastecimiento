@@ -1,7 +1,7 @@
 {
  "nhc": {
   "ok": true,
-  "at": "2026-11-29T01:33:24-06:00",
+  "at": "2026-11-29T11:54:53-06:00",
   "data": {
    "storms": [],
    "url": "https://www.nhc.noaa.gov/"
@@ -9,7 +9,7 @@
  },
  "enso": {
   "ok": true,
-  "at": "2026-11-29T01:33:24-06:00",
+  "at": "2026-11-29T11:54:53-06:00",
   "data": {
    "status": "El Ni&ntilde;o Advisory &nbsp;",
    "synopsis_en": "&nbsp; El Ni&ntilde;o continues to strengthen, with a strong-to-very strong El Ni&ntilde;o likely through January-March 2027 (remaining greater than a 79&#37; chance).",
@@ -18,169 +18,945 @@
  },
  "news": {
   "ok": true,
-  "at": "2026-11-29T01:33:24-06:00",
+  "at": "2026-11-29T11:54:53-06:00",
   "data": {
    "raw": {
-    "commodities_agricolas": [
+    "energia": [
      {
-      "title": "Milestones in Communication & Women Suffrage | November 29",
-      "url": "https://www.wkar.org/podcast/michigan-minute/2026-11-29/milestones-in-communication-womens-suffrage-november-29",
-      "domain": "wkar.org",
+      "title": "Used BMW 4 Series Gran Coupe ( Mk2 , 2021 - date ) buyers guide : classy and fun",
+      "url": "https://www.autoexpress.co.uk/bmw/4-series/371025/used-bmw-4-series-gran-coupe-mk2-2021-date-buyers-guide-classy-and-fun",
+      "domain": "autoexpress.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T16:45:00+00:00"
+     },
+     {
+      "title": "SocGen says stocks wont see a sustained rally until March , and shares 2 smart trades to make in the meantime",
+      "url": "https://www.aol.com/articles/socgen-says-stocks-won-t-151001000.html",
+      "domain": "aol.com",
       "country": "United States",
+      "published": "2026-11-29T16:45:00+00:00"
+     },
+     {
+      "title": "Zelensky Backs Front - Line Ceasefire as 542 Drones Target Moscow",
+      "url": "https://www.hngn.com/articles/273991/20261129/zelensky-backs-front-line-ceasefire-542-drones-target-moscow.htm",
+      "domain": "hngn.com",
+      "country": "United States",
+      "published": "2026-11-29T16:45:00+00:00"
+     },
+     {
+      "title": "Opec+ set to keep oil output unchanged as Iran war , capacity rifts persist",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
+      "domain": "freemalaysiatoday.com",
+      "country": "Malaysia",
+      "published": "2026-11-29T16:45:00+00:00"
+     },
+     {
+      "title": "Houthis Threaten Saudi Ports as Coalition Mobilizes Countermeasures - Jowhar News Leader",
+      "url": "https://jowhar.com/houthis-threaten-saudi-ports-as-coalition-mobilizes-countermeasures/",
+      "domain": "jowhar.com",
+      "country": "Somalia",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "10 Energy Stocks Jim Cramer Likes - Insider Monkey",
+      "url": "https://www.insidermonkey.com/news/10-energy-stocks-jim-cramer-likes-1871491/",
+      "domain": "insidermonkey.com",
+      "country": "United States",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Letters to Editor - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/letters/letters-to-editor/article71758068.ece",
+      "domain": "thehindubusinessline.com",
+      "country": "India",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Steady demand trends seen by FMCG players in H1 , inflationary pressures , weak monsoon remain a risk : Analysts",
+      "url": "https://www.thehindubusinessline.com/companies/steady-demand-trends-seen-by-fmcg-players-in-h1-inflationary-pressures-weak-monsoon-remain-a-risk-analysts/article71758095.ece",
+      "domain": "thehindubusinessline.com",
+      "country": "India",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "World : OPEC+ braces for difficult 2027 oil output talks",
+      "url": "https://www.newvision.co.ug/category/world/opec-braces-for-difficult-2027-oil-output-tal-NV_245026_112026",
+      "domain": "newvision.co.ug",
+      "country": "Uganda",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "10 Safest Stocks to Buy for 2027 According to Bill Gate Portfolio",
+      "url": "https://www.insidermonkey.com/news/10-safest-stocks-to-buy-for-2027-according-to-bill-gates-portfolio-1871205/",
+      "domain": "insidermonkey.com",
+      "country": "United States",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Gas prices , taxes hurt Blythe and California border gas stations",
+      "url": "https://www.latimes.com/california/newsletter/2026-11-29/gas-prices-taxes-are-hurting-blythe-and-california-border-gas-stations",
+      "domain": "latimes.com",
+      "country": "United States",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Why SocGen Says Stocks Wont See a Sustained Rally Until March",
+      "url": "https://www.businessinsider.com/stock-market-rally-fed-rate-hikes-inflation-sp500-outlook-socgen-2026-11",
+      "domain": "businessinsider.com",
+      "country": "United States",
+      "published": "2026-11-29T16:15:00+00:00"
+     },
+     {
+      "title": "Opinion | Insurers are abandoning homeowners while backing fossil fuels",
+      "url": "https://www.times-standard.com/2026/11/29/opinion-insurers-are-abandoning-homeowners-while-backing-fossil-fuels/",
+      "domain": "times-standard.com",
+      "country": "United States",
+      "published": "2026-11-29T16:15:00+00:00"
+     },
+     {
+      "title": "OPEC+ set to keep oil output unchanged as Iran war , capacity rifts persist",
+      "url": "https://arynews.tv/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
+      "domain": "arynews.tv",
+      "country": "Pakistan",
+      "published": "2026-11-29T15:30:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.southwalesguardian.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "southwalesguardian.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T15:15:00+00:00"
+     },
+     {
+      "title": "Roundup : Zimbabwe EV market poised to grow amid price concerns",
+      "url": "http://www.zimbabwestar.com/news/279473001/roundup-zimbabwe-ev-market-poised-to-grow-amid-price-concerns",
+      "domain": "zimbabwestar.com",
+      "country": "Zimbabwe",
+      "published": "2026-11-29T15:15:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.rhyljournal.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "rhyljournal.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T15:15:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.bridgwatermercury.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "bridgwatermercury.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T15:15:00+00:00"
+     },
+     {
+      "title": "Iran is going broke , but the regime wont budge",
+      "url": "https://www.ynetnews.com/opinions-analysis/article/sy4bthkkql",
+      "domain": "ynetnews.com",
+      "country": "Israel",
+      "published": "2026-11-29T15:15:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.freepressseries.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "freepressseries.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.kidderminstershuttle.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "kidderminstershuttle.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.darlingtonandstocktontimes.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "darlingtonandstocktontimes.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.ipswichstar.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "ipswichstar.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Zimbabwe EV market poised to grow amid price concerns - Xinhua",
+      "url": "https://english.news.cn/africa/20261129/7c703ec85cec4644a9f207146da7bb2d/c.html",
+      "domain": "english.news.cn",
+      "country": "",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.andoveradvertiser.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "andoveradvertiser.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.eadt.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "eadt.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Iran says Strait of Hormuz to remain closed until  enemy",
+      "url": "https://www.pakistantoday.com.pk/2026/11/29/iran-says-strait-of-hormuz-to-remain-closed-until-enemy-recognises-strength-unity-of-iranian-nation",
+      "domain": "pakistantoday.com.pk",
+      "country": "Pakistan",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Saudi - led coalition strikes Houthi targets amid threats to ports",
+      "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+      "domain": "cnbc.com",
+      "country": "United States",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "What is it like to be a Christmas tree farmer on Delmarva ?",
+      "url": "https://www.wdel.com/news/what-is-it-like-to-be-a-christmas-tree-farmer-on-delmarva/article_18148644-15de-5041-a76c-68fe8fa493f3.html",
+      "domain": "wdel.com",
+      "country": "United States",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Zimbabwe EV market poised to grow amid price concerns - Xinhua",
+      "url": "https://english.news.cn/20261129/62bf16e4b1df4756a6a0305f15184888/c.html",
+      "domain": "english.news.cn",
+      "country": "",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "OPEC+ set to keep oil output unchanged as Iran war persists",
+      "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
+      "domain": "cnbc.com",
+      "country": "United States",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.gazette-news.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "gazette-news.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Iran war to keep OPEC+ oil output unchanged",
+      "url": "https://www.crookwellgazette.com.au/story/9400189/iran-war-to-keep-opec-oil-output-unchanged/",
+      "domain": "crookwellgazette.com.au",
+      "country": "Australia",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.newsshopper.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "newsshopper.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.countypress.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "countypress.co.uk",
+      "country": "",
+      "published": "2026-11-29T14:30:00+00:00"
+     },
+     {
+      "title": "Woodside to require over 12 % IRR on growth projects even at low prices",
+      "url": "https://www.trend.az/world/4251805.html",
+      "domain": "trend.az",
+      "country": "Azerbaijan",
+      "published": "2026-11-29T14:30:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.bicesteradvertiser.net/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "bicesteradvertiser.net",
+      "country": "United Kingdom",
+      "published": "2026-11-29T14:30:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.wimbledonguardian.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "wimbledonguardian.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T14:30:00+00:00"
+     },
+     {
+      "title": "BEL proposes 1 . 5 - cent rate increase | Amandala Newspaper",
+      "url": "https://amandala.com.bz/news/bel-proposes-1-5-cent-rate-increase/",
+      "domain": "amandala.com.bz",
+      "country": "Belize",
+      "published": "2026-11-29T14:30:00+00:00"
+     },
+     {
+      "title": "Opec+ to keep oil production quotas unchanged in early 2027 , say delegates",
+      "url": "https://www.business-standard.com/world-news/opec-to-keep-oil-production-quotas-unchanged-in-early-2027-say-delegates-126112900386_1.html",
+      "domain": "business-standard.com",
+      "country": "India",
+      "published": "2026-11-29T14:30:00+00:00"
+     }
+    ],
+    "comercio_internacional": [
+     {
+      "title": "Colorado Republican hangs on in the House in a rare GOP bright spot",
+      "url": "https://www.wsbradio.com/news/politics/this-colorado/WA4Q3HWCYIY6LHOJAE25AT3A6Q/",
+      "domain": "wsbradio.com",
+      "country": "United States",
+      "published": "2026-11-29T16:45:00+00:00"
+     },
+     {
+      "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
+      "url": "http://www.sitkasentinel.com/stories/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job,189660",
+      "domain": "sitkasentinel.com",
+      "country": "United States",
+      "published": "2026-11-29T16:45:00+00:00"
+     },
+     {
+      "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
+      "url": "https://www.stcatharinesstandard.ca/news/world/united-states/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job/article_090e0b35-51e0-521d-b68b-479737700a78.html",
+      "domain": "stcatharinesstandard.ca",
+      "country": "Canada",
+      "published": "2026-11-29T16:45:00+00:00"
+     },
+     {
+      "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
+      "url": "http://www.rockymounttelegram.com/news/national/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved/article_612e56f2-daf3-5cca-94d6-f99067933e74.html",
+      "domain": "rockymounttelegram.com",
+      "country": "United States",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Social Security Trump Bump - Driven 2027 COLA Is Historically High , but It Comes With Unintended Consequences",
+      "url": "https://www.fool.com/retirement/2026/11/29/social-security-trump-bump-driven-2027-cola-historically-high-comes-with-unintended-consequences/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "country": "United States",
+      "published": "2026-11-29T15:30:00+00:00"
+     },
+     {
+      "title": "Trump tariff war escalates as China , EU and allies push back – NaturalNews . com",
+      "url": "https://www.naturalnews.com/2026-11-29-tariff-war-escalates-china-eu-allies-push-back.html",
+      "domain": "naturalnews.com",
+      "country": "United States",
+      "published": "2026-11-29T15:15:00+00:00"
+     },
+     {
+      "title": "Analysts expect capital markets softness in bank earnings ; outlooks in focus",
+      "url": "https://www.stcatharinesstandard.ca/business/analysts-expect-capital-markets-softness-in-bank-earnings-outlooks-in-focus/article_17e15367-c100-536b-a5c5-20c7f57979d3.html",
+      "domain": "stcatharinesstandard.ca",
+      "country": "Canada",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "As Trump , Xi and Putin met , India was more than a spectator",
+      "url": "http://www.russiaherald.com/news/279472667/as-trump-xi-and-putin-met-india-was-more-than-a-spectator",
+      "domain": "russiaherald.com",
+      "country": "Russia",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
+      "url": "http://www.hngnews.com/nation_world/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved/article_18623267-7432-5463-b68e-1d43a65e3a71.html",
+      "domain": "hngnews.com",
+      "country": "United States",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Analysts expect capital markets softness in bank earnings ; outlooks in focus",
+      "url": "https://www.niagarafallsreview.ca/business/analysts-expect-capital-markets-softness-in-bank-earnings-outlooks-in-focus/article_83e0e894-d7c4-5378-a6e9-eda5a0c1aae6.html",
+      "domain": "niagarafallsreview.ca",
+      "country": "Canada",
+      "published": "2026-11-29T14:30:00+00:00"
+     },
+     {
+      "title": "Niagara Falls Review top stories of the week",
+      "url": "https://www.niagarafallsreview.ca/news/niagara-region/niagara-falls-top-headlines-112926/article_58724587-7691-5426-8f4b-a8804f90f3ac.html",
+      "domain": "niagarafallsreview.ca",
+      "country": "Canada",
+      "published": "2026-11-29T14:30:00+00:00"
+     },
+     {
+      "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
+      "url": "https://www.wral.com/news/ap/dad8e-this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job/",
+      "domain": "wral.com",
+      "country": "United States",
+      "published": "2026-11-29T14:30:00+00:00"
+     },
+     {
+      "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
+      "url": "https://www.niagarafallsreview.ca/news/world/united-states/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job/article_03b0bf45-f9cc-50dd-a76a-86bcaea292f9.html",
+      "domain": "niagarafallsreview.ca",
+      "country": "Canada",
+      "published": "2026-11-29T14:30:00+00:00"
+     },
+     {
+      "title": "Economic boost of united kingdom - EU reset may be half the figure forecast , Deutsche Bank says",
+      "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+      "domain": "theguardian.com",
+      "country": "United Kingdom",
+      "published": "2026-11-29T14:15:00+00:00"
+     },
+     {
+      "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
+      "url": "https://mymotherlode.com/news/national/general-election/11349659/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job.html",
+      "domain": "mymotherlode.com",
+      "country": "United States",
+      "published": "2026-11-29T14:15:00+00:00"
+     },
+     {
+      "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job – Winnipeg Free Press",
+      "url": "https://www.winnipegfreepress.com/world/2026/11/29/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job",
+      "domain": "winnipegfreepress.com",
+      "country": "Canada",
+      "published": "2026-11-29T14:15:00+00:00"
+     },
+     {
+      "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
+      "url": "https://www.idahostatejournal.com/news/national/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved/article_6a709574-801d-5da8-8c09-27addd4055d3.html",
+      "domain": "idahostatejournal.com",
+      "country": "United States",
+      "published": "2026-11-29T14:15:00+00:00"
+     },
+     {
+      "title": "US jobs data , OPEC+ and BoJ outlook to take centre stage next week ahead of Fed meeting",
+      "url": "https://www.moneycontrol.com/news/opinion/us-jobs-data-opec-and-boj-outlook-to-take-centre-stage-next-week-ahead-of-fed-meeting-14091240.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-11-29T13:45:00+00:00"
+     },
+     {
+      "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
+      "url": "http://www.thegazette.com/news/national/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved/article_65a65772-7b03-5436-815c-1c54d9a7a42d.html",
+      "domain": "thegazette.com",
+      "country": "United States",
+      "published": "2026-11-29T13:45:00+00:00"
+     },
+     {
+      "title": "As Trump , Xi and Putin met , India was more than a spectator",
+      "url": "http://www.indiagazette.com/news/279472667/as-trump-xi-and-putin-met-india-was-more-than-a-spectator",
+      "domain": "indiagazette.com",
+      "country": "India",
+      "published": "2026-11-29T13:45:00+00:00"
+     },
+     {
+      "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
+      "url": "https://www.clickondetroit.com/news/politics/2026/11/29/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job/",
+      "domain": "clickondetroit.com",
+      "country": "United States",
+      "published": "2026-11-29T13:45:00+00:00"
+     },
+     {
+      "title": "This Colorado Republican sees himself as  low drama  and hard - working . It might have saved his job",
+      "url": "http://www.idahopress.com/ap_news/us/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved/article_a61f4eeb-7625-531e-afc8-e44c3fd07721.html",
+      "domain": "idahopress.com",
+      "country": "United States",
+      "published": "2026-11-29T13:30:00+00:00"
+     },
+     {
+      "title": "NAZA – review - Red Pepper",
+      "url": "https://www.redpepper.org.uk/culture-media/stage-screen/naza-review/",
+      "domain": "redpepper.org.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T13:15:00+00:00"
+     },
+     {
+      "title": "As Trump , Xi and Putin met , India was more than a spectator",
+      "url": "http://www.shanghainews.net/news/279472667/as-trump-xi-and-putin-met-india-was-more-than-a-spectator",
+      "domain": "shanghainews.net",
+      "country": "China",
+      "published": "2026-11-29T13:15:00+00:00"
+     },
+     {
+      "title": "905 - area leaders ask Queen Park for $1 . 4B to boost struggling services",
+      "url": "https://www.cbc.ca/news/canada/toronto/905-area-leaders-ask-queen-s-park-for-1-4b-to-boost-struggling-services-9.7439863",
+      "domain": "cbc.ca",
+      "country": "Canada",
+      "published": "2026-11-29T13:15:00+00:00"
+     },
+     {
+      "title": "Analysts expect capital markets softness in bank earnings ; outlooks in focus",
+      "url": "https://www.thepeterboroughexaminer.com/business/analysts-expect-capital-markets-softness-in-bank-earnings-outlooks-in-focus/article_0d2f5f50-d8d8-5d23-97a6-41fa5b8d7db0.html",
+      "domain": "thepeterboroughexaminer.com",
+      "country": "Canada",
+      "published": "2026-11-29T13:15:00+00:00"
+     },
+     {
+      "title": "newsroomamerica . com",
+      "url": "https://newsroomamerica.com/?before=125383",
+      "domain": "newsroomamerica.com",
+      "country": "United States",
+      "published": "2026-11-29T12:45:00+00:00"
+     },
+     {
+      "title": "Cyprus needs a new energy strategy before it too late",
+      "url": "https://cyprus-mail.com/2026/11/29/cyprus-needs-a-new-energy-strategy-before-it-is-too-late",
+      "domain": "cyprus-mail.com",
+      "country": "Cyprus",
+      "published": "2026-11-29T12:45:00+00:00"
+     },
+     {
+      "title": "FPIs make record Rs 1 . 54 lakh cr investment in Indian equities in Nov",
+      "url": "https://www.orissapost.com/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/",
+      "domain": "orissapost.com",
+      "country": "India",
+      "published": "2026-11-29T12:30:00+00:00"
+     },
+     {
+      "title": "EU regulations : Web of EU regulations to hurt small Indian exporters despite FTA : GTRI",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/web-of-eu-regulations-to-hurt-small-indian-exporters-despite-fta-gtri/articleshow/136265368.cms",
+      "domain": "economictimes.indiatimes.com",
+      "country": "India",
+      "published": "2026-11-29T12:30:00+00:00"
+     },
+     {
+      "title": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms",
+      "domain": "economictimes.indiatimes.com",
+      "country": "India",
+      "published": "2026-11-29T12:30:00+00:00"
+     },
+     {
+      "title": "FPIs Invest Record Rs 1 . 54 Lakh Crore in Indian Equities in November",
+      "url": "https://www.rediff.com/business/report/fpis-invest-record-rs-154-lakh-crore-in-indian-equities-in-november/20261129.htm",
+      "domain": "rediff.com",
+      "country": "India",
+      "published": "2026-11-29T12:15:00+00:00"
+     },
+     {
+      "title": "Up to 250 , 000 households targeted for WaterSure help",
+      "url": "https://www.clydebankpost.co.uk/news/26770047.thousands-uk-homes-receive-water-bill-support/",
+      "domain": "clydebankpost.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T10:15:00+00:00"
+     },
+     {
+      "title": "Up to 250 , 000 households targeted for WaterSure help | Dumbarton and Vale of Leven Reporter",
+      "url": "https://www.dumbartonreporter.co.uk/news/26770047.thousands-uk-homes-receive-water-bill-support/",
+      "domain": "dumbartonreporter.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T10:15:00+00:00"
+     },
+     {
+      "title": "FPIs make record Rs 1 . 54 lakh cr investment in Indian equities in Nov",
+      "url": "https://www.moneycontrol.com/news/business/markets/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov-14091171.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-11-29T10:15:00+00:00"
+     },
+     {
+      "title": "EU food , farm exports hit €1 billion | Capital Newspaper",
+      "url": "https://capitalethiopia.com/2026/11/29/eu-food-farm-exports-hit-e1-billion/",
+      "domain": "capitalethiopia.com",
+      "country": "Ethiopia",
+      "published": "2026-11-29T09:30:00+00:00"
+     },
+     {
+      "title": "Thousands of united kingdom homes to receive water bill support",
+      "url": "https://www.worcesternews.co.uk/news/26770722.thousands-uk-homes-receive-water-bill-support/",
+      "domain": "worcesternews.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T09:15:00+00:00"
+     },
+     {
+      "title": "FPIs make record Rs 1 . 54 lakh cr investment in Indian equities in Nov",
+      "url": "https://www.thehindubusinessline.com/markets/fpis-make-record-rs-154-lakh-cr-investment-in-indian-equities-in-nov/article71757024.ece",
+      "domain": "thehindubusinessline.com",
+      "country": "India",
+      "published": "2026-11-29T07:15:00+00:00"
+     },
+     {
+      "title": "FPIs make record ₹1 . 54 trillion investment in Indian equities in Nov",
+      "url": "https://www.business-standard.com/markets/news/fpis-make-record-1-54-trillion-investment-in-indian-equities-in-nov-126112900155_1.html",
+      "domain": "business-standard.com",
+      "country": "India",
       "published": "2026-11-29T05:45:00+00:00"
      },
      {
-      "title": "Tight Labor Markets and the Secret Origin of Thanksgiving",
-      "url": "https://hotair.com/headlines/2026/11/28/tight-labor-markets-and-the-secret-origin-of-thanksgiving-n3821375",
-      "domain": "hotair.com",
+      "title": "Orca Energy Group Inc . Announces Completion of Q3 2026 Interim Filings",
+      "url": "https://www.stratfordbeaconherald.com/press-releases/globe-newswire/orca-energy-group-inc-announces-completion-of-q3-2026-interim-filings/",
+      "domain": "stratfordbeaconherald.com",
+      "country": "Canada",
+      "published": "2026-11-29T05:45:00+00:00"
+     }
+    ],
+    "transporte_maritimo": [
+     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.wrvo.org/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "domain": "wrvo.org",
       "country": "United States",
-      "published": "2026-11-29T04:15:00+00:00"
+      "published": "2026-11-29T17:30:00+00:00"
      },
      {
-      "title": "ANS - 333 AMSAT News Service Weekly Bulletins – AMSAT",
-      "url": "https://www.amsat.org/ans-333-amsat-news-service-weekly-bulletins/",
-      "domain": "amsat.org",
+      "title": "Iran currency hits another record low , and other Mideast news",
+      "url": "https://www.union-bulletin.com/news/national/irans-currency-hits-another-record-low-and-other-mideast-news/article_2050cd79-73e9-521f-a3c1-e64104c74669.html",
+      "domain": "union-bulletin.com",
       "country": "United States",
-      "published": "2026-11-29T01:15:00+00:00"
+      "published": "2026-11-29T17:30:00+00:00"
      },
      {
-      "title": "The Supermarket Squeeze : How Romania Capped Grocery Markups and Fed the Farm Gate Directly",
-      "url": "https://english.pravda.ru/news/world/174772-romania-grocery-price-caps-farmer-subsidy/",
-      "domain": "english.pravda.ru",
-      "country": "Russia",
-      "published": "2026-11-29T01:15:00+00:00"
+      "title": "Iran currency hits another record low , and other Mideast news",
+      "url": "https://lancasteronline.com/news/world/irans-currency-hits-another-record-low-and-other-mideast-news/article_2d6cd439-6170-5962-82f4-dc49e477e5b6.html",
+      "domain": "lancasteronline.com",
+      "country": "United States",
+      "published": "2026-11-29T17:30:00+00:00"
      },
      {
-      "title": "Surging prices , stagnant wages hit household budget",
-      "url": "https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece",
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.wboi.org/npr-news/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "domain": "wboi.org",
+      "country": "United States",
+      "published": "2026-11-29T16:45:00+00:00"
+     },
+     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.kccu.org/world/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "domain": "kccu.org",
+      "country": "United States",
+      "published": "2026-11-29T16:45:00+00:00"
+     },
+     {
+      "title": "Yemen war could end  tomorrow  if Houthis accept UN - backed roadmap , Saudi coalition says",
+      "url": "https://www.moneycontrol.com/world/yemen-war-could-end-tomorrow-if-houthis-accept-un-backed-roadmap-saudi-coalition-says-article-14091295.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-11-29T16:45:00+00:00"
+     },
+     {
+      "title": "Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "http://www.sitkasentinel.com/stories/pakistan-says-it-will-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks,189573",
+      "domain": "sitkasentinel.com",
+      "country": "United States",
+      "published": "2026-11-29T16:45:00+00:00"
+     },
+     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.kalw.org/npr-news/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "domain": "kalw.org",
+      "country": "United States",
+      "published": "2026-11-29T16:45:00+00:00"
+     },
+     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.tspr.org/npr-news/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "domain": "tspr.org",
+      "country": "United States",
+      "published": "2026-11-29T16:45:00+00:00"
+     },
+     {
+      "title": "Houthis warn of strikes on Saudi Red Sea Ports after Riyadh attacked Yemen Ras Isa Port",
+      "url": "http://www.southeastasiapost.com/news/279472817/houthis-warn-of-strikes-on-saudi-red-sea-ports-after-riyadh-attacked-yemen-ras-isa-port",
+      "domain": "southeastasiapost.com",
+      "country": "Pakistan",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Theyre panicking : Iran currency hits historic low as US blockade deepens economi",
+      "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
+      "domain": "ynetnews.com",
+      "country": "Israel",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Houthis Threaten Saudi Ports as Coalition Mobilizes Countermeasures - Jowhar News Leader",
+      "url": "https://jowhar.com/houthis-threaten-saudi-ports-as-coalition-mobilizes-countermeasures/",
+      "domain": "jowhar.com",
+      "country": "Somalia",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Pakistan deploys troops to Saudi Arabia as Yemen ramps up reprisal strikes",
+      "url": "https://www.presstv.co.uk/Detail/2026/11/29/781914/pakistan-deploys-military-personnel-to-saudi-arabia-amid-rising-tensions-over-yemen",
+      "domain": "presstv.co.uk",
+      "country": "",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.kpbs.org/news/international/2026/11/29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "domain": "kpbs.org",
+      "country": "United States",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Saudi Arabia strikes Houthi targets as rebel group threatens Red Sea ports",
+      "url": "https://www.israelnationalnews.com/news/437382",
+      "domain": "israelnationalnews.com",
+      "country": "Israel",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+      "url": "http://www.rockymounttelegram.com/news/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks/article_e1e52760-f448-5495-b9f9-38e8262ac176.html",
+      "domain": "rockymounttelegram.com",
+      "country": "United States",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Iran currency hits another record low , and other Mideast news",
+      "url": "http://www.rockymounttelegram.com/news/national/irans-currency-hits-another-record-low-and-other-mideast-news/article_ab2e51e5-f6b5-5ded-97bd-2cb2e03258ad.html",
+      "domain": "rockymounttelegram.com",
+      "country": "United States",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
+      "url": "https://www.middleeasteye.net/news/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+      "domain": "middleeasteye.net",
+      "country": "Israel",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Ghalibaf : Iran has achieved deterrence in  conventional war  against US , Israel",
+      "url": "https://www.presstv.co.uk/Detail/2026/11/29/781907/ghalibaf-iran-reaches-deterrence-in-conventional-warfare-with-us-israel",
+      "domain": "presstv.co.uk",
+      "country": "",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.wyomingpublicmedia.org/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "domain": "wyomingpublicmedia.org",
+      "country": "United States",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+      "url": "https://santamariatimes.com/ap/international/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks/article_abed984e-b035-58ea-8ed8-26cfd5ff4e5c.html",
+      "domain": "santamariatimes.com",
+      "country": "United States",
+      "published": "2026-11-29T16:15:00+00:00"
+     },
+     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.wncw.org/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "domain": "wncw.org",
+      "country": "United States",
+      "published": "2026-11-29T16:15:00+00:00"
+     },
+     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.ijpr.org/npr-news/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "domain": "ijpr.org",
+      "country": "United States",
+      "published": "2026-11-29T16:15:00+00:00"
+     },
+     {
+      "title": "Houthis warn of strikes on Saudi Red Sea Ports after Riyadh attacked Yemen Ras Isa Port",
+      "url": "http://www.nepalnational.com/news/279472817/houthis-warn-of-strikes-on-saudi-red-sea-ports-after-riyadh-attacked-yemen-ras-isa-port",
+      "domain": "nepalnational.com",
+      "country": "Nepal",
+      "published": "2026-11-29T15:30:00+00:00"
+     },
+     {
+      "title": "Houthis warn of strikes on Saudi Red Sea Ports after Riyadh attacked Yemen Ras Isa Port",
+      "url": "http://www.laosnews.net/news/279472817/houthis-warn-of-strikes-on-saudi-red-sea-ports-after-riyadh-attacked-yemen-ras-isa-port",
+      "domain": "laosnews.net",
+      "country": "United States",
+      "published": "2026-11-29T15:30:00+00:00"
+     },
+     {
+      "title": "Social Security Trump Bump - Driven 2027 COLA Is Historically High , but It Comes With Unintended Consequences",
+      "url": "https://www.fool.com/retirement/2026/11/29/social-security-trump-bump-driven-2027-cola-historically-high-comes-with-unintended-consequences/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "country": "United States",
+      "published": "2026-11-29T15:30:00+00:00"
+     },
+     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.wcsufm.org/latest-from-npr/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "domain": "wcsufm.org",
+      "country": "United States",
+      "published": "2026-11-29T15:30:00+00:00"
+     },
+     {
+      "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+      "url": "http://www.goskagit.com/news/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks/article_83a3df96-f233-5b26-a199-04dee45ca3be.html",
+      "domain": "goskagit.com",
+      "country": "United States",
+      "published": "2026-11-29T15:30:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.southwalesguardian.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "southwalesguardian.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T15:15:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.rhyljournal.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "rhyljournal.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T15:15:00+00:00"
+     },
+     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://radio.wpsu.org/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "domain": "radio.wpsu.org",
+      "country": "United States",
+      "published": "2026-11-29T15:15:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.bridgwatermercury.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "bridgwatermercury.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T15:15:00+00:00"
+     },
+     {
+      "title": "Iran is going broke , but the regime wont budge",
+      "url": "https://www.ynetnews.com/opinions-analysis/article/sy4bthkkql",
+      "domain": "ynetnews.com",
+      "country": "Israel",
+      "published": "2026-11-29T15:15:00+00:00"
+     },
+     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.wypr.org/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "domain": "wypr.org",
+      "country": "United States",
+      "published": "2026-11-29T15:15:00+00:00"
+     },
+     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.iowapublicradio.org/news-from-npr/2026-11-29/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "domain": "iowapublicradio.org",
+      "country": "United States",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.freepressseries.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "freepressseries.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.kidderminstershuttle.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "kidderminstershuttle.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Fears energy prices could climb  even higher  if Europe sees harsh winter",
+      "url": "https://www.darlingtonandstocktontimes.co.uk/news/national/26772272.fears-energy-prices-climb-even-higher-europe-sees-harsh-winter/",
+      "domain": "darlingtonandstocktontimes.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Iran Navy vows to keep Hormuz closed , seal enemy fate  in depths of oceans",
+      "url": "https://www.presstv.co.uk/Detail/2026/11/29/781875/irans-navy-vows-to-keep-strait-of-hormuz-closed-mark-enemys-fate-in-oceans",
+      "domain": "presstv.co.uk",
+      "country": "",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "purple sea urchins : Scientists estimate 5 . 8 billion purple sea urchins inhabit Northern California rocky underwater habitats , where kelp forest collapse has transformed the marine ecosystem",
+      "url": "https://economictimes.indiatimes.com/science/scientists-estimate-5-8-billion-purple-sea-urchins-inhabit-northern-californias-rocky-underwater-habitats-where-kelp-forest-collapse-has-transformed-the-marine-ecosystem/articleshow/136268874.cms",
+      "domain": "economictimes.indiatimes.com",
+      "country": "India",
+      "published": "2026-11-29T14:45:00+00:00"
+     }
+    ],
+    "riesgos_climaticos": [
+     {
+      "title": "Darina Allen : Ireland has lots to learn from the nine principals of natural farming",
+      "url": "https://www.irishexaminer.com/food-columnists/arid-41942439.html",
+      "domain": "irishexaminer.com",
+      "country": "Ireland",
+      "published": "2026-11-29T16:30:00+00:00"
+     },
+     {
+      "title": "What is it like to be a Christmas tree farmer on Delmarva ?",
+      "url": "https://www.wdel.com/news/what-is-it-like-to-be-a-christmas-tree-farmer-on-delmarva/article_18148644-15de-5041-a76c-68fe8fa493f3.html",
+      "domain": "wdel.com",
+      "country": "United States",
+      "published": "2026-11-29T14:45:00+00:00"
+     },
+     {
+      "title": "Young farmers wanted as rising land prices , drought confront Maine Christmas tree industry",
+      "url": "https://www.pressherald.com/2026/11/29/young-farmers-wanted-as-rising-land-prices-drought-confront-maines-christmas-tree-industry/",
+      "domain": "pressherald.com",
+      "country": "United States",
+      "published": "2026-11-29T12:30:00+00:00"
+     },
+     {
+      "title": "Retiring Kansas water engineer anticipates more legal conflict as resource scarcity grows",
+      "url": "https://hayspost.com/posts/99be5ea0-79bf-4695-a9a3-a9e8ba4fef01",
+      "domain": "hayspost.com",
+      "country": "United States",
+      "published": "2026-11-29T12:15:00+00:00"
+     },
+     {
+      "title": "India , Vietnam to lead Asia - Pacific economic growth in 2027 : S & P Global",
+      "url": "http://www.chinanationalnews.com/news/279472228/india-vietnam-to-lead-asia-pacific-economic-growth-in-2027-sp-global",
+      "domain": "chinanationalnews.com",
+      "country": "China",
+      "published": "2026-11-29T09:45:00+00:00"
+     },
+     {
+      "title": "National Farmers Union calls for cash grants to all drought - affected farmers",
+      "url": "https://www.fijivillage.com/news/national-farmers-union-calls-for-cash-grants-to-all-drought-affected-farmers-e9bb46/",
+      "domain": "fijivillage.com",
+      "country": "Fiji",
+      "published": "2026-11-29T09:15:00+00:00"
+     },
+     {
+      "title": "South - east Queensland hit by heavy rain and flash flooding as WA coast bakes in unusual heat",
+      "url": "https://www.perthnow.com.au/news/south-east-queensland-hit-by-heavy-rain-and-flash-flooding-as-wa-coast-bakes-in-unusual-heat-c-23227838",
+      "domain": "perthnow.com.au",
+      "country": "Australia",
+      "published": "2026-11-29T07:30:00+00:00"
+     },
+     {
+      "title": "Tinubu needs second term to see his reforms through – Seriki",
+      "url": "https://thesun.ng/tinubu-needs-second-term-to-see-his-reforms-through-seriki/",
+      "domain": "thesun.ng",
+      "country": "",
+      "published": "2026-11-29T02:30:00+00:00"
+     },
+     {
+      "title": "Even hardy crops like ragi fail as Karnataka faces one of its worst droughts",
+      "url": "https://www.thehindu.com/news/national/karnataka/even-hardy-crops-like-ragi-fail-as-karnataka-faces-one-of-its-worst-droughts/article71751401.ece",
       "domain": "thehindu.com",
       "country": "India",
       "published": "2026-11-29T01:15:00+00:00"
      },
      {
-      "title": "Prices of Basic Necessities in Yogyakarta Drop Below Reference Levels Amid Festive Season – Indonesia Tribune",
-      "url": "https://indonesiatribune.com/prices-of-basic-necessities-in-yogyakarta-drop-below-reference-levels-amid-festive-season/",
-      "domain": "indonesiatribune.com",
-      "country": "Indonesia",
-      "published": "2026-11-28T21:15:00+00:00"
-     },
-     {
-      "title": "8 gardening and garden - themed gifts for the holidays , from tools to smart tech",
-      "url": "https://www.dailybulletin.com/2026/11/28/8-gardening-and-garden-themed-gifts-for-the-holidays-from-tools-to-smart-tech/",
-      "domain": "dailybulletin.com",
+      "title": "EDEN CONFIDENTIAL : Ms Owe - 07 ! Robert Pattinson fiance Suki Waterhouse fashion label  left £100k bill unpaid to Chinese factory",
+      "url": "https://www.dailymail.com/tvshowbiz/article-16329289/EDEN-CONFIDENTIAL-Ms-Owe-07-Sukis-label-left-100k-bill-unpaid.html",
+      "domain": "dailymail.com",
       "country": "United States",
-      "published": "2026-11-28T19:45:00+00:00"
+      "published": "2026-11-28T22:15:00+00:00"
      },
      {
-      "title": "Patrick Collison you are WRONG about street furniture !!! LessWrong",
-      "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-      "domain": "lesswrong.com",
-      "country": "Australia",
-      "published": "2026-11-28T19:45:00+00:00"
-     },
-     {
-      "title": "Susan Shelley : Shop America presidential libraries this weekend – Daily Bulletin",
-      "url": "https://www.dailybulletin.com/2026/11/28/susan-shelley-shop-americas-presidential-libraries-this-weekend/",
-      "domain": "dailybulletin.com",
+      "title": "Maryland Chesapeake Bay Commercial Blue Crab Season Extended for Safe Gear Removal",
+      "url": "https://www.wgmd.com/marylands-chesapeake-bay-commercial-blue-crab-season-extended-for-safe-gear-removal/",
+      "domain": "wgmd.com",
       "country": "United States",
-      "published": "2026-11-28T19:45:00+00:00"
+      "published": "2026-11-28T20:30:00+00:00"
      },
      {
-      "title": "Govt role is to support growth , not run businesses : Aurangzeb",
-      "url": "https://www.samaa.tv/2087361214-govt-s-role-is-to-support-growth-not-run-businesses-aurangzeb-pakistan-news",
-      "domain": "samaa.tv",
-      "country": "Pakistan",
-      "published": "2026-11-28T19:45:00+00:00"
-     },
-     {
-      "title": "Susan Shelley : Shop America presidential libraries this weekend – San Bernardino Sun",
-      "url": "https://www.sbsun.com/2026/11/28/susan-shelley-shop-americas-presidential-libraries-this-weekend/",
-      "domain": "sbsun.com",
-      "country": "United States",
-      "published": "2026-11-28T19:30:00+00:00"
-     },
-     {
-      "title": "Seed Oils in Desi Cooking : What You Should Know",
-      "url": "https://www.desiblitz.com/content/are-seed-oils-in-desi-food-bad-for-your-health",
-      "domain": "desiblitz.com",
+      "title": "An early freeze forced Iowa farmer Wayne Fredericks to try no - till in 1991 ; over the following decades , soil organic matter in three fields doubled",
+      "url": "https://timesofindia.indiatimes.com/world/us/an-early-freeze-forced-iowa-farmer-wayne-fredericks-to-try-no-till-in-1991-over-the-following-decades-soil-organic-matter-in-three-fields-doubled/articleshow/136217020.cms",
+      "domain": "timesofindia.indiatimes.com",
       "country": "India",
       "published": "2026-11-28T19:30:00+00:00"
      },
      {
-      "title": "Susan Shelley : Shop America presidential libraries this weekend – Press Telegram",
-      "url": "https://www.presstelegram.com/2026/11/28/susan-shelley-shop-americas-presidential-libraries-this-weekend/",
-      "domain": "presstelegram.com",
-      "country": "United States",
-      "published": "2026-11-28T19:30:00+00:00"
-     },
-     {
-      "title": "8 gardening and garden - themed gifts for the holidays , from tools to smart tech",
-      "url": "https://www.sbsun.com/2026/11/28/8-gardening-and-garden-themed-gifts-for-the-holidays-from-tools-to-smart-tech/",
-      "domain": "sbsun.com",
-      "country": "United States",
-      "published": "2026-11-28T19:30:00+00:00"
-     },
-     {
-      "title": "8 gardening and garden - themed gifts for the holidays , from tools to smart tech",
-      "url": "https://www.presstelegram.com/2026/11/28/8-gardening-and-garden-themed-gifts-for-the-holidays-from-tools-to-smart-tech/",
-      "domain": "presstelegram.com",
-      "country": "United States",
-      "published": "2026-11-28T19:30:00+00:00"
-     },
-     {
-      "title": "8 gardening and garden - themed gifts for the holidays , from tools to smart tech",
-      "url": "https://www.dailynews.com/2026/11/28/8-gardening-and-garden-themed-gifts-for-the-holidays-from-tools-to-smart-tech/",
-      "domain": "dailynews.com",
-      "country": "United States",
-      "published": "2026-11-28T19:15:00+00:00"
-     },
-     {
-      "title": "Susan Shelley : Shop America presidential libraries this weekend – Daily News",
-      "url": "https://www.dailynews.com/2026/11/28/susan-shelley-shop-americas-presidential-libraries-this-weekend/",
-      "domain": "dailynews.com",
-      "country": "United States",
-      "published": "2026-11-28T19:15:00+00:00"
-     },
-     {
-      "title": "Susan Shelley : Shop America presidential libraries this weekend – Redlands Daily Facts",
-      "url": "https://www.redlandsdailyfacts.com/2026/11/28/susan-shelley-shop-americas-presidential-libraries-this-weekend/",
-      "domain": "redlandsdailyfacts.com",
-      "country": "United States",
-      "published": "2026-11-28T18:30:00+00:00"
-     },
-     {
-      "title": "8 gardening and garden - themed gifts for the holidays , from tools to smart tech",
-      "url": "https://www.redlandsdailyfacts.com/2026/11/28/8-gardening-and-garden-themed-gifts-for-the-holidays-from-tools-to-smart-tech/",
-      "domain": "redlandsdailyfacts.com",
-      "country": "United States",
-      "published": "2026-11-28T18:30:00+00:00"
-     },
-     {
-      "title": "Brazil Beef Supply Set to Tighten in 2027",
-      "url": "https://www.riotimesonline.com/brazil-beef-supply-tighten-2027-cattle-cycle/",
-      "domain": "riotimesonline.com",
-      "country": "Brazil",
-      "published": "2026-11-28T18:15:00+00:00"
-     },
-     {
-      "title": "Lacalle : A December Hike Would Be  Stubbornness Disguised As Credibility",
-      "url": "https://www.zerohedge.com/markets/lacalle-december-hike-would-be-stubbornness-disguised-credibility",
-      "domain": "zerohedge.com",
-      "country": "United States",
-      "published": "2026-11-28T18:15:00+00:00"
-     },
-     {
-      "title": "Record - High Prices Deepen Hardship Amid Budget Deficit and Money - Printing Plans",
-      "url": "https://www.bnionline.net/en/news/record-high-prices-deepen-hardship-amid-budget-deficit-and-money-printing-plans",
-      "domain": "bnionline.net",
-      "country": "Myanmar",
-      "published": "2026-11-28T17:45:00+00:00"
-     },
-     {
-      "title": "Lacalle : A December Hike Would Be  Stubbornness Disguised As Credibility",
-      "url": "http://www.zerohedge.com/markets/lacalle-december-hike-would-be-stubbornness-disguised-credibility",
-      "domain": "zerohedge.com",
-      "country": "United States",
+      "title": "El Niño climate effects will test political boundaries , curbs on migration",
+      "url": "https://scroll.in/article/1097250/el-nino-climate-effects-will-test-political-borders-highlight-the-right-to-migrate",
+      "domain": "scroll.in",
+      "country": "India",
       "published": "2026-11-28T17:30:00+00:00"
      },
      {
@@ -191,30 +967,9 @@
       "published": "2026-11-28T16:45:00+00:00"
      },
      {
-      "title": "Bantul Warehouse Receipt System Boosts Soybean Productivity and Farmer Financing – Indonesia Tribune",
-      "url": "https://indonesiatribune.com/bantuls-warehouse-receipt-system-boosts-soybean-productivity-and-farmer-financing/",
-      "domain": "indonesiatribune.com",
-      "country": "Indonesia",
-      "published": "2026-11-28T16:45:00+00:00"
-     },
-     {
-      "title": "Please pass the eels , Uncle Mike !",
-      "url": "https://www.hometownsource.com/stillwater_gazette/community/please-pass-the-eels-uncle-mike/article_077b5a1c-7279-4518-87d4-f06f4217575a.html",
-      "domain": "hometownsource.com",
-      "country": "United States",
-      "published": "2026-11-28T16:45:00+00:00"
-     },
-     {
-      "title": "US tariffs accelerate Indonesia - EU trade deal , Airlangga says",
-      "url": "https://en.antaranews.com/news/446119/us-tariffs-accelerate-indonesia-eu-trade-deal-airlangga-says",
-      "domain": "en.antaranews.com",
-      "country": "Indonesia",
-      "published": "2026-11-28T15:45:00+00:00"
-     },
-     {
-      "title": "Cyber Monday isnt just for gadgets anymore . Shoppers stock their pantries , too",
-      "url": "http://www.theitem.com/stories/cyber-monday-isnt-just-for-gadgets-anymore-shoppers-stock-their-pantries-too,449131",
-      "domain": "theitem.com",
+      "title": "Calscape launches comprehensive online search tool to help attract pollinators",
+      "url": "https://www.sandiegouniontribune.com/2026/11/28/calscape-launches-comprehensive-online-search-tool-to-help-attract-pollinators/",
+      "domain": "sandiegouniontribune.com",
       "country": "United States",
       "published": "2026-11-28T15:30:00+00:00"
      },
@@ -226,67 +981,60 @@
       "published": "2026-11-28T15:15:00+00:00"
      },
      {
-      "title": "With Three Decades of Legacy in Edible Oil Industry , Vishwas Refoils & Consumer Limited Announces Rs 25 . 78 Crore IPO on December 3",
-      "url": "https://www.newsx.com/bl-news/with-three-decades-of-legacy-in-edible-oil-industry-vishwas-refoils-consumer-limited-announces-rs-25-78-crore-ipo-on-december-3-295778/",
-      "domain": "newsx.com",
-      "country": "India",
+      "title": "Min . Otafiire Water Dream for Drought Is a Masterwork Uganda Media Centre",
+      "url": "https://www.mediacentre.go.ug/press-room/min-otafiires-water-dream-for-drought-is-a-masterwork",
+      "domain": "mediacentre.go.ug",
+      "country": "Uganda",
       "published": "2026-11-28T14:15:00+00:00"
      },
      {
-      "title": "Philippine corn farmers investigate links between chemical farming and soil erosion",
-      "url": "https://www.bulatlat.com/2026/11/28/philippine-corn-farmers-investigate-links-between-chemical-farming-and-soil-erosion/",
-      "domain": "bulatlat.com",
-      "country": "Philippines",
-      "published": "2026-11-28T13:45:00+00:00"
-     },
-     {
-      "title": "With Three Decades of Legacy in Edible Oil Industry , Vishwas Refoils & Consumer Limited Announces Rs 25 . 78 Crore IPO on December 3",
-      "url": "http://www.bignewsnetwork.com/news/279470957/with-three-decades-of-legacy-in-edible-oil-industry-vishwas-refoils-consumer-limited-announces-rs-2578-crore-ipo-on-december-3",
-      "domain": "bignewsnetwork.com",
-      "country": "United States",
-      "published": "2026-11-28T13:30:00+00:00"
-     },
-     {
-      "title": "Opinion : The looming global food crisis is a myth",
-      "url": "https://www.mercurynews.com/2026/11/28/javier-blas-the-looming-global-food-crisis-is-a-myth/",
-      "domain": "mercurynews.com",
-      "country": "United States",
-      "published": "2026-11-28T13:30:00+00:00"
-     },
-     {
-      "title": "Rising flour prices , LPG costs trigger supply disruption fears in Lahore",
-      "url": "http://www.myanmarnews.net/news/279470633/rising-flour-prices-lpg-costs-trigger-supply-disruption-fears-in-lahore",
-      "domain": "myanmarnews.net",
-      "country": "Myanmar",
+      "title": "NYT Iran dam - missile narrative crumbles under statistical scrutiny and engineering evidence",
+      "url": "https://www.presstv.co.uk/Detail/2026/11/21/781246/the-dam-riddle-that-isnt-refuting-the-new-york-times-case-against-irans-water-infrastructure",
+      "domain": "presstv.co.uk",
+      "country": "",
       "published": "2026-11-28T12:45:00+00:00"
      },
      {
-      "title": "Thanksgiving in a Cost of Living Crisis",
-      "url": "https://time.com/article/2026/11/28/thanksgiving-in-a-cost-of-living-crisis/",
-      "domain": "time.com",
+      "title": "The GMOs That Fixed Global Warming",
+      "url": "https://science20.com/news_staff/the_gmos_that_fixed_global_warming-251784",
+      "domain": "science20.com",
       "country": "United States",
       "published": "2026-11-28T12:45:00+00:00"
      },
      {
-      "title": "Indonesia steps up efforts to improve coastal fisher welfare",
-      "url": "https://en.antaranews.com/news/446035/indonesia-steps-up-efforts-to-improve-coastal-fishers-welfare",
-      "domain": "en.antaranews.com",
-      "country": "Indonesia",
-      "published": "2026-11-28T12:45:00+00:00"
+      "title": "India to enter FY28 with strong growth momentum despite inflationary pressures : Report",
+      "url": "https://aninews.in/news/business/india-to-enter-fy28-with-strong-growth-momentum-despite-inflationary-pressures-report16020261128151850/",
+      "domain": "aninews.in",
+      "country": "India",
+      "published": "2026-11-28T10:45:00+00:00"
      },
      {
-      "title": "Thankful for the harvest - The Journal",
-      "url": "https://www.nujournal.com/opinion/columns/2026/11/28/thankful-for-the-harvest/",
-      "domain": "nujournal.com",
+      "title": "CM outlines six - point plan to tackle rain deficit - News Today",
+      "url": "https://newstodaynet.com/2026/11/28/cm-outlines-six-point-plan-to-tackle-rain-deficit/",
+      "domain": "newstodaynet.com",
+      "country": "India",
+      "published": "2026-11-28T10:45:00+00:00"
+     },
+     {
+      "title": "East Poinsett County battles past Barton | The Arkansas Democrat - Gazette",
+      "url": "https://www.arkansasonline.com/news/2026/nov/28/east-poinsett-county-battles-past-barton/",
+      "domain": "arkansasonline.com",
       "country": "United States",
       "published": "2026-11-28T10:45:00+00:00"
      },
      {
-      "title": "European wheat prices hit one - month high amid Black Sea shipping disruptions",
-      "url": "https://sana.sy/en/economic/2362458/",
-      "domain": "sana.sy",
-      "country": "Syria",
+      "title": "Droughts and Flooding Transformed Ancient Cahokia – A Precursor for Modern Communities ?",
+      "url": "https://www.nakedcapitalism.com/2026/11/droughts-and-flooding-transformed-ancient-cahokia-a-precursor-for-modern-communities.html",
+      "domain": "nakedcapitalism.com",
+      "country": "United States",
       "published": "2026-11-28T10:45:00+00:00"
+     },
+     {
+      "title": "East Poinsett County battles past Barton | Northwest Arkansas Democrat - Gazette",
+      "url": "https://www.nwaonline.com/news/2026/nov/28/east-poinsett-county-battles-past-barton/",
+      "domain": "nwaonline.com",
+      "country": "United States",
+      "published": "2026-11-28T10:15:00+00:00"
      },
      {
       "title": "Opinion : When assimilation is not so bad",
@@ -296,1047 +1044,66 @@
       "published": "2026-11-28T09:45:00+00:00"
      },
      {
-      "title": "Pakistan and Qatar Explore Long - Term Agricultural Partnerships",
-      "url": "https://newsmakers.pk/pakistan-and-qatar-explore-long-term-agricultural-partnerships/",
-      "domain": "newsmakers.pk",
-      "country": "Pakistan",
-      "published": "2026-11-28T09:45:00+00:00"
-     }
-    ],
-    "energia": [
-     {
-      "title": "India records highest growth , lowest inequality among major economies post - Covid : EY report",
-      "url": "http://www.sandiegosun.com/news/279472052/india-records-highest-growth-lowest-inequality-among-major-economies-post-covid-ey-report",
-      "domain": "sandiegosun.com",
-      "country": "United States",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "NATO sends ships , jets east , Ireland rejects Russia drills over Ukraine threat",
-      "url": "https://www.marinecorpstimes.com/flashpoints/2022/01/24/nato-sends-ships-jets-east-ireland-rejects-russia-drills-over-ukraine-threat/",
-      "domain": "marinecorpstimes.com",
-      "country": "United States",
-      "published": "2026-11-29T06:30:00+00:00"
-     },
-     {
-      "title": "India Russian oil imports slide as Middle East  supplies recover , refiners diversify crude sourcing",
-      "url": "https://www.dailyexcelsior.com/indias-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing/",
-      "domain": "dailyexcelsior.com",
-      "country": "India",
-      "published": "2026-11-29T06:30:00+00:00"
-     },
-     {
-      "title": "Azerbaijan fertilizer push connects energy , industry and global shipping",
-      "url": "https://www.azernews.az/analysis/268288.html",
-      "domain": "azernews.az",
-      "country": "Azerbaijan",
-      "published": "2026-11-29T06:30:00+00:00"
-     },
-     {
-      "title": "Raisina Tokyo high - level panel calls for fuller use of MDB headroom , private capital to deliver green transition",
-      "url": "http://www.southeastasiapost.com/news/279471978/raisina-tokyo-high-level-panel-calls-for-fuller-use-of-mdb-headroom-private-capital-to-deliver-green-transition",
-      "domain": "southeastasiapost.com",
-      "country": "Pakistan",
-      "published": "2026-11-29T06:30:00+00:00"
-     },
-     {
-      "title": "India cuts Russian oil imports as refiners diversify crude oil sourcing",
-      "url": "https://www.business-standard.com/economy/news/india-cuts-russian-oil-imports-as-refiners-diversify-crude-oil-sourcing-126112900130_1.html",
-      "domain": "business-standard.com",
-      "country": "India",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "FPIs make record ₹1 . 54 trillion investment in Indian equities in Nov",
-      "url": "https://www.business-standard.com/markets/news/fpis-make-record-1-54-trillion-investment-in-indian-equities-in-nov-126112900155_1.html",
-      "domain": "business-standard.com",
-      "country": "India",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "India records highest growth , lowest inequality among major economies post - Covid : EY report",
-      "url": "https://aninews.in/news/business/india-records-highest-growth-lowest-inequality-among-major-economies-post-covid-ey-report20261129080203/",
-      "domain": "aninews.in",
-      "country": "India",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "Orca Energy Group Inc . Announces Completion of Q3 2026 Interim Filings",
-      "url": "https://www.stratfordbeaconherald.com/press-releases/globe-newswire/orca-energy-group-inc-announces-completion-of-q3-2026-interim-filings/",
-      "domain": "stratfordbeaconherald.com",
-      "country": "Canada",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "HAL , Glenmark , Navin Fluorine shares : Top 3 stocks to buy on 30 Nov ; check expected returns , stop loss , target price",
-      "url": "https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html",
-      "domain": "livemint.com",
-      "country": "India",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "NGC re - engages Moody as outlook improves to Stable | Local Business",
-      "url": "https://trinidadexpress.com/business/local/ngc-re-engages-moody-s-as-outlook-improves-to-stable/article_1bcea25b-8467-4c5b-9e40-c3d4433a14b3.html",
-      "domain": "trinidadexpress.com",
-      "country": "Trinidad and Tobago",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "Raisina Tokyo high - level panel calls for fuller use of MDB headroom , private capital to deliver green transition",
-      "url": "https://aninews.in/news/world/asia/raisina-tokyo-high-level-panel-calls-for-fuller-use-of-mdb-headroom-private-capital-to-deliver-green-transition20261129070650/",
-      "domain": "aninews.in",
-      "country": "India",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "Experts advocate private investment , financing for coffee farmers in Nigeria",
-      "url": "https://blueprint.ng/experts-advocate-private-investment-financing-for-coffee-farmers-in-nigeria/",
-      "domain": "blueprint.ng",
-      "country": "Nigeria",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "India primary energy consumption to rise up to 2 . 5 times by 2047 : NITI Aayog Rajnath Ram",
-      "url": "http://www.europesun.com/news/279472156/india-primary-energy-consumption-to-rise-up-to-25-times-by-2047-niti-aayog-rajnath-ram",
-      "domain": "europesun.com",
-      "country": "Russia",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "Orca Energy Group Inc . Announces Completion of Q3 2026 Interim Filings",
-      "url": "https://nationalpost.com/press-releases/globe-newswire/orca-energy-group-inc-announces-completion-of-q3-2026-interim-filings/",
-      "domain": "nationalpost.com",
-      "country": "Canada",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "India primary energy consumption to rise up to 2 . 5 times by 2047 : NITI Aayog Rajnath Ram",
-      "url": "http://www.cambodiantimes.com/news/279472156/india-primary-energy-consumption-to-rise-up-to-25-times-by-2047-niti-aayog-rajnath-ram",
-      "domain": "cambodiantimes.com",
-      "country": "Cambodia",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "Developer proposes 4 , 340 - acre industrial project west of Cedar City , but officials have many questions",
-      "url": "https://www.stgeorgeutah.com/news/developer-proposes-4-340-acre-industrial-project-west-of-cedar-city-but-officials-have-many/article_d42dc419-354f-4703-9d38-599da7bb1fa8.html",
-      "domain": "stgeorgeutah.com",
-      "country": "United States",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "Opec+ braces for difficult 2027 oil output talks",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks",
-      "domain": "freemalaysiatoday.com",
-      "country": "Malaysia",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "India records highest growth , lowest inequality among major economies post - Covid : EY report",
-      "url": "http://www.birminghamstar.com/news/279472052/india-records-highest-growth-lowest-inequality-among-major-economies-post-covid-ey-report",
-      "domain": "birminghamstar.com",
-      "country": "United States",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "Orca Energy Group Inc . Announces Completion of Q3 2026 Interim Filings",
-      "url": "https://www.chathamdailynews.ca/press-releases/globe-newswire/orca-energy-group-inc-announces-completion-of-q3-2026-interim-filings/",
-      "domain": "chathamdailynews.ca",
-      "country": "Canada",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "India records highest growth , lowest inequality among major economies post - Covid : EY report",
-      "url": "http://www.russiaherald.com/news/279472052/india-records-highest-growth-lowest-inequality-among-major-economies-post-covid-ey-report",
-      "domain": "russiaherald.com",
-      "country": "Russia",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "Orca Energy Group Inc . Announces Completion of Q3 2026 Interim Filings",
-      "url": "https://www.nugget.ca/press-releases/globe-newswire/orca-energy-group-inc-announces-completion-of-q3-2026-interim-filings/",
-      "domain": "nugget.ca",
-      "country": "Canada",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "Gov . Kim Reynolds extends emergency rules for Iowa fuel haulers",
-      "url": "https://cbs2iowa.com/news/local/gov-kim-reynolds-extends-emergency-rules-for-iowa-fuel-haulers",
-      "domain": "cbs2iowa.com",
-      "country": "United States",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "Daily natural gas output at Xinjiang Oilfield , Northwest China , exceeds 17 million cubic meters , hitting a record high",
-      "url": "https://www.globaltimes.cn/page/202611/1375254.shtml",
-      "domain": "globaltimes.cn",
-      "country": "China",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "Raisina Tokyo high - level panel calls for fuller use of MDB headroom , private capital to deliver green transition",
-      "url": "http://www.birminghamstar.com/news/279471978/raisina-tokyo-high-level-panel-calls-for-fuller-use-of-mdb-headroom-private-capital-to-deliver-green-transition",
-      "domain": "birminghamstar.com",
-      "country": "United States",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "Raisina Tokyo high - level panel calls for fuller use of MDB headroom , private capital to deliver green transition",
-      "url": "http://www.russiaherald.com/news/279471978/raisina-tokyo-high-level-panel-calls-for-fuller-use-of-mdb-headroom-private-capital-to-deliver-green-transition",
-      "domain": "russiaherald.com",
-      "country": "Russia",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "India records highest growth , lowest inequality among major economies post - Covid : EY report",
-      "url": "http://www.chinanationalnews.com/news/279472052/india-records-highest-growth-lowest-inequality-among-major-economies-post-covid-ey-report",
-      "domain": "chinanationalnews.com",
-      "country": "China",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "India primary energy consumption to rise up to 2 . 5 times by 2047 : NITI Aayog Rajnath Ram",
-      "url": "http://www.chinanationalnews.com/news/279472156/india-primary-energy-consumption-to-rise-up-to-25-times-by-2047-niti-aayog-rajnath-ram",
-      "domain": "chinanationalnews.com",
-      "country": "China",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "5 Drawbacks Of Using Diesel Generators",
-      "url": "https://www.aol.com/articles/5-drawbacks-using-diesel-generators-031500000.html",
-      "domain": "aol.com",
-      "country": "United States",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "Raisina Tokyo high - level panel calls for fuller use of MDB headroom , private capital to deliver green transition",
-      "url": "http://www.oklahomacitysun.com/news/279471978/raisina-tokyo-high-level-panel-calls-for-fuller-use-of-mdb-headroom-private-capital-to-deliver-green-transition",
-      "domain": "oklahomacitysun.com",
-      "country": "United States",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "India records highest growth , lowest inequality among major economies post - Covid : EY report",
-      "url": "http://www.oklahomacitysun.com/news/279472052/india-records-highest-growth-lowest-inequality-among-major-economies-post-covid-ey-report",
-      "domain": "oklahomacitysun.com",
-      "country": "United States",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "Orca Energy Group Inc . Announces Completion of Q3 2026 Interim Filings",
-      "url": "https://financialpost.com/press-releases/globe-newswire/orca-energy-group-inc-announces-completion-of-q3-2026-interim-filings/",
-      "domain": "financialpost.com",
-      "country": "Canada",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "Raisina Tokyo high - level panel calls for fuller use of MDB headroom , private capital to deliver green transition",
-      "url": "http://www.middleeaststar.com/news/279471978/raisina-tokyo-high-level-panel-calls-for-fuller-use-of-mdb-headroom-private-capital-to-deliver-green-transition",
-      "domain": "middleeaststar.com",
-      "country": "Syria",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "Trump tariffs and the Pacific – Islands Business",
-      "url": "https://islandsbusiness.com/features/trumps-tariffs-and-the-pacific/",
-      "domain": "islandsbusiness.com",
-      "country": "Fiji",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "India records highest growth , lowest inequality among major economies post - Covid : EY report",
-      "url": "http://www.middleeaststar.com/news/279472052/india-records-highest-growth-lowest-inequality-among-major-economies-post-covid-ey-report",
-      "domain": "middleeaststar.com",
-      "country": "Syria",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "Charting global economy : India manufacturing leads as private sector growth holds steady",
-      "url": "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/charting-global-economy-india-manufacturing-leads-as-private-sector-growth-holds-steady/articleshow/136258914.cms",
-      "domain": "economictimes.indiatimes.com",
-      "country": "India",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "Raisina Tokyo high - level panel calls for fuller use of MDB headroom , private capital to deliver green transition",
-      "url": "http://www.pakistantelegraph.com/news/279471978/raisina-tokyo-high-level-panel-calls-for-fuller-use-of-mdb-headroom-private-capital-to-deliver-green-transition",
-      "domain": "pakistantelegraph.com",
-      "country": "Pakistan",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "Solid Waste & Recycling News",
-      "url": "https://www.wastedive.com/?page=2&_sp=96a18247-76e3-4a43-b3c8-d15aa71d3dd2",
-      "domain": "wastedive.com",
-      "country": "United States",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "India records highest growth , lowest inequality among major economies post - Covid : EY report",
-      "url": "http://www.afghanistannews.net/news/279472052/india-records-highest-growth-lowest-inequality-among-major-economies-post-covid-ey-report",
-      "domain": "afghanistannews.net",
-      "country": "Afghanistan",
-      "published": "2026-11-29T03:30:00+00:00"
-     },
-     {
-      "title": "Raisina Tokyo high - level panel calls for fuller use of MDB headroom , private capital to deliver green transition",
-      "url": "http://www.afghanistannews.net/news/279471978/raisina-tokyo-high-level-panel-calls-for-fuller-use-of-mdb-headroom-private-capital-to-deliver-green-transition",
-      "domain": "afghanistannews.net",
-      "country": "Afghanistan",
-      "published": "2026-11-29T03:30:00+00:00"
-     }
-    ],
-    "geopolitica": [
-     {
-      "title": "WHO Chief Urges US to Lift Sanctions on Cuba",
-      "url": "https://arynews.tv/who-chief-urges-us-lift-sanctions-cuba",
-      "domain": "arynews.tv",
-      "country": "Pakistan",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "AP News in Brief at 12 : 04 a . m . EST",
-      "url": "http://www.idahostatejournal.com/news/national/ap-news-in-brief-at-12-04-a-m-est/article_b5781a8e-0523-5cfc-b319-69dd23622156.html",
-      "domain": "idahostatejournal.com",
-      "country": "United States",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "From Paykan to Dena : Araghchi highlights Iran Navy role in Strait of Hormuz",
-      "url": "http://www.iranherald.com/news/279471820/from-paykan-to-dena-araghchi-highlights-iran-navy-role-in-strait-of-hormuz",
-      "domain": "iranherald.com",
-      "country": "Iran",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "India Russian oil imports slide as West Asia supplies recover , refiners diversify crude sourcing",
-      "url": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece",
-      "domain": "thehindubusinessline.com",
-      "country": "India",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "Lessons from a 35 % drop in gold , 65 % crash in silver - The HinduBusinessLine",
-      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/lessons-from-a-35-drop-in-gold-65-crash-in-silver/article71756971.ece",
-      "domain": "thehindubusinessline.com",
-      "country": "India",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "Argentina to sanction five more companies over oil production near Falkland Islands",
-      "url": "https://en.apa.az/america/argentina-to-sanction-five-more-companies-over-oil-production-near-falkland-islands-539166",
-      "domain": "en.apa.az",
-      "country": "Azerbaijan",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "India Russian oil imports slide as Middle East  supplies recover , refiners diversify crude sourcing",
-      "url": "https://www.dailyexcelsior.com/indias-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing/",
-      "domain": "dailyexcelsior.com",
-      "country": "India",
-      "published": "2026-11-29T06:30:00+00:00"
-     },
-     {
-      "title": "India cuts Russian oil imports as refiners diversify crude oil sourcing",
-      "url": "https://www.business-standard.com/economy/news/india-cuts-russian-oil-imports-as-refiners-diversify-crude-oil-sourcing-126112900130_1.html",
-      "domain": "business-standard.com",
-      "country": "India",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "AP News in Brief at 12 : 04 a . m . EST – Winnipeg Free Press",
-      "url": "https://www.winnipegfreepress.com/world/2026/11/29/ap-news-in-brief-at-1204-a-m-est-516",
-      "domain": "winnipegfreepress.com",
-      "country": "Canada",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "Argentina bid to block Falklands oil drilling rejected by international court",
-      "url": "https://www.hindustantimes.com/world-news/argentinas-bid-to-block-falklands-oil-drilling-rejected-by-international-court-101795917282108.html",
-      "domain": "hindustantimes.com",
-      "country": "India",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "Endurance swimmer Lewis Pugh completes 15km Strait of Hormuz swim to spotlight war ‑ driven environmental damage",
-      "url": "https://kenya-today.com/report-endurance-swimmer-lewis-pugh-completes-15km-strait-of-hormuz-swim-to-spotlight-wardriven-environmental-damage-35019/",
-      "domain": "kenya-today.com",
-      "country": "Kenya",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "COP31 in Antalya : Talking big , hopeless on ground",
-      "url": "https://www.sentinelassam.com/more-news/editorial/cop31-in-antalya-talking-big-hopeless-on-ground",
-      "domain": "sentinelassam.com",
-      "country": "India",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "Russia gains an edge ? How Elon Musk Starlink is complicating Ukraine drone war",
-      "url": "https://timesofindia.indiatimes.com/world/europe/russia-gains-an-edge-how-elon-musks-starlinks-is-complicating-ukraines-drone-war/articleshow/136259607.cms",
-      "domain": "timesofindia.indiatimes.com",
-      "country": "India",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "Opec+ braces for difficult 2027 oil output talks",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks",
-      "domain": "freemalaysiatoday.com",
-      "country": "Malaysia",
-      "published": "2026-11-29T05:15:00+00:00"
-     },
-     {
-      "title": "From Paykan to Dena : Araghchi highlights Iran Navy role in Strait of Hormuz",
-      "url": "http://www.middleeaststar.com/news/279471820/from-paykan-to-dena-araghchi-highlights-iran-navy-role-in-strait-of-hormuz",
-      "domain": "middleeaststar.com",
-      "country": "Syria",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "Israel - Gaza news today : 2 watchmen for Doctors Without Borders killed in Israeli strike in Gaza Strip",
-      "url": "https://abc7chicago.com/post/israel-gaza-news-today-2-watchmen-doctors-borders-killed-israeli-strike-strip/20097640/",
-      "domain": "abc7chicago.com",
-      "country": "United States",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "Saudi Arabia Under Pressure : The Houthis , Iran , and the New Battle for the Red Sea",
-      "url": "https://www.pressenza.com/2026/11/saudi-arabia-under-pressure-the-houthis-iran-and-the-new-battle-for-the-red-sea/",
-      "domain": "pressenza.com",
-      "country": "United States",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "From Paykan to Dena : Araghchi highlights Iran Navy role in Strait of Hormuz",
-      "url": "http://www.arabherald.com/news/279471820/from-paykan-to-dena-araghchi-highlights-iran-navy-role-in-strait-of-hormuz",
-      "domain": "arabherald.com",
-      "country": "Syria",
-      "published": "2026-11-29T03:30:00+00:00"
-     },
-     {
-      "title": "Watch : Rogan Tells GOP Broken Promises And  F * cking Chaos  Are Why It Lost",
-      "url": "http://www.zerohedge.com/political/watch-rogan-tells-gop-broken-promises-and-fcking-chaos-are-why-it-lost",
-      "domain": "zerohedge.com",
-      "country": "United States",
-      "published": "2026-11-29T03:30:00+00:00"
-     },
-     {
-      "title": "Eurozone leaders back Hernández de Cos as next ECB chief , reports say",
-      "url": "http://www.baltimorestar.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-      "domain": "baltimorestar.com",
-      "country": "United States",
-      "published": "2026-11-29T03:30:00+00:00"
-     },
-     {
-      "title": "7 Strongest My Hero Academia Ships , Ranked",
-      "url": "https://gamerant.com/my-hero-academia-strongest-ships/",
-      "domain": "gamerant.com",
-      "country": "United States",
-      "published": "2026-11-29T03:30:00+00:00"
-     },
-     {
-      "title": "Eurozone leaders back Hernández de Cos as next ECB chief , reports say",
-      "url": "http://www.parisguardian.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-      "domain": "parisguardian.com",
-      "country": "France",
-      "published": "2026-11-29T02:30:00+00:00"
-     },
-     {
-      "title": "Eurozone leaders back Hernández de Cos as next ECB chief , reports say",
-      "url": "http://www.hongkongherald.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-      "domain": "hongkongherald.com",
-      "country": "China",
-      "published": "2026-11-29T02:30:00+00:00"
-     },
-     {
-      "title": "Eurozone leaders back Hernández de Cos as next ECB chief , reports say",
-      "url": "http://www.tennesseedaily.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-      "domain": "tennesseedaily.com",
-      "country": "United States",
-      "published": "2026-11-29T02:30:00+00:00"
-     },
-     {
-      "title": "Like calling Hitler a friend : Zelensky stunned by Trump ; Israeli satellite tech hel",
-      "url": "https://www.ynetnews.com/article/s1x2bgfkmg",
-      "domain": "ynetnews.com",
-      "country": "Israel",
-      "published": "2026-11-29T02:30:00+00:00"
-     },
-     {
-      "title": "Starving Britain : What climate change means for food supplies",
-      "url": "https://socialistworker.co.uk/environment/starving-britain-what-climate-change-means-for-food-supplies/",
-      "domain": "socialistworker.co.uk",
-      "country": "United Kingdom",
-      "published": "2026-11-29T02:30:00+00:00"
-     },
-     {
-      "title": "Eurozone leaders back Hernández de Cos as next ECB chief , reports say",
-      "url": "http://www.pittsburghstar.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-      "domain": "pittsburghstar.com",
-      "country": "United States",
-      "published": "2026-11-29T01:45:00+00:00"
-     },
-     {
-      "title": "Former Bank of Spain chief de Cos poised to lead European Central Bank",
-      "url": "http://www.britainnews.net/news/279461087/former-bank-of-spain-chief-de-cos-poised-to-lead-european-central-bank",
-      "domain": "britainnews.net",
-      "country": "United Kingdom",
-      "published": "2026-11-29T01:45:00+00:00"
-     },
-     {
-      "title": "Eurozone leaders back Hernández de Cos as next ECB chief , reports say",
-      "url": "http://www.europesun.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-      "domain": "europesun.com",
-      "country": "Russia",
-      "published": "2026-11-29T01:45:00+00:00"
-     },
-     {
-      "title": "Houthis claim attacks on Riyadh airport and energy sites in Saudi Arabia",
-      "url": "https://www.irishtimes.com/world/middle-east/2026/11/28/houthis-claim-attacks-on-riyadh-airport-and-energy-sites-in-saudi-arabia/",
-      "domain": "irishtimes.com",
-      "country": "Ireland",
-      "published": "2026-11-29T01:45:00+00:00"
-     },
-     {
-      "title": "Eurozone leaders back Hernández de Cos as next ECB chief , reports say",
-      "url": "http://www.texasguardian.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-      "domain": "texasguardian.com",
-      "country": "United States",
-      "published": "2026-11-29T01:45:00+00:00"
-     },
-     {
-      "title": "Eurozone leaders back Hernández de Cos as next ECB chief , reports say",
-      "url": "http://www.hawaiitelegraph.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-      "domain": "hawaiitelegraph.com",
-      "country": "United States",
-      "published": "2026-11-29T01:15:00+00:00"
-     },
-     {
-      "title": "British swimmer witnesses war toll on shipping and wildlife in Hormuz - Xinhua",
-      "url": "https://english.news.cn/20261128/233bc3f158f742b7b7832a468f97229f/c.html",
-      "domain": "english.news.cn",
-      "country": "",
-      "published": "2026-11-29T01:15:00+00:00"
-     },
-     {
-      "title": "Eurozone leaders back Hernández de Cos as next ECB chief , reports say",
-      "url": "http://www.stlouisstar.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-      "domain": "stlouisstar.com",
-      "country": "United States",
-      "published": "2026-11-29T01:15:00+00:00"
-     },
-     {
-      "title": "Eurozone leaders back Hernández de Cos as next ECB chief , reports say",
-      "url": "http://www.ohiostandard.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-      "domain": "ohiostandard.com",
-      "country": "United States",
-      "published": "2026-11-29T01:15:00+00:00"
-     },
-     {
-      "title": "Bangladesh turmoil returns as bank branches burn | Opinion – Deseret News",
-      "url": "https://www.deseret.com/opinion/2026/11/28/violence-hits-grameen-bank-in-bangladesh/",
-      "domain": "deseret.com",
-      "country": "",
-      "published": "2026-11-29T01:15:00+00:00"
-     },
-     {
-      "title": "Marisa Peñaloza",
-      "url": "https://www.publicradioeast.org/people/marisa-penaloza",
-      "domain": "publicradioeast.org",
-      "country": "United States",
-      "published": "2026-11-29T01:15:00+00:00"
-     },
-     {
-      "title": "Eurozone leaders back Hernández de Cos as next ECB chief , reports say",
-      "url": "http://www.asiabulletin.com/news/279461087/eurozone-leaders-back-hernandez-de-cos-as-next-ecb-chief-reports-say",
-      "domain": "asiabulletin.com",
-      "country": "China",
-      "published": "2026-11-29T01:15:00+00:00"
-     },
-     {
-      "title": "Iran security chief warns against foreign interference in economic ties with Iraq",
-      "url": "http://www.iranherald.com/news/279471753/iran-security-chief-warns-against-foreign-interference-in-economic-ties-with-iraq",
-      "domain": "iranherald.com",
-      "country": "Iran",
-      "published": "2026-11-28T22:45:00+00:00"
-     },
-     {
-      "title": "All you need to know about touring northern Israel",
-      "url": "https://www.jpost.com/travel/article-916245",
-      "domain": "jpost.com",
-      "country": "Israel",
-      "published": "2026-11-28T22:45:00+00:00"
-     }
-    ],
-    "transporte_maritimo": [
-     {
-      "title": "AP News in Brief at 12 : 04 a . m . EST",
-      "url": "http://www.idahostatejournal.com/news/national/ap-news-in-brief-at-12-04-a-m-est/article_b5781a8e-0523-5cfc-b319-69dd23622156.html",
-      "domain": "idahostatejournal.com",
-      "country": "United States",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "Iran navy says oil tanker caught fire after hitting naval mine in restricted zone east of Strait of Hormuz",
-      "url": "https://news.webindia123.com/news/Articles/World/20261129/4525914.html",
-      "domain": "news.webindia123.com",
-      "country": "India",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "From Paykan to Dena : Araghchi highlights Iran Navy role in Strait of Hormuz",
-      "url": "http://www.iranherald.com/news/279471820/from-paykan-to-dena-araghchi-highlights-iran-navy-role-in-strait-of-hormuz",
-      "domain": "iranherald.com",
-      "country": "Iran",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "India Russian oil imports slide as West Asia supplies recover , refiners diversify crude sourcing",
-      "url": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece",
-      "domain": "thehindubusinessline.com",
-      "country": "India",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "Iranian army chief asserts Strait of Hormuz to",
-      "url": "http://www.iranherald.com/news/279471826/iranian-army-chief-asserts-strait-of-hormuz-to-remain-closed-until-tehran-conditions-are-met",
-      "domain": "iranherald.com",
-      "country": "Iran",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "Iranian army says tanker catches fire after hitting mine in Hormuz",
-      "url": "https://news.az/news/iranian-army-says-tanker-catches-fire-after-hitting-mine-in-hormuz",
-      "domain": "news.az",
-      "country": "Azerbaijan",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "India Russian oil imports slide as Middle East  supplies recover , refiners diversify crude sourcing",
-      "url": "https://www.dailyexcelsior.com/indias-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing/",
-      "domain": "dailyexcelsior.com",
-      "country": "India",
-      "published": "2026-11-29T06:30:00+00:00"
-     },
-     {
-      "title": "Explosion  in sightings of dangerous jellyfish off Malta",
-      "url": "https://timesofmalta.com/article/explosion-sightings-dangerous-jellyfish-off-malta.1137845",
-      "domain": "timesofmalta.com",
-      "country": "Malta",
-      "published": "2026-11-29T06:30:00+00:00"
-     },
-     {
-      "title": "India cuts Russian oil imports as refiners diversify crude oil sourcing",
-      "url": "https://www.business-standard.com/economy/news/india-cuts-russian-oil-imports-as-refiners-diversify-crude-oil-sourcing-126112900130_1.html",
-      "domain": "business-standard.com",
-      "country": "India",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "Iran navy says oil tanker caught fire after hitting naval mine in restricted zone east of Strait of Hormuz",
-      "url": "https://aninews.in/news/world/middle-east/irans-navy-says-oil-tanker-caught-fire-after-hitting-naval-mine-in-restricted-zone-east-of-strait-of-hormuz20261129103023/",
-      "domain": "aninews.in",
-      "country": "India",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "AP News in Brief at 12 : 04 a . m . EST – Winnipeg Free Press",
-      "url": "https://www.winnipegfreepress.com/world/2026/11/29/ap-news-in-brief-at-1204-a-m-est-516",
-      "domain": "winnipegfreepress.com",
-      "country": "Canada",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "Endurance swimmer Lewis Pugh completes 15km Strait of Hormuz swim to spotlight war ‑ driven environmental damage",
-      "url": "https://kenya-today.com/report-endurance-swimmer-lewis-pugh-completes-15km-strait-of-hormuz-swim-to-spotlight-wardriven-environmental-damage-35019/",
-      "domain": "kenya-today.com",
-      "country": "Kenya",
-      "published": "2026-11-29T05:45:00+00:00"
-     },
-     {
-      "title": "Families cut food , bills and recreation to survive : Makes no sense to buy chicken for $80 anymore",
-      "url": "https://www.cnc3.co.tt/families-cut-food-bills-and-recreation-to-survive-makes-no-sense-to-buy-chicken-for-80-anymore/",
-      "domain": "cnc3.co.tt",
-      "country": "Trinidad and Tobago",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "From Paykan to Dena : Araghchi highlights Iran Navy role in Strait of Hormuz",
-      "url": "http://www.middleeaststar.com/news/279471820/from-paykan-to-dena-araghchi-highlights-iran-navy-role-in-strait-of-hormuz",
-      "domain": "middleeaststar.com",
-      "country": "Syria",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "Israel - Gaza news today : 2 watchmen for Doctors Without Borders killed in Israeli strike in Gaza Strip",
-      "url": "https://abc7chicago.com/post/israel-gaza-news-today-2-watchmen-doctors-borders-killed-israeli-strike-strip/20097640/",
-      "domain": "abc7chicago.com",
-      "country": "United States",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "Saudi Arabia Under Pressure : The Houthis , Iran , and the New Battle for the Red Sea",
-      "url": "https://www.pressenza.com/2026/11/saudi-arabia-under-pressure-the-houthis-iran-and-the-new-battle-for-the-red-sea/",
-      "domain": "pressenza.com",
-      "country": "United States",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "From Paykan to Dena : Araghchi highlights Iran Navy role in Strait of Hormuz",
-      "url": "http://www.arabherald.com/news/279471820/from-paykan-to-dena-araghchi-highlights-iran-navy-role-in-strait-of-hormuz",
-      "domain": "arabherald.com",
-      "country": "Syria",
-      "published": "2026-11-29T03:30:00+00:00"
-     },
-     {
-      "title": "Iranian army chief asserts Strait of Hormuz to",
-      "url": "http://www.arabherald.com/news/279471826/iranian-army-chief-asserts-strait-of-hormuz-to-remain-closed-until-tehran-conditions-are-met",
-      "domain": "arabherald.com",
-      "country": "Syria",
-      "published": "2026-11-29T03:30:00+00:00"
-     },
-     {
-      "title": "Starving Britain : What climate change means for food supplies",
-      "url": "https://socialistworker.co.uk/environment/starving-britain-what-climate-change-means-for-food-supplies/",
-      "domain": "socialistworker.co.uk",
-      "country": "United Kingdom",
-      "published": "2026-11-29T02:30:00+00:00"
-     },
-     {
-      "title": "Houthis claim attacks on Riyadh airport and energy sites in Saudi Arabia",
-      "url": "https://www.irishtimes.com/world/middle-east/2026/11/28/houthis-claim-attacks-on-riyadh-airport-and-energy-sites-in-saudi-arabia/",
-      "domain": "irishtimes.com",
-      "country": "Ireland",
-      "published": "2026-11-29T01:45:00+00:00"
-     },
-     {
-      "title": "Coalition Forces Conduct Precision Strike Against Houthi Military Infrastructure",
-      "url": "https://www.khabaragency.net/news256393.html",
-      "domain": "khabaragency.net",
-      "country": "Yemen",
-      "published": "2026-11-29T01:45:00+00:00"
-     },
-     {
-      "title": "EPA says initial lab results show lead detonation in Iowa did not increase lead in drinking water",
-      "url": "https://www.ktvo.com/news/local/epa-says-initial-lab-results-show-lead-detonation-in-iowa-did-not-increase-lead-in/article_3e44db9c-0d02-47f8-a979-cd1538be725b.html",
-      "domain": "ktvo.com",
-      "country": "United States",
-      "published": "2026-11-29T01:45:00+00:00"
-     },
-     {
-      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff",
-      "url": "https://www.inquirer.com/news/nation-world/gaza-israel-strike-doctors-without-borders-staff-dead-houthis-saudi-arabia-yemen-west-bank-bethlehem-20261128.html",
-      "domain": "inquirer.com",
-      "country": "",
-      "published": "2026-11-28T22:45:00+00:00"
-     },
-     {
-      "title": "Saudi Arabia intercepts missiles from Houthis",
-      "url": "https://www.merimbulanewsweekly.com.au/story/9399928/saudi-arabia-intercepts-missiles-from-houthis/",
-      "domain": "merimbulanewsweekly.com.au",
-      "country": "Australia",
-      "published": "2026-11-28T22:30:00+00:00"
-     },
-     {
-      "title": "Saudi Arabia intercepts missiles from Houthis",
-      "url": "https://www.sconeadvocate.com.au/story/9399928/saudi-arabia-intercepts-missiles-from-houthis/",
-      "domain": "sconeadvocate.com.au",
-      "country": "Australia",
-      "published": "2026-11-28T22:30:00+00:00"
-     },
-     {
-      "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh",
-      "url": "http://www.jpost.com/middle-east/article-916404",
-      "domain": "jpost.com",
-      "country": "Israel",
-      "published": "2026-11-28T22:30:00+00:00"
-     },
-     {
-      "title": "Saudi Arabia intercepts missiles from Houthis",
-      "url": "https://www.westernadvocate.com.au/story/9399928/saudi-arabia-intercepts-missiles-from-houthis/",
-      "domain": "westernadvocate.com.au",
-      "country": "Australia",
-      "published": "2026-11-28T22:30:00+00:00"
-     },
-     {
-      "title": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book",
-      "url": "https://wardheernews.com/sex-drugs-israeli-tech-and-trump-rivalries-five-explosive-claims-from-kushner-uae-book/",
-      "domain": "wardheernews.com",
-      "country": "Somalia",
-      "published": "2026-11-28T22:15:00+00:00"
-     },
-     {
-      "title": "Saudi Arabia intercepts missiles from Houthis",
-      "url": "https://www.illawarramercury.com.au/story/9399928/saudi-arabia-intercepts-missiles-from-houthis/",
-      "domain": "illawarramercury.com.au",
-      "country": "Australia",
-      "published": "2026-11-28T22:15:00+00:00"
-     },
-     {
-      "title": "Hobos / homeless : Going from  King of the Road  to the dregs of civilized society",
-      "url": "https://www.turlockjournal.com/opinion/editorial/hoboshomeless-going-from-king-of-the-road-to-the-dregs-of-civilized-society/",
-      "domain": "turlockjournal.com",
-      "country": "United States",
-      "published": "2026-11-28T22:15:00+00:00"
-     },
-     {
-      "title": "Iran president admits US economic warfare is more difficult than destruction caused by missiles",
-      "url": "https://fortune.com/2026/11/28/iran-economy-us-blockade-economic-warfare-rationing-food-fuel-subsidies-inflation-oil-revenue/",
-      "domain": "fortune.com",
-      "country": "United States",
-      "published": "2026-11-28T22:15:00+00:00"
-     },
-     {
-      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff , and other Mideast news",
-      "url": "https://www.butlereagle.com/20261128/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-mideast-news/",
-      "domain": "butlereagle.com",
-      "country": "United States",
-      "published": "2026-11-28T22:15:00+00:00"
-     },
-     {
-      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff , and other Mideast news",
-      "url": "http://www.goskagit.com/news/nation/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-mideast-news/article_bec4fbc8-b5a6-5dfc-9331-9234ccbaa7ed.html",
-      "domain": "goskagit.com",
-      "country": "United States",
-      "published": "2026-11-28T22:15:00+00:00"
-     },
-     {
-      "title": "JD Vance is wrong : Israel was not a major factor in Republican losses",
-      "url": "https://www.heritagefl.com/story/2026/11/27/opinions/jd-vance-is-wrong-israel-was-not-a-major-factor-in-republican-losses/24350.html",
-      "domain": "heritagefl.com",
-      "country": "Israel",
-      "published": "2026-11-28T22:15:00+00:00"
-     },
-     {
-      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff",
-      "url": "https://www.chicagotribune.com/2026/11/28/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff/",
-      "domain": "chicagotribune.com",
-      "country": "United States",
-      "published": "2026-11-28T21:15:00+00:00"
-     },
-     {
-      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff , and other Mideast news",
-      "url": "https://www.pilotonline.com/2026/11/28/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-mideast-news/",
-      "domain": "pilotonline.com",
-      "country": "United States",
-      "published": "2026-11-28T21:15:00+00:00"
-     },
-     {
-      "title": "Saudi - led coalition says it destroys assets supporting Houthi attacks",
-      "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroys-assets-supporting-houthi-attacks/4141703",
-      "domain": "aa.com.tr",
-      "country": "Turkey",
-      "published": "2026-11-28T21:15:00+00:00"
-     },
-     {
-      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff , and other Mideast news",
-      "url": "https://www.dailygazette.com/ap/national/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-mideast-news/article_796ae1a8-1db3-54ae-a3e4-9a46c2f4153d.html",
-      "domain": "dailygazette.com",
-      "country": "United States",
-      "published": "2026-11-28T20:30:00+00:00"
-     },
-     {
-      "title": "Six Armed Individuals Reportedly Board Merchant Vessel Off Somalia in Gulf of Aden",
-      "url": "https://horseedmedia.net/six-armed-individuals-reportedly-board-merchant-vessel-off-somalia-in-gulf-of-aden/428097/",
-      "domain": "horseedmedia.net",
-      "country": "Somalia",
-      "published": "2026-11-28T20:30:00+00:00"
-     },
-     {
-      "title": "Preliminary tests show no lead in water bodies near Iowa detonation , EPA says",
-      "url": "https://www.wsmv.com/2026/11/28/epa-releases-preliminary-results-lead-levels-water-supplies-following-iowa-detonation/",
-      "domain": "wsmv.com",
-      "country": "United States",
-      "published": "2026-11-28T20:30:00+00:00"
-     }
-    ],
-    "produccion_agroindustrial": [
-     {
-      "title": "Afeni expands Customs enforcement , takes fight to drug , Wildlife traffickers",
-      "url": "https://www.vanguardngr.com/2026/11/afeni-expands-customs-enforcement-takes-fight-to-drug-wildlife-traffickers/",
-      "domain": "vanguardngr.com",
-      "country": "Nigeria",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "Food for feed : Fish farming and the struggle to police seafood supply chains",
-      "url": "https://www.rappler.com/environment/food-for-feed-fish-farming-struggle-police-seafood-supply-chains/",
-      "domain": "rappler.com",
-      "country": "Philippines",
-      "published": "2026-11-29T07:15:00+00:00"
-     },
-     {
-      "title": "Families cut food , bills and recreation to survive : Makes no sense to buy chicken for $80 anymore",
-      "url": "https://www.cnc3.co.tt/families-cut-food-bills-and-recreation-to-survive-makes-no-sense-to-buy-chicken-for-80-anymore/",
-      "domain": "cnc3.co.tt",
-      "country": "Trinidad and Tobago",
-      "published": "2026-11-29T04:15:00+00:00"
-     },
-     {
-      "title": "Telangana Neta Natter | Revanth Warns Against Eggs Making Burji Of Budgets",
-      "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-neta-natter-revanth-warns-against-eggs-making-burji-of-budgets-2008897",
-      "domain": "deccanchronicle.com",
-      "country": "India",
-      "published": "2026-11-28T22:15:00+00:00"
-     },
-     {
-      "title": "Every family can take one action today . - Pakistan Today",
-      "url": "https://www.pakistantoday.com.pk/2026/11/28/one-health-one-action",
-      "domain": "pakistantoday.com.pk",
-      "country": "Pakistan",
-      "published": "2026-11-28T19:45:00+00:00"
-     },
-     {
-      "title": "Turning Local Potatoes into High - Value Products : Sensitar Advances Tongliao Potato Flakes Project Toward Commissioning",
-      "url": "https://www.potatopro.com/news/2026/turning-local-potatoes-high-value-products-sensitar-advances-tongliao-potato-flakes",
-      "domain": "potatopro.com",
-      "country": "United States",
-      "published": "2026-11-28T19:45:00+00:00"
-     },
-     {
-      "title": "GEF - backed projects cultivate food security , youth opportunity , climate resilience",
-      "url": "https://barbadostoday.bb/2026/11/28/gef-backed-projects-cultivate-food-security-youth-opportunity-climate-resilience/",
-      "domain": "barbadostoday.bb",
-      "country": "Barbados",
-      "published": "2026-11-28T16:15:00+00:00"
-     },
-     {
-      "title": "Susan Monshaw : NC sweetpotatoes are both superfood and economic powerhouse",
-      "url": "http://www.reflector.com/features/columnists/susan-monshaw-nc-sweetpotatoes-are-both-superfood-and-economic-powerhouse/article_1999690d-e922-48c6-8f0e-1681fa42116d.html",
-      "domain": "reflector.com",
-      "country": "United States",
-      "published": "2026-11-28T14:45:00+00:00"
-     },
-     {
-      "title": "South Africans to Spend Record US$18 . 8bn",
-      "url": "https://www.riotimesonline.com/south-africa-record-festive-spending-2026/",
-      "domain": "riotimesonline.com",
-      "country": "Brazil",
-      "published": "2026-11-28T13:45:00+00:00"
-     },
-     {
-      "title": "newsroomamerica . com",
-      "url": "https://newsroomamerica.com/?before=125279",
-      "domain": "newsroomamerica.com",
-      "country": "United States",
-      "published": "2026-11-28T10:45:00+00:00"
-     },
-     {
-      "title": "FG targets $3 . 2bn beef export market , modernises livestock sector",
-      "url": "https://www.vanguardngr.com/2026/11/fg-targets-3-2bn-beef-export-market-modernises-livestock-sector/",
-      "domain": "vanguardngr.com",
-      "country": "Nigeria",
-      "published": "2026-11-28T10:15:00+00:00"
-     },
-     {
-      "title": "No Major Price Spike Expected for Chicken This Festive Season , Says Poultry Association",
-      "url": "https://www.lankanewspapers.com/2026/11/28/no-major-price-spike-expected-for-chicken-this-festive-season-says-poultry-association",
-      "domain": "lankanewspapers.com",
-      "country": "Sri Lanka",
+      "title": "How Italy Prosecco growers are adapting to climate change",
+      "url": "https://cyprus-mail.com/2026/11/28/prosecco-defies-extreme-heat-but-at-a-price",
+      "domain": "cyprus-mail.com",
+      "country": "Cyprus",
       "published": "2026-11-28T09:45:00+00:00"
      },
      {
-      "title": "Pakistan and Qatar Explore Long - Term Agricultural Partnerships",
-      "url": "https://newsmakers.pk/pakistan-and-qatar-explore-long-term-agricultural-partnerships/",
-      "domain": "newsmakers.pk",
-      "country": "Pakistan",
-      "published": "2026-11-28T09:45:00+00:00"
-     },
-     {
-      "title": "Brazil Rebukes Macron  Doped Meat  Remark Amid EU ‑ Mercosur Trade Tensions",
-      "url": "https://kenya-today.com/report-brazil-rebukes-macrons-doped-meat-remark-amid-eumercosur-trade-tensions-34642/",
-      "domain": "kenya-today.com",
-      "country": "Kenya",
-      "published": "2026-11-28T06:30:00+00:00"
-     },
-     {
-      "title": "Ethanol policy reset : What does the shift in feedstock priorities mean for sugar mills and farmers ?",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/ethanol-policy-reset-what-does-the-shift-in-feedstock-priorities-mean-for-sugar-mills-and-farmers/article71751156.ece",
-      "domain": "thehindubusinessline.com",
+      "title": "Crop , water planning crucial to tackle drought",
+      "url": "https://www.thehitavada.com/Encyc/2026/11/28/crop-water-planning-crucial-to-tackle-drought.html",
+      "domain": "thehitavada.com",
       "country": "India",
+      "published": "2026-11-28T08:30:00+00:00"
+     },
+     {
+      "title": "Climate change and AI",
+      "url": "https://www.geo.tv/latest/692964-climate-change-and-ai",
+      "domain": "geo.tv",
+      "country": "Pakistan",
+      "published": "2026-11-28T08:30:00+00:00"
+     },
+     {
+      "title": "Hunger crisis : UN warns of worsening conditions in 16 countries - Shafaqna English",
+      "url": "https://en.shafaqna.com/495418/hunger-crisis-un-warns/",
+      "domain": "en.shafaqna.com",
+      "country": "Saudi Arabia",
+      "published": "2026-11-28T08:15:00+00:00"
+     },
+     {
+      "title": "Cacti as landscape plants | The Real Dirt",
+      "url": "https://www.advocate-news.com/2026/11/27/cacti-as-landscape-plants-the-real-dirt-3/",
+      "domain": "advocate-news.com",
+      "country": "United States",
       "published": "2026-11-28T05:15:00+00:00"
      },
      {
-      "title": "Chidozie Anyiro and the Business of Nigeria Livestock Economy – THISDAYLIVE",
-      "url": "https://www.thisdaylive.com/2026/11/28/chidozie-anyiro-and-the-business-of-nigerias-livestock-economy/",
-      "domain": "thisdaylive.com",
-      "country": "Nigeria",
-      "published": "2026-11-28T05:15:00+00:00"
-     },
-     {
-      "title": "U of I scientist to lead industry partnerships for international fish innovation lab",
-      "url": "https://www.kpvi.com/news/regional_news/u-of-i-scientist-to-lead-industry-partnerships-for-international-fish-innovation-lab/article_9c60b81f-d7b7-5984-9561-1a378a0fcc87.html",
-      "domain": "kpvi.com",
+      "title": "Cacti as landscape plants | The Real Dirt",
+      "url": "https://www.willitsnews.com/2026/11/27/cacti-as-landscape-plants-the-real-dirt-3/",
+      "domain": "willitsnews.com",
       "country": "United States",
       "published": "2026-11-28T04:45:00+00:00"
      },
      {
-      "title": "Shoppers visit AgriFair in Accra to buy produce from 150 exhibitors – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
-      "url": "https://thestatesmanonline.com/shoppers-visit-agrifair-in-accra-to-buy-produce-from-150-exhibitors/",
-      "domain": "thestatesmanonline.com",
-      "country": "Ghana",
-      "published": "2026-11-28T04:30:00+00:00"
-     },
-     {
-      "title": "Agricultural producer prices fall 7 . 3 % in Q3",
-      "url": "https://tribune.net.ph/2026/11/28/agricultural-producer-prices-fall-73-in-q3",
-      "domain": "tribune.net.ph",
-      "country": "Philippines",
-      "published": "2026-11-28T02:30:00+00:00"
-     },
-     {
-      "title": "Pitman sought a billion gallons a year . Its wells faced a cutoff . The water board changed the rule .",
-      "url": "https://lufkindailynews.com/news/local/pitman-sought-a-billion-gallons-a-year-its-wells-faced-a-cutoff-the-water-board/article_633a228d-1ccb-59a9-8e25-e6aa1afb81c5.html",
-      "domain": "lufkindailynews.com",
+      "title": "Severe Weather Update : Heavy Rain For Eastern Australia",
+      "url": "https://www.miragenews.com/severe-weather-update-heavy-rain-for-eastern-1785089/",
+      "domain": "miragenews.com",
       "country": "United States",
-      "published": "2026-11-28T00:15:00+00:00"
+      "published": "2026-11-28T04:45:00+00:00"
      },
      {
-      "title": "Worthplaying |  Bellwright  Free Update In December , Will Add Horses , Overhauled Farms And More",
-      "url": "https://worthplaying.com/article/2026/11/27/news/151531-bellwright-free-update-in-december-will-add-horses-overhauled-farms-and-more-trailer/",
-      "domain": "worthplaying.com",
-      "country": "United States",
-      "published": "2026-11-28T00:15:00+00:00"
-     },
-     {
-      "title": "Food glut causes financial losses for Ghanaian farmers and traders – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
-      "url": "https://thestatesmanonline.com/food-glut-causes-financial-losses-for-ghanaian-farmers-and-traders/",
-      "domain": "thestatesmanonline.com",
-      "country": "Ghana",
-      "published": "2026-11-27T23:45:00+00:00"
-     },
-     {
-      "title": "Agriculture price index declines 7 . 3 % in Q3",
-      "url": "https://www.manilatimes.net/2026/11/28/business/top-business/agriculture-price-index-declines-73-in-q3/2479297",
-      "domain": "manilatimes.net",
-      "country": "Philippines",
-      "published": "2026-11-27T22:45:00+00:00"
-     },
-     {
-      "title": "newsroomamerica . com",
-      "url": "https://newsroomamerica.com/?before=125267",
-      "domain": "newsroomamerica.com",
-      "country": "United States",
+      "title": "El Niño can fan wildfire risk , is Alberta ready ?",
+      "url": "https://calgaryherald.com:443/news/el-nino-can-fan-wildfire-risk-is-alberta-ready/wcm/e45536f3-9197-49d9-84b4-1889dc9d59d6",
+      "domain": "calgaryherald.com",
+      "country": "Canada",
       "published": "2026-11-27T22:30:00+00:00"
      },
      {
-      "title": "newsroomamerica . com",
-      "url": "https://newsroomamerica.com/?before=125164",
-      "domain": "newsroomamerica.com",
-      "country": "United States",
-      "published": "2026-11-27T20:30:00+00:00"
-     },
-     {
-      "title": "US tariffs : India gets an edge over China , Vietnam , Bangladesh but what must New Delhi do to secure it ?",
-      "url": "https://www.livemint.com/economy/us-tariffs-india-gets-an-edge-over-china-vietnam-bangladesh-but-what-must-new-delhi-do-to-secure-it-11795754423053.html",
-      "domain": "livemint.com",
+      "title": "Rambutan traders in Keralam flesh out harvest deals before trees bloom",
+      "url": "https://www.newindianexpress.com/states/kerala/2026/Nov/27/rambutan-traders-in-keralam-flesh-out-harvest-deals-before-trees-bloom",
+      "domain": "newindianexpress.com",
       "country": "India",
-      "published": "2026-11-27T06:30:00+00:00"
-     },
-     {
-      "title": "Buffel grass will not be listed as a national weed priority | Stock Journal",
-      "url": "https://www.stockjournal.com.au/story/9399625/buffel-grass-will-not-be-listed-as-a-national-weed-priority/",
-      "domain": "stockjournal.com.au",
-      "country": "Australia",
       "published": "2026-11-27T06:30:00+00:00"
      },
      {
@@ -1347,45 +1114,46 @@
       "published": "2026-11-27T06:30:00+00:00"
      },
      {
-      "title": "US tariff threat clouds India export outlook ; MSMEs seek relief amid uncertainty over orders",
-      "url": "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/us-tariff-threat-clouds-indias-export-outlook-msmes-seek-relief-amid-uncertainty-over-orders/articleshow/136211144.cms",
-      "domain": "economictimes.indiatimes.com",
-      "country": "India",
-      "published": "2026-11-27T06:30:00+00:00"
+      "title": "Major Drought Persists in Maine as Winter Sets In",
+      "url": "https://coast931.com/news/074470-major-drought-persists-in-maine-as-winter-sets-in/",
+      "domain": "coast931.com",
+      "country": "United States",
+      "published": "2026-11-27T05:30:00+00:00"
      },
      {
-      "title": "Macron Calls Brazilian Beef  Doped ; EU Ban Is 12 Weeks Old",
-      "url": "https://www.riotimesonline.com/macron-brazilian-beef-doped-eu-ban-mercosur-2026/",
-      "domain": "riotimesonline.com",
-      "country": "Brazil",
-      "published": "2026-11-27T01:45:00+00:00"
+      "title": "Containment lambing pays off for Temora producer Justin Dunn | Stock Journal",
+      "url": "https://www.stockjournal.com.au/story/9394058/containment-lambing-pays-off-for-temora-producer-justin-dunn/",
+      "domain": "stockjournal.com.au",
+      "country": "Australia",
+      "published": "2026-11-27T02:15:00+00:00"
      },
      {
-      "title": "Brazil Rail Starts Hauling Ethanol Feed",
-      "url": "https://www.riotimesonline.com/rumo-inpasa-ddgs-rail-santos-2026/",
-      "domain": "riotimesonline.com",
-      "country": "Brazil",
-      "published": "2026-11-27T01:45:00+00:00"
-     },
-     {
-      "title": "FoodAg signs $168m in deals , MoUs",
-      "url": "https://tribune.com.pk/story/2642551/foodag-signs-168m-in-deals-mous",
-      "domain": "tribune.com.pk",
-      "country": "Pakistan",
+      "title": "Containment lambing pays off for Temora producer Justin Dunn | Queensland Country Life",
+      "url": "https://www.queenslandcountrylife.com.au/story/9394058/containment-lambing-pays-off-for-temora-producer-justin-dunn/",
+      "domain": "queenslandcountrylife.com.au",
+      "country": "Australia",
       "published": "2026-11-27T01:15:00+00:00"
      },
      {
-      "title": "Food security : Young Nigerians urged to embrace agric",
-      "url": "https://punchng.com/food-security-young-nigerians-urged-to-embrace-agric/",
-      "domain": "punchng.com",
-      "country": "Nigeria",
-      "published": "2026-11-27T01:15:00+00:00"
+      "title": "AFA - Thanksgiving : 405 Years Celebrating God Providence",
+      "url": "https://afa.net/the-stand/faith/2026/11/thanksgiving-405-years-celebrating-gods-providence/",
+      "domain": "afa.net",
+      "country": "United States",
+      "published": "2026-11-27T00:45:00+00:00"
+     },
+     {
+      "title": "Containment lambing pays off for Temora producer Justin Dunn | Stock & Land",
+      "url": "https://www.stockandland.com.au/story/9394058/containment-lambing-pays-off-for-temora-producer-justin-dunn/",
+      "domain": "stockandland.com.au",
+      "country": "Australia",
+      "published": "2026-11-26T23:45:00+00:00"
      }
     ]
    },
    "errors": {
-    "comercio_internacional": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "commodities_agricolas": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "geopolitica": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "produccion_agroindustrial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "economia_mundial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
    }
   }
