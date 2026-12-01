@@ -1,5 +1,22 @@
 [
  {
+  "id": "6eff4b08f81e",
+  "indicator": "cp-ormuz",
+  "name": "Punto crítico logístico",
+  "group": "logistica",
+  "date": "2026-12-01",
+  "rule": "evento_riesgo",
+  "severity": "alto",
+  "title": "Estrecho de Ormuz: 1 titular(es) en las últimas horas",
+  "evidence": "Titular principal: “More Hormuz Cat -&- Mouse : US Strikes IRGC Mine - Laying Vessel Amid Fresh Tanker Explosions” (zerohedge.com). Señal de prensa: confirmar con la autoridad o naviera.",
+  "action": "Consultar con navieras/agentes el impacto en tiempos de tránsito",
+  "source": "zerohedge.com",
+  "url": "http://www.zerohedge.com/geopolitical/more-hormuz-cat-and-mouse-us-strikes-irgc-mine-laying-vessel-amid-more-tanker",
+  "frequency": "evento",
+  "official": false,
+  "first_seen": "2026-11-30T23:49:32-06:00"
+ },
+ {
   "id": "6205bd21b493",
   "indicator": "cp-mar_rojo",
   "name": "Punto crítico logístico",
