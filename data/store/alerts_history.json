@@ -1,5 +1,37 @@
 [
  {
+  "indicator": "oni",
+  "name": "Índice Oceánico El Niño (ONI)",
+  "group": "clima",
+  "date": "2026-10-01",
+  "source": "NOAA Climate Prediction Center",
+  "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+  "frequency": "mensual",
+  "id": "9730af45b435",
+  "rule": "cambio_mensual",
+  "severity": "informativo",
+  "title": "Índice Oceánico El Niño (ONI): +8.8% vs. el mes anterior (promedio mensual)",
+  "evidence": "2.51 (2026-09) → 2.73 (2026-10). Umbral ±8.0%.",
+  "action": "Actualizar el costo estándar de la materia prima en el presupuesto y en el simulador.",
+  "first_seen": "2026-12-03T22:23:57-06:00"
+ },
+ {
+  "indicator": "oni",
+  "name": "Índice Oceánico El Niño (ONI)",
+  "group": "clima",
+  "date": "2026-10-01",
+  "source": "NOAA Climate Prediction Center",
+  "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+  "frequency": "mensual",
+  "id": "ceef52d2c2db",
+  "rule": "anomalia_z",
+  "severity": "informativo",
+  "title": "Índice Oceánico El Niño (ONI): valor atípico (+2.9 desviaciones estándar)",
+  "evidence": "Último valor 2.73 frente a la media de referencia. Umbral ±2.0 σ.",
+  "action": "Verificar en la fuente original y buscar el evento que explica el movimiento.",
+  "first_seen": "2026-12-03T22:23:57-06:00"
+ },
+ {
   "indicator": "harina_soya",
   "name": "Harina de soya",
   "group": "agricola",
