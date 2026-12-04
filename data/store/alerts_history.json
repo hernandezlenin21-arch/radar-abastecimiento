@@ -1,5 +1,22 @@
 [
  {
+  "id": "e84c9ff4bf99",
+  "indicator": "cp-ormuz",
+  "name": "Punto crítico logístico",
+  "group": "logistica",
+  "date": "2026-12-04",
+  "rule": "evento_riesgo",
+  "severity": "alto",
+  "title": "Estrecho de Ormuz: 5 titular(es) en las últimas horas",
+  "evidence": "Titular principal: “Live Updates : Iran claims more tankers hitting sea mines in Hormuz as US blockade continues to redirect vessels – Ya Libnan” (yalibnan.com). Señal de prensa: confirmar con la autoridad o naviera.",
+  "action": "Consultar con navieras/agentes el impacto en tiempos de tránsito",
+  "source": "yalibnan.com",
+  "url": "https://yalibnan.com/2026/12/04/live-updates-iran-claims-more-tankers-hitting-irgc-sea-mines-in-hormuz-as-us-blockade-continues-to-redirect-vessels/",
+  "frequency": "evento",
+  "official": false,
+  "first_seen": "2026-12-04T16:32:16-06:00"
+ },
+ {
   "indicator": "oni",
   "name": "Índice Oceánico El Niño (ONI)",
   "group": "clima",
