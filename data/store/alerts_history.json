@@ -1,5 +1,22 @@
 [
  {
+  "id": "f28ae93319a0",
+  "indicator": "cp-mar_rojo",
+  "name": "Punto crítico logístico",
+  "group": "logistica",
+  "date": "2026-12-05",
+  "rule": "evento_riesgo",
+  "severity": "alto",
+  "title": "Mar Rojo / Bab el-Mandeb: 1 titular(es) en las últimas horas",
+  "evidence": "Titular principal: “Houthis Threaten to Strike Saudi Aramco HQ and Riyadh Skyscraper” (opinionnigeria.com). Señal de prensa: confirmar con la autoridad o naviera.",
+  "action": "Consultar con navieras/agentes el impacto en tiempos de tránsito",
+  "source": "opinionnigeria.com",
+  "url": "https://www.opinionnigeria.com/houthis-threaten-to-strike-riyadh-landmark-aramco-headquarters-in-saudi-arabia/",
+  "frequency": "evento",
+  "official": false,
+  "first_seen": "2026-12-06T01:40:04-06:00"
+ },
+ {
   "indicator": "usd_index",
   "name": "Índice del dólar (amplio, nominal)",
   "group": "macro",
