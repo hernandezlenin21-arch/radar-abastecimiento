@@ -1,7 +1,7 @@
 {
  "nhc": {
   "ok": true,
-  "at": "2026-12-05T12:03:42-06:00",
+  "at": "2026-12-05T18:10:04-06:00",
   "data": {
    "storms": [],
    "url": "https://www.nhc.noaa.gov/"
@@ -9,7 +9,7 @@
  },
  "enso": {
   "ok": true,
-  "at": "2026-12-05T12:03:42-06:00",
+  "at": "2026-12-05T18:10:04-06:00",
   "data": {
    "status": "El Ni&ntilde;o Advisory &nbsp;",
    "synopsis_en": "&nbsp; El Ni&ntilde;o continues to strengthen, with a strong-to-very strong El Ni&ntilde;o likely through January-March 2027 (remaining greater than a 79&#37; chance).",
@@ -18,16 +18,16 @@
  },
  "news": {
   "ok": true,
-  "at": "2026-12-05T12:03:42-06:00",
+  "at": "2026-12-05T18:10:04-06:00",
   "data": {
    "raw": {
     "commodities_agricolas": [
      {
-      "title": "Global Food Price Index Falls for Second Month as Maize and Sugar Prices Drop",
-      "url": "https://kenya-today.com/report-global-food-price-index-falls-for-second-month-as-maize-and-sugar-prices-drop-38519/",
-      "domain": "kenya-today.com",
-      "country": "Kenya",
-      "published": "2026-12-05T12:30:00+00:00"
+      "title": "India hikes rates sharply as inflation risks mount",
+      "url": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
+      "domain": "thedailystar.net",
+      "country": "Bangladesh",
+      "published": "2026-12-05T21:30:00+00:00"
      },
      {
       "title": "Hemraj Group Builds Rice Plants in Nigeria , Expands Export Reach Across Asia and Africa",
@@ -37,17 +37,24 @@
       "published": "2026-12-05T12:30:00+00:00"
      },
      {
-      "title": "FAO Food Price Index Falls in November on Maize , Sugar Dip",
-      "url": "https://www.miragenews.com/fao-food-price-index-falls-in-november-on-maize-1788749/",
-      "domain": "miragenews.com",
-      "country": "United States",
-      "published": "2026-12-04T11:00:00+00:00"
+      "title": "Global Food Price Index Falls for Second Month as Maize and Sugar Prices Drop",
+      "url": "https://kenya-today.com/report-global-food-price-index-falls-for-second-month-as-maize-and-sugar-prices-drop-38519/",
+      "domain": "kenya-today.com",
+      "country": "Kenya",
+      "published": "2026-12-05T12:30:00+00:00"
      },
      {
       "title": "Government cannot save every small abattoir , says Eagle",
       "url": "https://www.fwi.co.uk/news/government-cannot-save-every-small-abattoir-says-eagle",
       "domain": "fwi.co.uk",
       "country": "United Kingdom",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "FAO Food Price Index Falls in November on Maize , Sugar Dip",
+      "url": "https://www.miragenews.com/fao-food-price-index-falls-in-november-on-maize-1788749/",
+      "domain": "miragenews.com",
+      "country": "United States",
       "published": "2026-12-04T11:00:00+00:00"
      },
      {
@@ -142,27 +149,27 @@
       "published": "2026-12-03T00:30:00+00:00"
      }
     ],
-    "energia": [
+    "comercio_internacional": [
      {
-      "title": "Federal government continues pause on heavy vehicle road user charge increase",
-      "url": "https://www.cairnspost.com.au/news/breaking-news/federal-government-extends-freeze-on-heavy-vehicle-road-user-charge/news-story/9dad25a7cff1f6de8910518407b7176d?nk=42bb5ed0302346ab89a5af8d48b49fd4-1796473006",
-      "domain": "cairnspost.com.au",
-      "country": "Australia",
-      "published": "2026-12-05T12:30:00+00:00"
+      "title": "Border Patrol Chief gives blunt response to Native American tribe fighting Trump wall in court",
+      "url": "https://nypost.com/2026/12/05/us-news/border-patrol-chief-gives-blunt-response-to-native-american-tribe-fighting-trumps-wall-in-court/",
+      "domain": "nypost.com",
+      "country": "United States",
+      "published": "2026-12-05T21:30:00+00:00"
      },
      {
-      "title": "Localized ceasefire takes effect at Ukraine Zaporizhzhia nuclear plant to restore power supply",
-      "url": "https://aa.com.tr/en/russia-ukraine-war/localized-ceasefire-takes-effect-at-ukraines-zaporizhzhia-nuclear-plant-to-restore-power-supply/4148847",
-      "domain": "aa.com.tr",
-      "country": "Turkey",
-      "published": "2026-12-05T12:30:00+00:00"
+      "title": "Trump invokes Reagan as he defends Iran war , tariffs amid political setbacks",
+      "url": "https://www.koaa.com/politics/the-president/trump-invokes-reagan-as-he-defends-iran-war-tariffs-amid-political-setbacks",
+      "domain": "koaa.com",
+      "country": "United States",
+      "published": "2026-12-05T21:30:00+00:00"
      },
      {
-      "title": "Eyes turn to Fed rate decision after surprise US job losses",
-      "url": "https://aa.com.tr/en/economy/eyes-turn-to-fed-rate-decision-after-surprise-us-job-losses/4148756",
-      "domain": "aa.com.tr",
-      "country": "Turkey",
-      "published": "2026-12-05T12:30:00+00:00"
+      "title": "Trump Appears to Mix Up 2024 Election and 2026 Midterm Dates : What Past Speeches Reveal",
+      "url": "https://www.newsweek.com/trump-election-dates-mix-up-reagan-library-past-speeches-12797445",
+      "domain": "newsweek.com",
+      "country": "United States",
+      "published": "2026-12-05T21:30:00+00:00"
      },
      {
       "title": "Kenya Pipeline projects Sh93 . 68 billion over 25 ‑ year crude storage deal with Gulf Energy",
@@ -172,10 +179,31 @@
       "published": "2026-12-05T12:30:00+00:00"
      },
      {
-      "title": "Concerned India condemns attacks on commercial shipping , guarantees safety to its seafaring community",
-      "url": "https://ianslive.in/concerned-india-condemns-attacks-on-commercial-shipping-guarantees-safety-to-its-seafaring-community--20261204155253",
-      "domain": "ianslive.in",
-      "country": "India",
+      "title": "Dutch envoy Marisa Gerards hails 2026 strategic partnership with India , backs mid - 2027 rollout for India - EU FTA",
+      "url": "http://www.russiaherald.com/news/279483248/dutch-envoy-marisa-gerards-hails-2026-strategic-partnership-with-india-backs-mid-2027-rollout-for-india-eu-fta",
+      "domain": "russiaherald.com",
+      "country": "Russia",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Jake Johnson Win Gives Dems 260 Seats | Talk Radio 105 . 9",
+      "url": "https://talkradio1059.iheart.com/content/2026-12-04-jake-johnson-win-gives-dems-260-seats/",
+      "domain": "talkradio1059.iheart.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Jake Johnson Win Gives Dems 260 Seats",
+      "url": "https://klvi.iheart.com/content/2026-12-04-jake-johnson-win-gives-dems-260-seats/",
+      "domain": "klvi.iheart.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Jake Johnson Win Gives Dems 260 Seats | Talk Radio 1080",
+      "url": "https://talkradio1080.iheart.com/content/2026-12-04-jake-johnson-win-gives-dems-260-seats/",
+      "domain": "talkradio1080.iheart.com",
+      "country": "United States",
       "published": "2026-12-04T11:00:00+00:00"
      },
      {
@@ -193,53 +221,11 @@
       "published": "2026-12-04T11:00:00+00:00"
      },
      {
-      "title": "Indian Shares Snap Three - day Losing Streak",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/indian-shares-snap-three-day-losing-streak-1036824468",
-      "domain": "finanzen.ch",
-      "country": "Switzerland",
+      "title": "Jake Johnson Win Gives Dems 260 Seats | KFYR 550 AM / 99 . 7 FM",
+      "url": "https://kfyr.iheart.com/content/2026-12-04-jake-johnson-win-gives-dems-260-seats/",
+      "domain": "kfyr.iheart.com",
+      "country": "United States",
       "published": "2026-12-04T11:00:00+00:00"
-     },
-     {
-      "title": "Trump , admit your defeat  - IRGC shock in Hormuz , hell for 150 tankers - The US split in three over Iran and the $100  bomb",
-      "url": "https://www.bankingnews.gr/diethni/articles/914930/trump-admit-your-defeat-irgc-shock-in-hormuz-hell-for-150-tankers-the-us-split-in-three-over-iran-and-the-100-bomb",
-      "domain": "bankingnews.gr",
-      "country": "Greece",
-      "published": "2026-12-04T11:00:00+00:00"
-     },
-     {
-      "title": "Banaras - Made Locomotives Reach 11 Countries - TeluguPeople . com News",
-      "url": "https://www.telugupeople.com/news/news.asp?newsId=109761",
-      "domain": "telugupeople.com",
-      "country": "India",
-      "published": "2026-12-04T11:00:00+00:00"
-     },
-     {
-      "title": "Trump , admit your defeat  - IRGC shock in Hormuz , hell for 150 tankers - The US split in three over Iran and the $100  bomb",
-      "url": "https://www.bankingnews.gr/diethni/articles/914930/trump-admit-your-defeat-irgc-shock-in-hormuz-hell-for-150-tankers-the-us-split-in-three-over-iran-and-the-100-bomb%20title=",
-      "domain": "bankingnews.gr",
-      "country": "Greece",
-      "published": "2026-12-04T11:00:00+00:00"
-     },
-     {
-      "title": "RBI MPC : Gov Malhotra announces four measures to make foreign investments easier",
-      "url": "https://www.businesstoday.in/latest/economy/story/rbi-mpc-gov-malhotra-announces-four-measures-to-make-foreign-investments-easier-571218-2026-12-04",
-      "domain": "businesstoday.in",
-      "country": "India",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "Indian markets open marginally higher as investors await RBI policy decision amid inflation concerns",
-      "url": "http://www.hongkongherald.com/news/279482866/indian-markets-open-marginally-higher-as-investors-await-rbi-policy-decision-amid-inflation-concerns",
-      "domain": "hongkongherald.com",
-      "country": "China",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "RBI MPC Meeting 2026 Live Updates : Repo Rate Decision , Inflation Outlook , GDP Forecast And Key Announcements By Governor Sanjay Malhotra",
-      "url": "https://www.jagranjosh.com/general-knowledge/rbi-mpc-meeting-2026-live-updates-repo-rate-decision-inflation-outlook-gdp-forecast-and-key-announcements-by-governor-sanjay-malhotra-1820014439-1",
-      "domain": "jagranjosh.com",
-      "country": "India",
-      "published": "2026-12-04T06:30:00+00:00"
      },
      {
       "title": "RBI Hikes Repo Rate by 50 Basis Points : Key Highlights , Inflation and Home Loan EMI Impact",
@@ -249,24 +235,10 @@
       "published": "2026-12-04T06:30:00+00:00"
      },
      {
-      "title": "RBI MPC : Central bank lifts FY27 inflation forecast to 5 . 3 %, delivers second straight rate hike",
-      "url": "https://www.businesstoday.in/india/story/rbi-mpc-central-bank-lifts-fy27-inflation-forecast-to-5-3-sees-cpi-near-6-for-three-quarters-571190-2026-12-04",
-      "domain": "businesstoday.in",
-      "country": "India",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "Dangote eyes world largest refinery after record Africa IPO",
-      "url": "http://www.mexicostar.com/news/279477915/dangote-eyes-world-s-largest-refinery-after-record-africa-ipo",
-      "domain": "mexicostar.com",
-      "country": "Mexico",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "Oil extends decline as rising US supply offsets Middle East disruptions",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-extends-decline-rising-us-supply-offsets-middle-east-disruptions",
-      "domain": "businesstimes.com.sg",
-      "country": "Singapore",
+      "title": "Democrats just secured 260 House seats . Here what that historic majority means | Politics",
+      "url": "https://www.kitv.com/news/politics/democrats-just-secured-260-house-seats-here-s-what-that-historic-majority-means/article_fe1bd02a-88a7-5483-8686-0ca83681729a.html",
+      "domain": "kitv.com",
+      "country": "United States",
       "published": "2026-12-04T06:30:00+00:00"
      },
      {
@@ -277,13 +249,6 @@
       "published": "2026-12-04T06:30:00+00:00"
      },
      {
-      "title": "ASX Runners of the Week : Green & Gold , Evion , Boresight & Maronan",
-      "url": "https://www.smh.com.au/business/companies/asx-runners-of-the-week-green-and-gold-evion-boresight-and-maronan-20261204-p61jyn.html",
-      "domain": "smh.com.au",
-      "country": "Australia",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
       "title": "India records $7 . 8 billion net FPI inflows so far this fiscal , RBI expects BoP surplus",
       "url": "https://www.orissapost.com/india-records-7-8-billion-net-fpi-inflows-so-far-this-fiscal-rbi-expects-bop-surplus/",
       "domain": "orissapost.com",
@@ -291,147 +256,449 @@
       "published": "2026-12-04T06:30:00+00:00"
      },
      {
-      "title": "Indian markets open marginally higher as investors await RBI policy decision amid inflation concerns",
-      "url": "http://www.mexicostar.com/news/279482866/indian-markets-open-marginally-higher-as-investors-await-rbi-policy-decision-amid-inflation-concerns",
-      "domain": "mexicostar.com",
-      "country": "Mexico",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "Attacks on commercial shipping , seafarers",
-      "url": "http://www.bignewsnetwork.com/news/279482963/attacks-on-commercial-shipping-seafarers-must-cease-immediately-india-at-unsc-condemns-death-of-20-indians-at-sea",
-      "domain": "bignewsnetwork.com",
-      "country": "United States",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "Gold , silver prices fall ! US jobs data to decide bullion next big move",
-      "url": "https://www.businesstoday.in/markets/story/gold-silver-prices-fall-us-jobs-data-to-decide-bullions-next-big-move-571185-2026-12-04",
-      "domain": "businesstoday.in",
-      "country": "India",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "RBI Repo Rate Hike 2026 : RBI Raises Interest Rate by 50 Basis Points to 6 %; Check Key Details and How It Will Affect You",
-      "url": "https://www.jagranjosh.com/general-knowledge/rbi-repo-rate-hike-2026-rbi-raises-interest-rate-by-50-basis-points-to-6-check-key-details-and-how-it-will-affect-you-1820014444-1",
-      "domain": "jagranjosh.com",
-      "country": "India",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "Gold , silver prices on December 4 : Check latest in Delhi , Mumbai , Kolkata , other cities",
-      "url": "https://www.businesstoday.in/personal-finance/story/gold-silver-prices-on-december-4-check-latest-in-delhi-mumbai-kolkata-other-cities-571182-2026-12-04",
-      "domain": "businesstoday.in",
-      "country": "India",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "RBI hikes repo rate by 50 bps , maintains  calibrated tightening  stance",
-      "url": "https://www.businesstoday.in/latest/economy/story/rbi-hikes-repo-rate-by-50-bps-maintains-calibrated-tightening-stance-571176-2026-12-04",
-      "domain": "businesstoday.in",
-      "country": "India",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "Oil extends decline as rising US supply offsets West Asia disruptions",
-      "url": "https://bdnews24.com/business/ovdu3uqdob",
-      "domain": "bdnews24.com",
-      "country": "Bangladesh",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "RBI pegs inflation at 5 . 3 pc for FY27",
-      "url": "https://ianslive.in/rbi-pegs-inflation-at-53-pc-for-fy27--20261204105857",
-      "domain": "ianslive.in",
-      "country": "India",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "ASX Runners of the Week : Green & Gold , Evion , Boresight & Maronan",
-      "url": "https://www.theage.com.au/business/companies/asx-runners-of-the-week-green-and-gold-evion-boresight-and-maronan-20261204-p61jyn.html",
-      "domain": "theage.com.au",
-      "country": "Australia",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "Attacks on commercial shipping , seafarers",
-      "url": "http://www.nigeriasun.com/news/279482963/attacks-on-commercial-shipping-seafarers-must-cease-immediately-india-at-unsc-condemns-death-of-20-indians-at-sea",
-      "domain": "nigeriasun.com",
-      "country": "Nigeria",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "RBI raises FY27 GDP growth forecast to 7 . 5 %, projects 7 . 1 % expansion in Q4",
-      "url": "http://www.cambodiantimes.com/news/279482958/rbi-raises-fy27-gdp-growth-forecast-to-75-projects-71-expansion-in-q4",
-      "domain": "cambodiantimes.com",
-      "country": "Cambodia",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "Danantara Sumberdaya Indonesia strengthens export oversight to maximize downstreaming benefits and state revenue – IT Business Net",
-      "url": "https://itbusinessnet.com/2026/12/danantara-sumberdaya-indonesia-strengthens-export-oversight-to-maximize-downstreaming-benefits-and-state-revenue/",
-      "domain": "itbusinessnet.com",
+      "title": "70 Widely Believed Myths That Have Already Been Debunked",
+      "url": "https://2.boredpanda.com/widely-accepted-misinformation/?cexp_id=165837&_f=homepage_featured&cexp_var=2",
+      "domain": "2.boredpanda.com",
       "country": "United States",
       "published": "2026-12-04T06:15:00+00:00"
      },
      {
-      "title": "Crude oil price today : Brent futures fall as US production increases",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-us-production-increases/article71775808.ece",
-      "domain": "thehindubusinessline.com",
-      "country": "India",
-      "published": "2026-12-04T06:15:00+00:00"
-     },
-     {
-      "title": "US stocks close mixed as Nasdaq rises , Dow slips ahead of jobs report",
-      "url": "https://aa.com.tr/en/economy/us-stocks-close-mixed-as-nasdaq-rises-dow-slips-ahead-of-jobs-report/4147304",
-      "domain": "aa.com.tr",
-      "country": "Turkey",
-      "published": "2026-12-04T06:15:00+00:00"
-     },
-     {
-      "title": "Asian shares fall after US stocks zigzag , while bitcoin tumbles past a 2 - year low – Winnipeg Free Press",
-      "url": "https://www.winnipegfreepress.com/business/2026/12/04/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low",
-      "domain": "winnipegfreepress.com",
-      "country": "Canada",
-      "published": "2026-12-04T06:15:00+00:00"
-     },
-     {
-      "title": "RBI pegs inflation at 5 . 3 pc for FY27",
-      "url": "https://www.orissapost.com/rbi-pegs-inflation-at-5-3-pc-for-fy27/",
-      "domain": "orissapost.com",
-      "country": "India",
-      "published": "2026-12-04T06:15:00+00:00"
-     },
-     {
-      "title": "RBI raises repo rate by 50 bps to 6 %: What bond investors should know before investing",
-      "url": "https://www.moneycontrol.com/news/business/bonds-business/rbi-raises-repo-rate-by-50-bps-to-6-what-bond-investors-should-know-before-investing-14095803.html",
-      "domain": "moneycontrol.com",
-      "country": "India",
-      "published": "2026-12-04T06:15:00+00:00"
-     },
-     {
-      "title": "Carney ditches Canada 2030 emissions target as House passes bill to fast - track infrastructure projects | Canada",
-      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-      "domain": "theguardian.com",
-      "country": "United Kingdom",
-      "published": "2026-12-04T06:15:00+00:00"
-     },
-     {
-      "title": "Asian shares fall after US stocks zigzag , while bitcoin tumbles past a 2 - year low",
-      "url": "https://www.niagarafallsreview.ca/business/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/article_7f32f1d8-140c-54a3-baf7-af977ca69fa2.html",
+      "title": "Mark Carney says tariff - free trade with U . S . wont come back",
+      "url": "https://www.niagarafallsreview.ca/politics/federal/mark-carney-says-tariff-free-trade-with-the-u-s-isn-t-coming-back-even-with-a-deal-in-sight/article_210bbbc2-2dad-5b4c-b9e6-3f1f51ea0fb3.html",
       "domain": "niagarafallsreview.ca",
       "country": "Canada",
       "published": "2026-12-04T06:15:00+00:00"
+     },
+     {
+      "title": "Buffalo restaurants face growing pressure as costs rise and diners stay home",
+      "url": "https://www.wgrz.com/article/life/food/buffalo-restaurants-struggle-rising-costs-diners-stay-home/71-6f0ac310-e145-4bb3-99c7-db63c30a359f",
+      "domain": "wgrz.com",
+      "country": "United States",
+      "published": "2026-12-04T04:30:00+00:00"
+     },
+     {
+      "title": "Diversifying supply chains is hard just ask Europe",
+      "url": "https://www.hindustantimes.com/world-news/diversifying-supply-chains-is-hard-just-ask-europe-101796353144094.html",
+      "domain": "hindustantimes.com",
+      "country": "India",
+      "published": "2026-12-04T03:30:00+00:00"
+     },
+     {
+      "title": "Renewable energy is still growing globally , despite collapse of UN climate talks",
+      "url": "https://www.winknews.com/news/international/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/article_e67b7ad1-4407-5791-ba62-c8bb04c66c60.html",
+      "domain": "winknews.com",
+      "country": "United States",
+      "published": "2026-12-04T03:30:00+00:00"
+     },
+     {
+      "title": "When China makes everything",
+      "url": "https://www.hindustantimes.com/world-news/when-china-makes-everything-101796352640776.html",
+      "domain": "hindustantimes.com",
+      "country": "India",
+      "published": "2026-12-04T03:30:00+00:00"
+     },
+     {
+      "title": "Historian : Trump supporters were fooled worse than any group in US history",
+      "url": "https://www.alternet.org/alternet-exclusives/trump-supporters-2678598126/",
+      "domain": "alternet.org",
+      "country": "United States",
+      "published": "2026-12-04T03:30:00+00:00"
+     },
+     {
+      "title": "Suit seeks $31B in tariff refunds before entries close",
+      "url": "https://www.wyomingnewsnow.tv/news/national/suit-seeks-31b-in-tariff-refunds-before-entries-close/article_96481317-0abf-5820-832e-f0435e496007.html",
+      "domain": "wyomingnewsnow.tv",
+      "country": "",
+      "published": "2026-12-04T02:30:00+00:00"
+     },
+     {
+      "title": "Suit seeks $31B in tariff refunds before entries close",
+      "url": "https://www.mykxlg.com/news/national/suit-seeks-31b-in-tariff-refunds-before-entries-close/article_a30213f1-f9e5-55a8-8a0f-5db6e7bb006f.html",
+      "domain": "mykxlg.com",
+      "country": "United States",
+      "published": "2026-12-04T02:30:00+00:00"
+     },
+     {
+      "title": "Sherrod Brown | Agri - Pulse Communications , Inc .",
+      "url": "https://www.agri-pulse.com/articles/25601-sherrod-brown",
+      "domain": "agri-pulse.com",
+      "country": "United States",
+      "published": "2026-12-04T01:30:00+00:00"
+     },
+     {
+      "title": "Huang in the hot seat : From the Politics Desk",
+      "url": "https://www.nbcnews.com/politics/politics-news/huang-hot-seat-politics-desk-rcna612731",
+      "domain": "nbcnews.com",
+      "country": "United States",
+      "published": "2026-12-04T01:30:00+00:00"
+     },
+     {
+      "title": "Huang in the hot seat : From the Politics Desk",
+      "url": "https://www.aol.com/articles/huang-hot-seat-politics-desk-233709000.html",
+      "domain": "aol.com",
+      "country": "United States",
+      "published": "2026-12-04T01:30:00+00:00"
+     },
+     {
+      "title": "The high cost of living : Caricom countries could do better together",
+      "url": "https://www.jamaicaobserver.com/2026/12/03/high-cost-living-caricom-countries-better-together/",
+      "domain": "jamaicaobserver.com",
+      "country": "Jamaica",
+      "published": "2026-12-04T01:30:00+00:00"
+     },
+     {
+      "title": "American Crystal Sugar farmers hit by drought , low prices",
+      "url": "https://www.kvrr.com/news/local/american-crystal-sugar-farmers-hit-by-drought-low-prices/article_4b0425f1-547e-4635-8dea-285848d7ef64.html",
+      "domain": "kvrr.com",
+      "country": "United States",
+      "published": "2026-12-03T22:30:00+00:00"
+     },
+     {
+      "title": "India – USA : Strategic Partnership or Managed Dependence ?",
+      "url": "https://newsindiatimes.com/india-usa-strategic-partnership-or-managed-dependence/",
+      "domain": "newsindiatimes.com",
+      "country": "United States",
+      "published": "2026-12-03T22:30:00+00:00"
+     },
+     {
+      "title": "Embraer Aims for US$15 Billion in Sales",
+      "url": "https://www.riotimesonline.com/embraer-aims-for-us15-billion-in-sales/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-03T22:30:00+00:00"
+     },
+     {
+      "title": "PODCAST : Canada pursues global trade opportunities amid mixed signals from Washington",
+      "url": "https://www.gx94radio.com/2026/12/03/podcast-canada-pursues-global-trade-opportunities-amid-mixed-signals-from-washington/",
+      "domain": "gx94radio.com",
+      "country": "Canada",
+      "published": "2026-12-03T22:30:00+00:00"
+     },
+     {
+      "title": "Toy prices up 13 . 2 % ahead of the holiday shopping season",
+      "url": "https://www.ksat.com/news/local/2026/12/03/toy-prices-up-132-ahead-of-the-holiday-shopping-season/",
+      "domain": "ksat.com",
+      "country": "United States",
+      "published": "2026-12-03T22:30:00+00:00"
+     },
+     {
+      "title": "Royal Bank ( RY ) Q4 2026 Earnings Call Transcript",
+      "url": "https://www.aol.com/articles/royal-bank-ry-q4-2026-204311000.html",
+      "domain": "aol.com",
+      "country": "United States",
+      "published": "2026-12-03T21:30:00+00:00"
+     },
+     {
+      "title": "Wages , jobs natural fallout of investment and manufacturing increasing , says FICCI President Sankar",
+      "url": "https://www.thehindubusinessline.com/todays-paper/tp-economy/wages-jobs-natural-fallout-of-investment-and-manufacturing-increasing-says-ficci-president-sankar/article71769045.ece",
+      "domain": "thehindubusinessline.com",
+      "country": "India",
+      "published": "2026-12-03T02:30:00+00:00"
+     },
+     {
+      "title": "IMF Completes Seventh Review of Sri Lanka Bailout Program",
+      "url": "https://www.miragenews.com/imf-completes-seventh-review-of-sri-lankas-1787597/",
+      "domain": "miragenews.com",
+      "country": "United States",
+      "published": "2026-12-03T00:30:00+00:00"
+     },
+     {
+      "title": "B . C . new Premier Doerkson urges business leaders to stay as investment flows in",
+      "url": "https://cheknews.ca/b-c-s-new-premier-doerkson-urges-business-leaders-to-stay-as-investment-flows-in-1366196/",
+      "domain": "cheknews.ca",
+      "country": "Canada",
+      "published": "2026-12-03T00:30:00+00:00"
+     }
+    ],
+    "economia_mundial": [
+     {
+      "title": "India hikes rates sharply as inflation risks mount",
+      "url": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
+      "domain": "thedailystar.net",
+      "country": "Bangladesh",
+      "published": "2026-12-05T21:30:00+00:00"
+     },
+     {
+      "title": "All economists want for Christmas is a 3 % OCR",
+      "url": "https://www.interest.co.nz/economy/141321/hawkish-tidings-bank-economists-urge-rbnz-get-it-done-pre-christmas-ocr-hike-3",
+      "domain": "interest.co.nz",
+      "country": "New Zealand",
+      "published": "2026-12-05T21:30:00+00:00"
+     },
+     {
+      "title": "Bangladesh Heritage and GI Battles |Heritage , intellectual property and GI battles : Who really owns Bangladesh creative economy ?",
+      "url": "https://www.thedailystar.net/slow-reads/wisdom/news/heritage-intellectual-property-and-gi-battles-who-really-owns-bangladeshs-creative-economy-4353546",
+      "domain": "thedailystar.net",
+      "country": "Bangladesh",
+      "published": "2026-12-05T21:30:00+00:00"
+     },
+     {
+      "title": "Apparel buyers want wages to rise annually with inflation",
+      "url": "https://www.thedailystar.net/business/economy/news/apparel-buyers-want-wages-rise-annually-inflation-4353606",
+      "domain": "thedailystar.net",
+      "country": "Bangladesh",
+      "published": "2026-12-05T21:30:00+00:00"
+     },
+     {
+      "title": "Eyes turn to Fed rate decision after surprise US job losses",
+      "url": "https://aa.com.tr/en/economy/eyes-turn-to-fed-rate-decision-after-surprise-us-job-losses/4148756",
+      "domain": "aa.com.tr",
+      "country": "Turkey",
+      "published": "2026-12-05T12:30:00+00:00"
+     },
+     {
+      "title": "90 % of Insured NRIs Have Life Cover Below 10x Annual Income : Axis Max Life Report",
+      "url": "http://www.mexicostar.com/news/279483075/90-of-insured-nris-have-life-cover-below-10x-annual-income-axis-max-life-report",
+      "domain": "mexicostar.com",
+      "country": "Mexico",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Fed interest rate outlook set to test US stock market rebound",
+      "url": "https://www.aol.com/articles/fed-interest-rate-outlook-set-100149000.html",
+      "domain": "aol.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "President Trump Investment Team Buys 2 Ultra - Popular Artificial Intelligence ( AI ) Stocks",
+      "url": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/",
+      "domain": "fool.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Warren Buffett Successor , Greg Abel , Has 27 % of Berkshire Hathaway $359 Billion Portfolio Invested in 3 Stocks Yielding at Least 41 % Annually",
+      "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-successor-greg-abel-27-berkshire-hathaway-359-billion-portfolio-3-stocks-yielding-41-annually/",
+      "domain": "fool.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "url": "https://www.dunmowbroadcast.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
+      "domain": "dunmowbroadcast.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Partner Insight : CIO view : Comfortable with being uncomfortable",
+      "url": "https://www.investmentweek.co.uk/sponsored/4539893/partner-insight-cio-view-comfortable-uncomfortable",
+      "domain": "investmentweek.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "url": "https://www.leaderlive.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
+      "domain": "leaderlive.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Gold retreats over 2 % as tech sell - off erases crypto - driven haven gains",
+      "url": "https://aa.com.tr/en/economy/gold-retreats-over-2-as-tech-sell-off-erases-crypto-driven-haven-gains/4147367",
+      "domain": "aa.com.tr",
+      "country": "Turkey",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "url": "https://www.somersetcountygazette.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
+      "domain": "somersetcountygazette.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "President Trump Investment Team Buys 2 Ultra - Popular Artificial Intelligence ( AI ) Stocks",
+      "url": "https://www.aol.com/articles/president-trumps-investment-team-buys-101701000.html",
+      "domain": "aol.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "OECD raises global growth forecasts as AI investment cushions energy shock",
+      "url": "https://aa.com.tr/en/economy/oecd-raises-global-growth-forecasts-as-ai-investment-cushions-energy-shock/4147743",
+      "domain": "aa.com.tr",
+      "country": "Turkey",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "url": "https://www.ealingtimes.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
+      "domain": "ealingtimes.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Crypto Selloff Deepens as AI Profitability Concerns Rattle Investors",
+      "url": "https://www.arabtimesonline.com/news/crypto-selloff-deepens-as-ai-profitability-concerns-rattle-investors/",
+      "domain": "arabtimesonline.com",
+      "country": "Kuwait",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Europe STOXX 600 muted ahead of US jobs data ; AI growth doubts hit tech",
+      "url": "https://www.aol.com/articles/european-shares-slip-tech-weakness-081030000.html",
+      "domain": "aol.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "FAO Food Price Index Falls in November on Maize , Sugar Dip",
+      "url": "https://www.miragenews.com/fao-food-price-index-falls-in-november-on-maize-1788749/",
+      "domain": "miragenews.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "url": "https://www.clactonandfrintongazette.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
+      "domain": "clactonandfrintongazette.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "url": "https://www.newburytoday.co.uk/national/inflation-to-surge-to-4-5-next-year-but-uk-growth-forecasts-improve-oecd-175145/",
+      "domain": "newburytoday.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Action in Iran Has Had A Big Impact On The Housing Market | NewsRadio 740 KTRH | KTRH Local Houston and Texas News",
+      "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-03-action-in-iran-has-had-a-big-impact-on-the-housing-market/",
+      "domain": "ktrh.iheart.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "RBI defends mandatory listing for large NBFCs amid Tata Sons debate",
+      "url": "https://www.livemint.com/industry/banking/rbi-defends-mandatory-listing-for-large-nbfcs-amid-tata-sons-debate-11796372105616.html",
+      "domain": "livemint.com",
+      "country": "India",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "url": "https://www.romfordrecorder.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
+      "domain": "romfordrecorder.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "New Orleans homebuilder Dan Mills on industry challenges | Business News",
+      "url": "https://www.nola.com/news/business/talking-business-greater-new-orleans-homebuilders-association-dan-mills/article_4c67adfe-52af-44c9-8bf7-383ffbf1be37.html",
+      "domain": "nola.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "S & P Warns AI Buildout Could Raise Credit Risks in 2027",
+      "url": "https://econotimes.com/S-P-Warns-AI-Buildout-Could-Raise-Credit-Risks-in-2027-1783285",
+      "domain": "econotimes.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "url": "https://www.nwemail.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
+      "domain": "nwemail.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "url": "https://www.peeblesshirenews.com/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
+      "domain": "peeblesshirenews.com",
+      "country": "United Kingdom",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Sensex jumps over 400 points , Nifty nears 25 , 700 following RBI rate hike",
+      "url": "https://www.hindustantimes.com/business/sensex-jumps-over-400-points-nifty-nears-25-700-following-rbi-s-rate-hike-101796379999783.html",
+      "domain": "hindustantimes.com",
+      "country": "India",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Global markets plunge due to new crypto security fears , AI profitability concerns",
+      "url": "https://aa.com.tr/en/economy/global-markets-plunge-due-to-new-crypto-security-fears-ai-profitability-concerns/4147428",
+      "domain": "aa.com.tr",
+      "country": "Turkey",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD | Harwich and Manningtree Standard",
+      "url": "https://www.harwichandmanningtreestandard.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
+      "domain": "harwichandmanningtreestandard.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
+      "url": "https://www.salisburyjournal.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
+      "domain": "salisburyjournal.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Silver ETFs tumble over 4 % as strong dollar , AI concerns weigh on precious metals",
+      "url": "https://www.businesstoday.in/markets/stocks/story/silver-etfs-tumble-over-as-strong-dollar-ai-concerns-weigh-on-precious-metals-571337-2026-12-04",
+      "domain": "businesstoday.in",
+      "country": "India",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Indian Shares Snap Three - day Losing Streak",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/indian-shares-snap-three-day-losing-streak-1036824468",
+      "domain": "finanzen.ch",
+      "country": "Switzerland",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Warren Buffett Made His First Investment in 1942 While  Bad News Arrived Daily . He Says $114 . 75 in an S & P 500 Index Fund Would Have Grown to $606 , 811 .",
+      "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-made-his-first-investment-in-1942-while-bad-news-arrived-daily-he-says-11475-in-an-sp-500-index-fund-would-have-grown-to-606811/",
+      "domain": "fool.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Japan is finally breaking out of its decades - long torpor",
+      "url": "https://www.aol.com/articles/japan-finally-breaking-decades-long-090000000.html",
+      "domain": "aol.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "National Bank of Canada reports its Fourth Quarter and 2026 Annual Results and raises its quarterly dividend by 11 cents to $1 . 43 per share",
+      "url": "https://www.cantechletter.com/newswires/national-bank-of-canada-reports-its-fourth-quarter-and-2026-annual-results-and-raises-its-quarterly-dividend-by-11-cents-to-1-43-per-share/",
+      "domain": "cantechletter.com",
+      "country": "Canada",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "OECD Raises united kingdom Growth Outlook While Inflation May Reach 4 . 5 %",
+      "url": "https://econotimes.com/OECD-Raises-UK-Growth-Outlook-While-Inflation-May-Reach-4-5-1783284",
+      "domain": "econotimes.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Best Crypto Casinos in 2026 - Top Bitcoin Casinos Reviewed by Experts",
+      "url": "https://cogconnected.com/2026/12/best-crypto-casinos-in-2026-top-bitcoin-casinos-reviewed-by-experts/",
+      "domain": "cogconnected.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
      }
     ]
    },
    "errors": {
-    "comercio_internacional": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "energia": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "geopolitica": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "transporte_maritimo": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "produccion_agroindustrial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "economia_mundial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
+    "produccion_agroindustrial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
    }
   }
  }
