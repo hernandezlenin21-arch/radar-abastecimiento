@@ -1,7 +1,7 @@
 {
  "nhc": {
   "ok": true,
-  "at": "2026-12-06T11:56:01-06:00",
+  "at": "2026-12-06T18:18:12-06:00",
   "data": {
    "storms": [],
    "url": "https://www.nhc.noaa.gov/"
@@ -9,7 +9,7 @@
  },
  "enso": {
   "ok": true,
-  "at": "2026-12-06T11:56:01-06:00",
+  "at": "2026-12-06T18:18:12-06:00",
   "data": {
    "status": "El Ni&ntilde;o Advisory &nbsp;",
    "synopsis_en": "&nbsp; El Ni&ntilde;o continues to strengthen, with a strong-to-very strong El Ni&ntilde;o likely through January-March 2027 (remaining greater than a 79&#37; chance).",
@@ -18,9 +18,370 @@
  },
  "news": {
   "ok": true,
-  "at": "2026-12-06T11:56:01-06:00",
+  "at": "2026-12-06T18:18:12-06:00",
   "data": {
    "raw": {
+    "commodities_agricolas": [
+     {
+      "title": "India hikes rates sharply as inflation risks mount",
+      "url": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
+      "domain": "thedailystar.net",
+      "country": "Bangladesh",
+      "published": "2026-12-05T21:30:00+00:00"
+     },
+     {
+      "title": "Hemraj Group Builds Rice Plants in Nigeria , Expands Export Reach Across Asia and Africa",
+      "url": "http://www.bignewsnetwork.com/news/279485244/hemraj-group-builds-rice-plants-in-nigeria-expands-export-reach-across-asia-and-africa",
+      "domain": "bignewsnetwork.com",
+      "country": "United States",
+      "published": "2026-12-05T12:30:00+00:00"
+     },
+     {
+      "title": "Global Food Price Index Falls for Second Month as Maize and Sugar Prices Drop",
+      "url": "https://kenya-today.com/report-global-food-price-index-falls-for-second-month-as-maize-and-sugar-prices-drop-38519/",
+      "domain": "kenya-today.com",
+      "country": "Kenya",
+      "published": "2026-12-05T12:30:00+00:00"
+     },
+     {
+      "title": "Government cannot save every small abattoir , says Eagle",
+      "url": "https://www.fwi.co.uk/news/government-cannot-save-every-small-abattoir-says-eagle",
+      "domain": "fwi.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "FAO Food Price Index Falls in November on Maize , Sugar Dip",
+      "url": "https://www.miragenews.com/fao-food-price-index-falls-in-november-on-maize-1788749/",
+      "domain": "miragenews.com",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Why was a Cracker Barrel lunch special price disputed ?",
+      "url": "https://www.themarysue.com/kentucky-woman-visited-cracker-barrel-with-her-mother-for-lunch-then-a-manager-allegedly-humiliated-her-mother-to-tears-you-ate-it-all-up/",
+      "domain": "themarysue.com",
+      "country": "United States",
+      "published": "2026-12-04T06:30:00+00:00"
+     },
+     {
+      "title": "Danantara Sumberdaya Indonesia strengthens export oversight to maximize downstreaming benefits and state revenue – IT Business Net",
+      "url": "https://itbusinessnet.com/2026/12/danantara-sumberdaya-indonesia-strengthens-export-oversight-to-maximize-downstreaming-benefits-and-state-revenue/",
+      "domain": "itbusinessnet.com",
+      "country": "United States",
+      "published": "2026-12-04T06:15:00+00:00"
+     },
+     {
+      "title": "Corn Farmers Want More Ethanol In Your Gas ... Refiners Say Youll Pay For It",
+      "url": "http://www.zerohedge.com/energy/corn-farmers-want-more-ethanol-your-gas-refiners-say-youll-pay-it",
+      "domain": "zerohedge.com",
+      "country": "United States",
+      "published": "2026-12-04T02:30:00+00:00"
+     },
+     {
+      "title": "Trump Signs Permitting Reform to Cut Energy Bills and Spur Building",
+      "url": "https://www.miragenews.com/trump-signs-permitting-reform-to-cut-energy-1788532/",
+      "domain": "miragenews.com",
+      "country": "United States",
+      "published": "2026-12-04T02:30:00+00:00"
+     },
+     {
+      "title": "Sherrod Brown | Agri - Pulse Communications , Inc .",
+      "url": "https://www.agri-pulse.com/articles/25601-sherrod-brown",
+      "domain": "agri-pulse.com",
+      "country": "United States",
+      "published": "2026-12-04T01:30:00+00:00"
+     },
+     {
+      "title": "Cane syrup brings 4 generations together | Moultrie Observer",
+      "url": "https://moultrieobserver.com/2026/12/03/cane-syrup-brings-4-generations-together/",
+      "domain": "moultrieobserver.com",
+      "country": "United States",
+      "published": "2026-12-04T01:30:00+00:00"
+     }
+    ],
+    "energia": [
+     {
+      "title": "President Donald Trump Pledged Not to Touch Social Security , but Ended Up Delivering a Double Whammy to America Top Retirement Program",
+      "url": "https://www.fool.com/retirement/2026/12/06/donald-trump-pledged-not-touch-social-security-ended-up-delivering-double-whammy-to-top-retirement-program/",
+      "domain": "fool.com",
+      "country": "United States",
+      "published": "2026-12-06T16:00:00+00:00"
+     },
+     {
+      "title": "Israel electricity prices to rise by 2 . 17 % in January 2027",
+      "url": "http://www.jpost.com/business-and-innovation/energy-and-infrastructure/article-917287",
+      "domain": "jpost.com",
+      "country": "Israel",
+      "published": "2026-12-06T16:00:00+00:00"
+     },
+     {
+      "title": "AI has upended the security of our online world",
+      "url": "https://www.stcatharinesstandard.ca/opinion/columnists/this-is-what-s-behind-the-sudden-rash-of-cyberattacks-better-prepare-for-some-chaos/article_a0844b32-c26c-5c4c-beda-ec9ea7ef3cfb.html",
+      "domain": "stcatharinesstandard.ca",
+      "country": "Canada",
+      "published": "2026-12-06T16:00:00+00:00"
+     },
+     {
+      "title": "Budget relief for truckies but no fuel joy for drivers",
+      "url": "https://www.nynganobserver.com.au/story/9403821/budget-relief-for-truckies-but-no-fuel-joy-for-drivers/",
+      "domain": "nynganobserver.com.au",
+      "country": "Australia",
+      "published": "2026-12-06T07:30:00+00:00"
+     },
+     {
+      "title": "Pragmatic policies key to overcoming the formidable challenge of achieving higher growth",
+      "url": "https://www.sundaytimes.lk/261206/columns/pragmatic-policies-key-to-overcoming-the-formidable-challenge-of-achieving-higher-growth-666144.html",
+      "domain": "sundaytimes.lk",
+      "country": "Sri Lanka",
+      "published": "2026-12-06T04:15:00+00:00"
+     },
+     {
+      "title": "Budget relief for truckies but no fuel joy for drivers",
+      "url": "https://www.bunburymail.com.au/story/9403821/budget-relief-for-truckies-but-no-fuel-joy-for-drivers/",
+      "domain": "bunburymail.com.au",
+      "country": "Australia",
+      "published": "2026-12-06T04:15:00+00:00"
+     },
+     {
+      "title": "AJA Newsbites – December 6 , 2026",
+      "url": "https://theasian.asia/archives/205738",
+      "domain": "theasian.asia",
+      "country": "China",
+      "published": "2026-12-06T04:15:00+00:00"
+     },
+     {
+      "title": "Budget relief for truckies but no fuel joy for drivers",
+      "url": "https://www.hardenexpress.com.au/story/9403821/budget-relief-for-truckies-but-no-fuel-joy-for-drivers/",
+      "domain": "hardenexpress.com.au",
+      "country": "Australia",
+      "published": "2026-12-06T04:15:00+00:00"
+     },
+     {
+      "title": "Five companies in race to supply 1 , 000 double cabs to Govt",
+      "url": "https://www.sundaytimes.lk/261206/news/five-companies-in-race-to-supply-1000-double-cabs-to-govt-666231.html",
+      "domain": "sundaytimes.lk",
+      "country": "Sri Lanka",
+      "published": "2026-12-06T04:15:00+00:00"
+     },
+     {
+      "title": "Budget relief for truckies but no fuel joy for drivers",
+      "url": "https://www.standard.net.au/story/9403821/budget-relief-for-truckies-but-no-fuel-joy-for-drivers/",
+      "domain": "standard.net.au",
+      "country": "Australia",
+      "published": "2026-12-06T04:15:00+00:00"
+     },
+     {
+      "title": "Govt plans targeted fuel subsidy from next year",
+      "url": "https://www.sundaytimes.lk/261206/news/govt-plans-targeted-fuel-subsidy-from-next-year-666216.html",
+      "domain": "sundaytimes.lk",
+      "country": "Sri Lanka",
+      "published": "2026-12-06T04:15:00+00:00"
+     },
+     {
+      "title": "Five oil tankers catch fire in Strait of Hormuz , Iran says  | Peak Oil News and Message Boards",
+      "url": "https://peakoil.com/publicpolicy/five-oil-tankers-catch-fire-in-strait-of-hormuz-iran-says",
+      "domain": "peakoil.com",
+      "country": "United States",
+      "published": "2026-12-06T04:15:00+00:00"
+     },
+     {
+      "title": "Democrats will use majority to end  Trump illegal war in Iran : US senator",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/06/782439/us-senator-says-democrats-will-use-majority-to-end-trumps-illegal-war-in-iran",
+      "domain": "presstv.co.uk",
+      "country": "",
+      "published": "2026-12-06T04:15:00+00:00"
+     },
+     {
+      "title": "Budget relief for truckies but no fuel joy for drivers",
+      "url": "https://www.centralwesterndaily.com.au/story/9403821/budget-relief-for-truckies-but-no-fuel-joy-for-drivers/",
+      "domain": "centralwesterndaily.com.au",
+      "country": "Australia",
+      "published": "2026-12-06T04:15:00+00:00"
+     },
+     {
+      "title": "Budget relief for truckies but no fuel joy for drivers",
+      "url": "https://www.juneesoutherncross.com.au/story/9403821/budget-relief-for-truckies-but-no-fuel-joy-for-drivers/",
+      "domain": "juneesoutherncross.com.au",
+      "country": "Australia",
+      "published": "2026-12-06T04:15:00+00:00"
+     },
+     {
+      "title": "India hikes rates sharply as inflation risks mount",
+      "url": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
+      "domain": "thedailystar.net",
+      "country": "Bangladesh",
+      "published": "2026-12-05T21:30:00+00:00"
+     },
+     {
+      "title": "Elon Musk SpaceX Just Gave Bloom Energy Investors 4 . 3 Billion Reasons to Be Optimistic",
+      "url": "https://www.aol.com/articles/elon-musks-spacex-just-gave-203502000.html",
+      "domain": "aol.com",
+      "country": "United States",
+      "published": "2026-12-05T21:30:00+00:00"
+     },
+     {
+      "title": "What $5 , 000 Invested in Enterprise Products Partners Pays You in Dividends Every Year",
+      "url": "https://www.aol.com/articles/5-000-invested-enterprise-products-202002000.html",
+      "domain": "aol.com",
+      "country": "United States",
+      "published": "2026-12-05T21:30:00+00:00"
+     },
+     {
+      "title": "Hungary plans to end Russian natural gas imports by November 2027",
+      "url": "https://www.azernews.az/region/268748.html",
+      "domain": "azernews.az",
+      "country": "Azerbaijan",
+      "published": "2026-12-05T21:30:00+00:00"
+     },
+     {
+      "title": "AMBER ALERT : Johnny Depp retakes Hollywood as mud - slinging ex goes MIA",
+      "url": "https://www.theblaze.com/lifestyle/amber-alert-johnny-depp-retakes-hollywood-as-mud-slinging-ex-goes-mia",
+      "domain": "theblaze.com",
+      "country": "United States",
+      "published": "2026-12-05T21:30:00+00:00"
+     },
+     {
+      "title": "Elon Musk SpaceX Just Gave Bloom Energy Investors 4 . 3 Billion Reasons to Be Optimistic",
+      "url": "https://www.fool.com/investing/2026/12/05/elon-musk-spacex-just-gave-bloom-energy-investors-4-3-billion-reasons-to-be-optimistic/",
+      "domain": "fool.com",
+      "country": "United States",
+      "published": "2026-12-05T21:15:00+00:00"
+     },
+     {
+      "title": "Eyes turn to Fed rate decision after surprise US job losses",
+      "url": "https://aa.com.tr/en/economy/eyes-turn-to-fed-rate-decision-after-surprise-us-job-losses/4148756",
+      "domain": "aa.com.tr",
+      "country": "Turkey",
+      "published": "2026-12-05T12:30:00+00:00"
+     },
+     {
+      "title": "Kenya Pipeline projects Sh93 . 68 billion over 25 ‑ year crude storage deal with Gulf Energy",
+      "url": "https://kenya-today.com/report-kenya-pipeline-projects-sh9368-billion-over-25year-crude-storage-deal-with-gulf-energy-38536/",
+      "domain": "kenya-today.com",
+      "country": "Kenya",
+      "published": "2026-12-05T12:30:00+00:00"
+     },
+     {
+      "title": "Federal government continues pause on heavy vehicle road user charge increase",
+      "url": "https://www.cairnspost.com.au/news/breaking-news/federal-government-extends-freeze-on-heavy-vehicle-road-user-charge/news-story/9dad25a7cff1f6de8910518407b7176d?nk=42bb5ed0302346ab89a5af8d48b49fd4-1796473006",
+      "domain": "cairnspost.com.au",
+      "country": "Australia",
+      "published": "2026-12-05T12:30:00+00:00"
+     },
+     {
+      "title": "Localized ceasefire takes effect at Ukraine Zaporizhzhia nuclear plant to restore power supply",
+      "url": "https://aa.com.tr/en/russia-ukraine-war/localized-ceasefire-takes-effect-at-ukraines-zaporizhzhia-nuclear-plant-to-restore-power-supply/4148847",
+      "domain": "aa.com.tr",
+      "country": "Turkey",
+      "published": "2026-12-05T12:30:00+00:00"
+     },
+     {
+      "title": "Banaras - Made Locomotives Reach 11 Countries - TeluguPeople . com News",
+      "url": "https://www.telugupeople.com/news/news.asp?newsId=109761",
+      "domain": "telugupeople.com",
+      "country": "India",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Trump , admit your defeat  - IRGC shock in Hormuz , hell for 150 tankers - The US split in three over Iran and the $100  bomb",
+      "url": "https://www.bankingnews.gr/diethni/articles/914930/trump-admit-your-defeat-irgc-shock-in-hormuz-hell-for-150-tankers-the-us-split-in-three-over-iran-and-the-100-bomb%20title=",
+      "domain": "bankingnews.gr",
+      "country": "Greece",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Concerned India condemns attacks on commercial shipping , guarantees safety to its seafaring community",
+      "url": "https://ianslive.in/concerned-india-condemns-attacks-on-commercial-shipping-guarantees-safety-to-its-seafaring-community--20261204155253",
+      "domain": "ianslive.in",
+      "country": "India",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Sensex jumps over 400 points , Nifty nears 25 , 700 following RBI rate hike",
+      "url": "https://www.hindustantimes.com/business/sensex-jumps-over-400-points-nifty-nears-25-700-following-rbi-s-rate-hike-101796379999783.html",
+      "domain": "hindustantimes.com",
+      "country": "India",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "What does right - wing victory in Spain mean for climate and energy ?",
+      "url": "https://www.resilience.org/stories/2026-12-04/what-does-right-wing-victory-in-spain-mean-for-climate-and-energy/",
+      "domain": "resilience.org",
+      "country": "United States",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Indian Shares Snap Three - day Losing Streak",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/indian-shares-snap-three-day-losing-streak-1036824468",
+      "domain": "finanzen.ch",
+      "country": "Switzerland",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "Trump , admit your defeat  - IRGC shock in Hormuz , hell for 150 tankers - The US split in three over Iran and the $100  bomb",
+      "url": "https://www.bankingnews.gr/diethni/articles/914930/trump-admit-your-defeat-irgc-shock-in-hormuz-hell-for-150-tankers-the-us-split-in-three-over-iran-and-the-100-bomb",
+      "domain": "bankingnews.gr",
+      "country": "Greece",
+      "published": "2026-12-04T11:00:00+00:00"
+     },
+     {
+      "title": "RBI MPC : Gov Malhotra announces four measures to make foreign investments easier",
+      "url": "https://www.businesstoday.in/latest/economy/story/rbi-mpc-gov-malhotra-announces-four-measures-to-make-foreign-investments-easier-571218-2026-12-04",
+      "domain": "businesstoday.in",
+      "country": "India",
+      "published": "2026-12-04T06:30:00+00:00"
+     },
+     {
+      "title": "Indian markets open marginally higher as investors await RBI policy decision amid inflation concerns",
+      "url": "http://www.hongkongherald.com/news/279482866/indian-markets-open-marginally-higher-as-investors-await-rbi-policy-decision-amid-inflation-concerns",
+      "domain": "hongkongherald.com",
+      "country": "China",
+      "published": "2026-12-04T06:30:00+00:00"
+     },
+     {
+      "title": "RBI MPC Meeting 2026 Live Updates : Repo Rate Decision , Inflation Outlook , GDP Forecast And Key Announcements By Governor Sanjay Malhotra",
+      "url": "https://www.jagranjosh.com/general-knowledge/rbi-mpc-meeting-2026-live-updates-repo-rate-decision-inflation-outlook-gdp-forecast-and-key-announcements-by-governor-sanjay-malhotra-1820014439-1",
+      "domain": "jagranjosh.com",
+      "country": "India",
+      "published": "2026-12-04T06:30:00+00:00"
+     },
+     {
+      "title": "RBI Hikes Repo Rate by 50 Basis Points : Key Highlights , Inflation and Home Loan EMI Impact",
+      "url": "https://www.indiainfoline.com/news/economy/rbi-hikes-repo-rate-by-50-basis-points-key-highlights-inflation-and-home-loan-emi-impact",
+      "domain": "indiainfoline.com",
+      "country": "India",
+      "published": "2026-12-04T06:30:00+00:00"
+     },
+     {
+      "title": "RBI MPC : Central bank lifts FY27 inflation forecast to 5 . 3 %, delivers second straight rate hike",
+      "url": "https://www.businesstoday.in/india/story/rbi-mpc-central-bank-lifts-fy27-inflation-forecast-to-5-3-sees-cpi-near-6-for-three-quarters-571190-2026-12-04",
+      "domain": "businesstoday.in",
+      "country": "India",
+      "published": "2026-12-04T06:30:00+00:00"
+     },
+     {
+      "title": "Dangote eyes world largest refinery after record Africa IPO",
+      "url": "http://www.mexicostar.com/news/279477915/dangote-eyes-world-s-largest-refinery-after-record-africa-ipo",
+      "domain": "mexicostar.com",
+      "country": "Mexico",
+      "published": "2026-12-04T06:30:00+00:00"
+     },
+     {
+      "title": "Oil extends decline as rising US supply offsets Middle East disruptions",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-extends-decline-rising-us-supply-offsets-middle-east-disruptions",
+      "domain": "businesstimes.com.sg",
+      "country": "Singapore",
+      "published": "2026-12-04T06:30:00+00:00"
+     },
+     {
+      "title": "3 reasons why stock market rebounded despite largest RBI rate hike since 2022",
+      "url": "https://www.businesstoday.in/markets/stocks/story/3-reasons-why-stock-market-rebounded-despite-largest-rbi-rate-hike-since-2022-571206-2026-12-04",
+      "domain": "businesstoday.in",
+      "country": "India",
+      "published": "2026-12-04T06:30:00+00:00"
+     }
+    ],
     "transporte_maritimo": [
      {
       "title": "NetNewsLedger - Three tankers attacked off UAE coast in two days",
@@ -302,127 +663,12 @@
       "country": "Australia",
       "published": "2026-12-04T06:30:00+00:00"
      }
-    ],
-    "riesgos_climaticos": [
-     {
-      "title": "Govt . targets idle estates , rewrites plantation future",
-      "url": "https://www.sundaytimes.lk/261206/business-times/govt-targets-idle-estates-rewrites-plantation-future-665760.html",
-      "domain": "sundaytimes.lk",
-      "country": "Sri Lanka",
-      "published": "2026-12-06T04:15:00+00:00"
-     },
-     {
-      "title": "RBI raises FY27 GDP growth forecast to 7 . 5 %, projects 7 . 1 % expansion in Q4",
-      "url": "http://www.cambodiantimes.com/news/279482958/rbi-raises-fy27-gdp-growth-forecast-to-75-projects-71-expansion-in-q4",
-      "domain": "cambodiantimes.com",
-      "country": "Cambodia",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "Uganda Issues Heavy Rainfall Alert , Warns of Floods and Landslides",
-      "url": "https://chimpreports.com/uganda-issues-heavy-rainfall-alert-warns-of-floods-and-landslides/",
-      "domain": "chimpreports.com",
-      "country": "Uganda",
-      "published": "2026-12-04T06:30:00+00:00"
-     },
-     {
-      "title": "Vital Trials Build Resilience In SA Agriculture",
-      "url": "https://www.miragenews.com/vital-trials-build-resilience-in-sas-agriculture-1788639/",
-      "domain": "miragenews.com",
-      "country": "United States",
-      "published": "2026-12-04T06:15:00+00:00"
-     },
-     {
-      "title": "Good weather , rough economy hitting Texas Christmas Tree farms",
-      "url": "https://news4sanantonio.com/news/local/good-weather-rough-economy-hitting-texas-christmas-tree-farms",
-      "domain": "news4sanantonio.com",
-      "country": "United States",
-      "published": "2026-12-04T04:30:00+00:00"
-     },
-     {
-      "title": "Tongaat wind - down threatens farmworker Christmas earnings",
-      "url": "https://www.timeslive.co.za/news/south-africa/2026-12-04-tongaat-wind-down-threatens-farmworkers-christmas-earnings/",
-      "domain": "timeslive.co.za",
-      "country": "South Africa",
-      "published": "2026-12-04T04:30:00+00:00"
-     },
-     {
-      "title": "Good weather , rough economy hitting Texas Christmas Tree farms",
-      "url": "https://foxsanantonio.com/newsletter-daily/good-weather-rough-economy-hitting-texas-christmas-tree-farms",
-      "domain": "foxsanantonio.com",
-      "country": "United States",
-      "published": "2026-12-04T03:30:00+00:00"
-     },
-     {
-      "title": "Ghana :  6 Improved Tomato , Maize Varieties Yet to Reach Farmers",
-      "url": "https://allafrica.com/stories/202612030550.html",
-      "domain": "allafrica.com",
-      "country": "Nigeria",
-      "published": "2026-12-04T03:30:00+00:00"
-     },
-     {
-      "title": "Tight cattle supplies keep US beef prices elevated , CoBank says",
-      "url": "https://www.thecattlesite.com/news/tight-cattle-supplies-keep-us-beef-prices-elevated-cobank-says",
-      "domain": "thecattlesite.com",
-      "country": "United Kingdom",
-      "published": "2026-12-04T02:30:00+00:00"
-     },
-     {
-      "title": "Colorado wildlife officials blame food scarcity for spike in bear incident reports",
-      "url": "https://www.9news.com/article/life/animals/wildlife-officials-food-spike-bear-incident-reports/73-d378c2a5-cc4b-471c-a5fb-bd338e630bea",
-      "domain": "9news.com",
-      "country": "United States",
-      "published": "2026-12-04T01:30:00+00:00"
-     },
-     {
-      "title": "Drought and decentralised aquifer management - The HinduBusinessLine",
-      "url": "https://www.thehindubusinessline.com/opinion/drought-and-decentralised-aquifer-management/article71773803.ece",
-      "domain": "thehindubusinessline.com",
-      "country": "India",
-      "published": "2026-12-04T01:30:00+00:00"
-     },
-     {
-      "title": "Yorke Peninsula farmer makes huge donation for drought relief | The Land",
-      "url": "https://www.theland.com.au/story/9402573/yorke-peninsula-farmer-makes-huge-donation-for-drought-relief/",
-      "domain": "theland.com.au",
-      "country": "Australia",
-      "published": "2026-12-04T01:30:00+00:00"
-     },
-     {
-      "title": "El Nino reaches record strength , will continue to bring impacts well into 2027 : Report",
-      "url": "https://abc7.com/story/el-nino-reaches-record-strength-will-continue-bring-impacts-2027-report/20114334/",
-      "domain": "abc7.com",
-      "country": "United States",
-      "published": "2026-12-03T22:30:00+00:00"
-     },
-     {
-      "title": "El Nino reaches record strength , will continue to bring impacts well into 2027 : Report",
-      "url": "https://abc11.com/story/el-nino-reaches-record-strength-will-continue-bring-impacts-2027-report/20114334/",
-      "domain": "abc11.com",
-      "country": "United States",
-      "published": "2026-12-03T21:30:00+00:00"
-     },
-     {
-      "title": "Sundance announces 11 projects slated for New Frontier programming",
-      "url": "https://www.broomfieldenterprise.com/2026/12/03/sundance-announces-11-projects-slated-for-new-frontier-programming/",
-      "domain": "broomfieldenterprise.com",
-      "country": "United States",
-      "published": "2026-12-03T21:30:00+00:00"
-     },
-     {
-      "title": "Dustin Granger Becomes First Major Democrat to Announce 2027 Bid for Louisiana Governor",
-      "url": "https://www.bestofneworleans.com/news/elections/dustin-granger-becomes-first-major-democrat-to-announce-2027-bid-for-louisiana-governor/article_25e7cfb9-884b-4b3c-805b-00bdb0952493.html",
-      "domain": "bestofneworleans.com",
-      "country": "United States",
-      "published": "2026-12-03T21:30:00+00:00"
-     }
     ]
    },
    "errors": {
-    "commodities_agricolas": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "energia": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "comercio_internacional": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "geopolitica": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "produccion_agroindustrial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "economia_mundial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
    }
