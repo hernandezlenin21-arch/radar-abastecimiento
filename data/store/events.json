@@ -1,7 +1,7 @@
 {
  "nhc": {
   "ok": true,
-  "at": "2026-12-08T23:51:12-06:00",
+  "at": "2026-12-09T15:09:14-06:00",
   "data": {
    "storms": [],
    "url": "https://www.nhc.noaa.gov/"
@@ -9,7 +9,7 @@
  },
  "enso": {
   "ok": true,
-  "at": "2026-12-08T23:51:12-06:00",
+  "at": "2026-12-09T15:09:14-06:00",
   "data": {
    "status": "El Ni&ntilde;o Advisory &nbsp;",
    "synopsis_en": "&nbsp; El Ni&ntilde;o continues to strengthen, with a strong-to-very strong El Ni&ntilde;o likely through January-March 2027 (remaining greater than a 79&#37; chance).",
@@ -18,43 +18,71 @@
  },
  "news": {
   "ok": true,
-  "at": "2026-12-08T23:51:12-06:00",
+  "at": "2026-12-09T15:09:14-06:00",
   "data": {
    "raw": {
-    "transporte_maritimo": [
+    "comercio_internacional": [
      {
-      "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
-      "url": "https://www.nvdaily.com/associated_press_national/the-latest-us-indictment-alleges-megaspeed-facilitated-the-smuggling-of-nvidia-ai-chips-to-china/article_1d7364f0-e002-5966-a4e9-335ddd107294.html",
-      "domain": "nvdaily.com",
-      "country": "United States",
-      "published": "2026-12-08T17:15:00+00:00"
+      "title": "Huge expectation : Indo - Canadians enthusiastic about PM Modi Canada visit",
+      "url": "http://www.iraqsun.com/news/279492290/huge-expectation-indo-canadians-enthusiastic-about-pm-modi-canada-visit",
+      "domain": "iraqsun.com",
+      "country": "Iraq",
+      "published": "2026-12-09T06:30:00+00:00"
      },
      {
-      "title": "India allows refiners to use China , Hong Kong vessels to import oil , gas",
-      "url": "https://www.thehindubusinessline.com/economy/india-allows-refiners-to-use-china-hong-kong-vessels-to-import-oil-gas/article71792075.ece",
-      "domain": "thehindubusinessline.com",
+      "title": "ADB announces macroeconomic forecasts for Azerbaijan",
+      "url": "https://en.apa.az/finance/adb-announces-macroeconomic-forecasts-for-azerbaijan-541040",
+      "domain": "en.apa.az",
+      "country": "Azerbaijan",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "America Voting Against Trump Is Not a Move Left",
+      "url": "https://flaglerlive.com/trump-rejection/",
+      "domain": "flaglerlive.com",
+      "country": "United States",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
+      "url": "https://www.thepeterboroughexaminer.com/business/trump-reportedly-emails-federal-reserve-governors-directly-to-press-for-lower-interest-rates/article_ff3b0166-d96f-5ba1-be84-b633688f18c1.html",
+      "domain": "thepeterboroughexaminer.com",
+      "country": "Canada",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "India Confident of Trade Deal with Canada During PM Modi December Visit",
+      "url": "https://openthemagazine.com/world/99-confident-of-deal-indian-high-commissioner-to-canada-looks-forward-to-bilateral-trade-deal",
+      "domain": "openthemagazine.com",
       "country": "India",
-      "published": "2026-12-08T17:15:00+00:00"
+      "published": "2026-12-09T06:30:00+00:00"
      },
      {
-      "title": "Confused  Admiral Begins Using War Planners To  Anticipate  Trump : Report",
-      "url": "https://crooksandliars.com/2026/12/confused-admiral-begins-using-war-planners",
-      "domain": "crooksandliars.com",
+      "title": "Alexandria Ocasio - Cortez launches 2028 bid for Schumer Senate seat | Ap",
+      "url": "https://www.romesentinel.com/ap/national/alexandria-ocasio-cortez-launches-2028-bid-for-schumer-s-senate-seat/article_574c2e1b-3a3e-530f-8318-4bd5340d5e54.html",
+      "domain": "romesentinel.com",
       "country": "United States",
       "published": "2026-12-08T17:15:00+00:00"
      },
      {
-      "title": "Wall Street opens higher , ending two - day sell - off",
-      "url": "https://www.sentinelandenterprise.com/2026/12/08/wall-street-ai-stocks/",
-      "domain": "sentinelandenterprise.com",
+      "title": "Cameroon Presses EU for EPA Funding After CFA Franc 124 . 5 Billion in Forgone Customs Revenue",
+      "url": "https://www.businessincameroon.com/public-management/0812-17355-cameroon-presses-eu-for-epa-funding-after-cfa-franc-124-5-billion-in-forgone-customs-revenue",
+      "domain": "businessincameroon.com",
+      "country": "Cameroon",
+      "published": "2026-12-08T17:15:00+00:00"
+     },
+     {
+      "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+      "url": "https://www.abccolumbia.com/2026/12/08/fed-interest-rate-hike-anticipated-with-inflation-remaining-stubbornly-persistent/",
+      "domain": "abccolumbia.com",
       "country": "United States",
       "published": "2026-12-08T17:15:00+00:00"
      },
      {
-      "title": "Iran Escalating Attacks on Gulf Tankers : A New Phase in Regional Conflict ?",
-      "url": "https://gulfnews.com/world/gulf/qatar/could-iran-s-tanker-attacks-draw-gulf-states-into-the-conflict-1.500775396",
-      "domain": "gulfnews.com",
-      "country": "United Arab Emirates",
+      "title": "Fed poised to raise interest rates despite Trump demands for cuts",
+      "url": "https://www.wptv.com/life/money/fed-poised-to-raise-interest-rates-despite-trumps-demands-for-cuts",
+      "domain": "wptv.com",
+      "country": "United States",
       "published": "2026-12-08T17:15:00+00:00"
      },
      {
@@ -65,38 +93,10 @@
       "published": "2026-12-08T17:15:00+00:00"
      },
      {
-      "title": "UAE condemns Iranian attack on Qatar Umm Salal LNG tanker",
-      "url": "https://gulfnews.com/uae/government/uae-strongly-condemns-iranian-attack-on-qatari-lng-tanker-umm-salal-1.500776003",
-      "domain": "gulfnews.com",
-      "country": "United Arab Emirates",
-      "published": "2026-12-08T17:15:00+00:00"
-     },
-     {
-      "title": "15 Indicted in Largest RICO Gang Case ; Reeves Calls Special Session , Deputy Charged in Shreveport Shooting",
-      "url": "https://listenupyall.com/2026/12/08/15-indicted-in-largest-rico-gang-case-reeves-calls-special-session-deputy-charged-in-shreveport-shooting/",
-      "domain": "listenupyall.com",
+      "title": "Minnesota Opinion : Thom Petersen should stay as Minnesota ag commissioner",
+      "url": "https://www.wctrib.com/opinion/editorials/minnesota-opinion-thom-petersen-should-stay-as-minnesotas-ag-commissioner",
+      "domain": "wctrib.com",
       "country": "United States",
-      "published": "2026-12-08T17:15:00+00:00"
-     },
-     {
-      "title": "Wall Street wobbles under the weight of big technology companies following a two - day sell - off",
-      "url": "https://www.nvdaily.com/associated_press_national/wall-street-wobbles-under-the-weight-of-big-technology-companies-following-a-two-day-sell/article_53e6a3a3-7e26-5a1e-bf79-ba9b33c6d254.html",
-      "domain": "nvdaily.com",
-      "country": "United States",
-      "published": "2026-12-08T17:15:00+00:00"
-     },
-     {
-      "title": "Greece , Bahrain Establish 20 - Nation  Group of Friend for Red Sea Safety",
-      "url": "https://www.breitbart.com/national-security/2026/12/07/greece-and-bahrain-establish-20-nation-group-of-friends-for-red-sea-safety/",
-      "domain": "breitbart.com",
-      "country": "United States",
-      "published": "2026-12-08T17:15:00+00:00"
-     },
-     {
-      "title": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions , Reuters – Ya Libnan",
-      "url": "https://yalibnan.com/2026/12/08/chinese-experts-installed-machinery-at-iranian-factory-run-by-aerospace-firm-subject-to-us-sanctions-reuters/",
-      "domain": "yalibnan.com",
-      "country": "Syria",
       "published": "2026-12-08T17:15:00+00:00"
      },
      {
@@ -107,25 +107,18 @@
       "published": "2026-12-08T17:15:00+00:00"
      },
      {
-      "title": "Alexandria Ocasio - Cortez launches 2028 bid for Schumer Senate seat | Ap",
-      "url": "https://www.romesentinel.com/ap/national/alexandria-ocasio-cortez-launches-2028-bid-for-schumer-s-senate-seat/article_574c2e1b-3a3e-530f-8318-4bd5340d5e54.html",
-      "domain": "romesentinel.com",
+      "title": "The Latest : US indictment alleges Megaspeed facilitated the smuggling of Nvidia AI chips to China",
+      "url": "https://www.nvdaily.com/associated_press_national/the-latest-us-indictment-alleges-megaspeed-facilitated-the-smuggling-of-nvidia-ai-chips-to-china/article_1d7364f0-e002-5966-a4e9-335ddd107294.html",
+      "domain": "nvdaily.com",
       "country": "United States",
       "published": "2026-12-08T17:15:00+00:00"
      },
      {
-      "title": "UK receives first gas shipment loaded since Iran war",
-      "url": "https://www.brfm.net/uk-receives-first-gas-shipment-loaded-since-iran-war/",
-      "domain": "brfm.net",
-      "country": "United Kingdom",
-      "published": "2026-12-08T17:15:00+00:00"
-     },
-     {
-      "title": "Arab News | Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions : sources",
-      "url": "https://www.arabnews.com/middle-east/chinese-experts-installed-machinery-at-iranian-factory-run-by-aerospace-firm-subject-to-us-sanctions-sources-3015674",
-      "domain": "arabnews.com",
-      "country": "Saudi Arabia",
-      "published": "2026-12-08T17:15:00+00:00"
+      "title": "India hopes to resolve bulk Scotch import issue with united kingdom soon , Chancellor to visit on December 10 : Sitharaman",
+      "url": "http://www.calcuttanews.net/news/279485333/india-hopes-to-resolve-bulk-scotch-import-issue-with-uk-soon-chancellor-to-visit-on-december-10-sitharaman",
+      "domain": "calcuttanews.net",
+      "country": "India",
+      "published": "2026-12-07T11:45:00+00:00"
      },
      {
       "title": "Trump War on Friendly Fire Should Extend to Ukraine",
@@ -133,100 +126,81 @@
       "domain": "newsweek.com",
       "country": "United States",
       "published": "2026-12-07T11:45:00+00:00"
+     }
+    ],
+    "riesgos_climaticos": [
+     {
+      "title": "UPL shares fall 2 % even as brokerages raise target prices after revised restructuring plan , eye up to 20 % upside",
+      "url": "https://www.moneycontrol.com/news/business/markets/upl-shares-fall-2-even-as-brokerages-raise-target-prices-after-revised-restructuring-plan-eye-up-to-20-upside-14099602.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-12-09T06:30:00+00:00"
      },
      {
-      "title": "US Fighter Jet Likely Downed by Friendly Fire Near Strait of Hormuz",
-      "url": "https://www.wmal.com/2026/12/07/us-fighter-jet-likely-downed-by-friendly-fire-near-strait-of-hormuz/",
-      "domain": "wmal.com",
-      "country": "United States",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "US Fighter Jet Likely Downed by Friendly Fire Near Strait of Hormuz",
-      "url": "https://www.newsradio1029.com/2026/12/07/us-fighter-jet-likely-downed-by-friendly-fire-near-strait-of-hormuz/",
-      "domain": "newsradio1029.com",
-      "country": "United States",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "QatarEnergy North Field West Expansion Faces",
-      "url": "https://aogdigital.com/news/544829-qatarenergys-north-field-west-expansion-faces-hormuzrelated-setback",
-      "domain": "aogdigital.com",
-      "country": "Australia",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "FTSE 100 near record highs as energy stocks gain ahead of central bank decisions",
-      "url": "https://www.aol.com/articles/ftse-100-near-record-highs-110401000.html",
-      "domain": "aol.com",
-      "country": "United States",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "Oil Climbs Nearly 2 % as Tanker Attacks Fuel Supply",
-      "url": "https://aogdigital.com/news/544831-oil-climbs-nearly-2-as-tanker-attacks-fuel-supply-fears",
-      "domain": "aogdigital.com",
-      "country": "Australia",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "This Week in Illinois History : Popeye creator E . C . Segar born ( December 8 , 1894 )",
-      "url": "https://www.northernpublicradio.org/wnij-news/2021-12-06/this-week-in-illinois-history-popeye-creator-e-c-segar-born-december-8-1894",
-      "domain": "northernpublicradio.org",
-      "country": "United States",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "NetNewsLedger - Three tankers attacked off UAE coast in two days",
-      "url": "https://www.netnewsledger.com/2026/12/06/three-tankers-attacked-off-uae-coast-in-two-days/",
-      "domain": "netnewsledger.com",
+      "title": "A winter guide to trees whose bark steals the show in color and texture",
+      "url": "https://www.niagarafallsreview.ca/life/a-winter-guide-to-trees-whose-bark-steals-the-show-in-color-and-texture/article_b7d3e05f-23ee-56db-bba3-3254ce9137ab.html",
+      "domain": "niagarafallsreview.ca",
       "country": "Canada",
-      "published": "2026-12-06T16:00:00+00:00"
+      "published": "2026-12-08T17:15:00+00:00"
      },
      {
-      "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
-      "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
-      "domain": "theguardian.com",
-      "country": "United Kingdom",
-      "published": "2026-12-06T16:00:00+00:00"
-     },
-     {
-      "title": "ðŸŽ¥U . S . forces destroy another Iranian sea drone in Straight of Hormuz",
-      "url": "https://hayspost.com/posts/8ccd3727-a6ce-4199-ad37-9f18f7c73fbe",
-      "domain": "hayspost.com",
+      "title": "A winter guide to trees whose bark steals the show in color and texture",
+      "url": "http://www.stardem.com/ap/nation/a-winter-guide-to-trees-whose-bark-steals-the-show-in-color-and-texture/article_3cd52cba-aa26-580a-9fa6-ad9119cfd1bd.html",
+      "domain": "stardem.com",
       "country": "United States",
-      "published": "2026-12-06T16:00:00+00:00"
+      "published": "2026-12-08T17:15:00+00:00"
      },
      {
-      "title": "Israeli opposition leader races to meet deadline to replace Netanyahu , and other Mideast news",
-      "url": "https://kdhnews.com/news/nation/israeli-opposition-leader-races-to-meet-deadline-to-replace-netanyahu-and-other-mideast-news/article_4d3ed029-a5ae-5b15-b651-c37f5c341d22.html",
-      "domain": "kdhnews.com",
+      "title": "The weather this winter should terrify us",
+      "url": "https://www.michigandaily.com/opinion/columns/the-weather-this-winter-should-terrify-us/",
+      "domain": "michigandaily.com",
       "country": "United States",
-      "published": "2026-12-06T16:00:00+00:00"
+      "published": "2026-12-08T17:15:00+00:00"
      },
      {
-      "title": "President Donald Trump Pledged Not to Touch Social Security , but Ended Up Delivering a Double Whammy to America Top Retirement Program",
-      "url": "https://www.fool.com/retirement/2026/12/06/donald-trump-pledged-not-touch-social-security-ended-up-delivering-double-whammy-to-top-retirement-program/",
-      "domain": "fool.com",
+      "title": "Letters to Editor - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/letters-to-editor/article71792277.ece",
+      "domain": "thehindubusinessline.com",
+      "country": "India",
+      "published": "2026-12-08T17:15:00+00:00"
+     },
+     {
+      "title": "Food for thought - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/food-for-thought/article71792350.ece",
+      "domain": "thehindubusinessline.com",
+      "country": "India",
+      "published": "2026-12-08T17:15:00+00:00"
+     },
+     {
+      "title": "A winter guide to trees whose bark steals the show in color and texture",
+      "url": "https://www.nvdaily.com/associated_press_national/a-winter-guide-to-trees-whose-bark-steals-the-show-in-color-and-texture/article_a5cea829-a36a-5035-a562-b173214b6d4b.html",
+      "domain": "nvdaily.com",
       "country": "United States",
-      "published": "2026-12-06T16:00:00+00:00"
-     },
-     {
-      "title": "Marking one year since death of Koshrow Alikordi , Iranian human rights lawyer",
-      "url": "http://www.jpost.com/middle-east/iran-news/article-917280",
-      "domain": "jpost.com",
-      "country": "Israel",
-      "published": "2026-12-06T16:00:00+00:00"
-     },
-     {
-      "title": "From Ladino to gospel : Jewish music concerts at Jerusalem Begin Center",
-      "url": "http://www.jpost.com/israel-news/culture/article-917021",
-      "domain": "jpost.com",
-      "country": "Israel",
-      "published": "2026-12-06T16:00:00+00:00"
+      "published": "2026-12-08T17:15:00+00:00"
      }
     ],
     "produccion_agroindustrial": [
+     {
+      "title": "FAO Director - General warns Ghana against losing farmlands to expanding settlements , urges better planning – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/09/fao-director-general-warns-ghana-against-losing-farmlands-to-expanding-settlements-urges-better-planning/",
+      "domain": "ghanamma.com",
+      "country": "Ghana",
+      "published": "2026-12-09T15:15:00+00:00"
+     },
+     {
+      "title": "FG moves to ban growth - promoting drugs in animal feed - Blueprint Newspapers Limited",
+      "url": "https://blueprint.ng/fg-moves-to-ban-growth-promoting-drugs-in-animal-feed/",
+      "domain": "blueprint.ng",
+      "country": "Nigeria",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Bird flu detections rise in Europe after slow start , EFSA says",
+      "url": "https://wiky.com/2026/12/08/bird-flu-detections-rise-in-europe-after-slow-start-efsa-says/",
+      "domain": "wiky.com",
+      "country": "United States",
+      "published": "2026-12-08T17:15:00+00:00"
+     },
      {
       "title": "The nation  Egg Mafia  made billions . Their fines over price fixing are a drop in the bucket",
       "url": "https://baxterbulletin.com/syndicated/the-nations-egg-mafia-made-billions-their-fines-over-price-fixing-are-a-drop-in-the-bucket",
@@ -247,57 +221,239 @@
       "domain": "nvdaily.com",
       "country": "United States",
       "published": "2026-12-08T17:15:00+00:00"
-     },
-     {
-      "title": "Bird flu detections rise in Europe after slow start , EFSA says",
-      "url": "https://wiky.com/2026/12/08/bird-flu-detections-rise-in-europe-after-slow-start-efsa-says/",
-      "domain": "wiky.com",
-      "country": "United States",
-      "published": "2026-12-08T17:15:00+00:00"
-     },
-     {
-      "title": "The locals who feed Ho Chi Minh City stray pigeons",
-      "url": "https://news.tuoitre.vn/the-locals-who-feed-ho-chi-minh-citys-stray-pigeons-103261206211007614.htm",
-      "domain": "news.tuoitre.vn",
-      "country": "",
-      "published": "2026-12-06T16:00:00+00:00"
-     },
-     {
-      "title": "New bird flu cases appear in dairy herds",
-      "url": "https://www.wlj.net/new-bird-flu-cases-appear-in-dairy-herds/",
-      "domain": "wlj.net",
-      "country": "United States",
-      "published": "2026-12-06T07:30:00+00:00"
      }
     ],
     "economia_mundial": [
      {
-      "title": "Today mortgage rates : 30 - year fixed rate holds at 7 . 21 % while buyers stay on the sidelines",
-      "url": "https://www.aol.com/articles/today-mortgage-rates-30-fixed-161126000.html",
-      "domain": "aol.com",
+      "title": "Roundhill Investments Launches Quantum Computing ETF ( QC )",
+      "url": "https://www.prnewswire.com/news-releases/roundhill-investments-launches-quantum-computing-etf-qc-302961994.html",
+      "domain": "prnewswire.com",
       "country": "United States",
-      "published": "2026-12-08T17:15:00+00:00"
+      "published": "2026-12-09T15:15:00+00:00"
      },
      {
-      "title": "Super Micro Stock Slides After Nvidia Reveals It Blocked Deals",
-      "url": "https://www.aol.com/articles/super-micro-stock-slides-nvidia-154709000.html",
-      "domain": "aol.com",
+      "title": "Gloo ( GLOO ) Q3 2026 Earnings Call Transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/09/gloo-gloo-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "domain": "fool.com",
       "country": "United States",
-      "published": "2026-12-08T17:15:00+00:00"
+      "published": "2026-12-09T15:15:00+00:00"
      },
      {
-      "title": "RIA moves : Wealthspire , Waverly make $1B - plus additions in Ohio , NY",
-      "url": "https://www.investmentnews.com/ria-news/ria-moves-wealthspire-waverly-make-1b-plus-additions-in-ohio-ny/269365",
-      "domain": "investmentnews.com",
-      "country": "United States",
-      "published": "2026-12-08T17:15:00+00:00"
+      "title": "LatAm Expat & Nomad Daily Guide for Wednesday , December 9 , 2026",
+      "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-wednesday-december-9-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
      },
      {
-      "title": "The Fed is expected to raise interest rates on Wednesday . How many more hikes could follow in 2027 ?",
-      "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
-      "domain": "cbsnews.com",
+      "title": "Mozambique Court Denies Scholar Expert Role",
+      "url": "https://www.riotimesonline.com/mozambique-mondlane-trial-court-denies-feijo-expert-role/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Foreign Boats Face Trade Ban in Ethiopia",
+      "url": "https://www.riotimesonline.com/ethiopia-foreign-boats-inland-water-trade/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Sensex falls 450 pts from day high , Nifty near 25 , 900 : Key reasons behind sharp market reversal",
+      "url": "https://www.moneycontrol.com/news/business/markets/sensex-falls-400-pts-from-day-s-high-nifty-below-25-950-key-reasons-behind-markets-paring-gains-14099500.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Latin American Pulse : Who Pays the Bill ?",
+      "url": "https://www.riotimesonline.com/latin-american-pulse-for-wednesday-december-9-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Ivorian Courts Jail Nine for Sextortion",
+      "url": "https://www.riotimesonline.com/ivory-coast-courts-jail-nine-sextortion/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Key indices of global stock markets",
+      "url": "https://en.apa.az/bourse/key-indices-of-global-stock-markets-541029",
+      "domain": "en.apa.az",
+      "country": "Azerbaijan",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Fed and Brazil Rate Decisions Land the Same Day",
+      "url": "https://www.riotimesonline.com/super-wednesday-fed-copom-expats-brazil-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "China Huaxin Clears Brazil Cement Hurdle",
+      "url": "https://www.riotimesonline.com/huaxin-csn-cement-deal-clears-brazil-antitrust/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Sheinbaum Warns Meddling Fuels Violence",
+      "url": "https://www.riotimesonline.com/sheinbaum-foreign-interference-sinaloa-trump/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
+      "url": "https://www.thepeterboroughexaminer.com/business/trump-reportedly-emails-federal-reserve-governors-directly-to-press-for-lower-interest-rates/article_ff3b0166-d96f-5ba1-be84-b633688f18c1.html",
+      "domain": "thepeterboroughexaminer.com",
+      "country": "Canada",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Fed Rate Rise Looms as Wall Street Rallies | Global Economy , Dec 9",
+      "url": "https://www.riotimesonline.com/global-economy-briefing-december-9-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "ADB raises India FY26 GDP growth forecast to 7 . 1 %, flags AI slowdown and rising inflation risks",
+      "url": "https://www.moneycontrol.com/news/business/adb-raises-india-s-fy26-gdp-growth-forecast-to-7-1-flags-ai-slowdown-and-rising-inflation-risks-14099547.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Cedi depreciation unlikely to trigger Christmas price hikes – GUTA – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/09/cedi-depreciation-unlikely-to-trigger-christmas-price-hikes-guta/",
+      "domain": "ghanamma.com",
+      "country": "Ghana",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Pretoria Regulator Eyes WhatsApp and Netflix",
+      "url": "https://www.riotimesonline.com/south-africa-regulator-whatsapp-netflix-inquiry/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Jet Set Owners Face Trial on Thursday",
+      "url": "https://www.riotimesonline.com/dominican-republic-jet-set-trial-hearing-december-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Brazil Expects to Fend Off New US Tariffs",
+      "url": "https://www.riotimesonline.com/brazil-expects-to-reverse-us-sugar-aircraft-tariffs/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "AI Shopping Agents Could Reshape How Consumers Choose FMCG Brands , Says Sanjiv Mehta",
+      "url": "https://www.businessworld.in/article/ai-shopping-agents-could-reshape-how-consumers-choose-fmcg-brands-says-sanjiv-mehta-637324",
+      "domain": "businessworld.in",
+      "country": "India",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Burkina Faso Quits Mining Transparency Pact",
+      "url": "https://www.riotimesonline.com/burkina-faso-quits-eiti-mining-transparency/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "RBNZ Signals More Rate Hikes as OCR Forecast Rises to 3 . 50 %",
+      "url": "https://econotimes.com/RBNZ-Signals-More-Rate-Hikes-as-OCR-Forecast-Rises-to-3-50-1784815",
+      "domain": "econotimes.com",
       "country": "United States",
-      "published": "2026-12-08T17:15:00+00:00"
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Mexico Formal Jobs Hit Record 23 . 2 Million",
+      "url": "https://www.riotimesonline.com/mexico-formal-jobs-record-23-million-banamex-2027/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Brazil Stocks Face Rate Decision After Six Falls",
+      "url": "https://www.riotimesonline.com/brazils-financial-morning-call-for-wednesday-december-9-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "ADB backs 74 mln USD climate - resilient road project in Cambodia Siem Reap province",
+      "url": "http://www.laosnews.net/news/279492264/adb-backs-74-mln-usd-climate-resilient-road-project-in-cambodia-siem-reap-province",
+      "domain": "laosnews.net",
+      "country": "United States",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Iron Ore Hits Four - Year Low in China | Iron Ore , Dec 8",
+      "url": "https://www.riotimesonline.com/iron-ore-markets-latam-tuesday-december-8-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Costa Rica Opposition Takes Budget to Court",
+      "url": "https://www.riotimesonline.com/costa-rica-opposition-takes-budget-to-court/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Ousted Madagascar Leader Faces Court Vote",
+      "url": "https://www.riotimesonline.com/madagascar-rajoelina-impeachment-vote-high-court/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Sensex up 301 points at 84 , 708 in early trade , markets eye Fed policy announcement",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-up-301-points-at-84708-markets-eye-fed-policy-announcement/article71794124.ece",
+      "domain": "thehindubusinessline.com",
+      "country": "India",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Asian Markets Trade Mostly Lower",
+      "url": "https://www.rttnews.com/story.aspx?Id=3721581",
+      "domain": "rttnews.com",
+      "country": "United States",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "First Quantum Cobre Panamá Restart Eyed for 2027",
+      "url": "https://www.riotimesonline.com/first-quantum-cobre-panama-restart-2027-report-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Asia Pacific poised for resilient growth , but gains remain uneven : Mastercard Economics Institute 2027 Outlook",
+      "url": "http://www.laosnews.net/news/279492377/asia-pacific-poised-for-resilient-growth-but-gains-remain-uneven-mastercard-economics-institute-2027-outlook",
+      "domain": "laosnews.net",
+      "country": "United States",
+      "published": "2026-12-09T06:30:00+00:00"
+     },
+     {
+      "title": "Rupee rises 3 paise to 92 . 61 against US dollar in early trade",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-rises-3-paise-to-9261-against-us-dollar-in-early-trade/article71794142.ece",
+      "domain": "thehindubusinessline.com",
+      "country": "India",
+      "published": "2026-12-09T06:30:00+00:00"
      },
      {
       "title": "Canadian and U . S . stock markets down in late - morning trading",
@@ -328,111 +484,33 @@
       "published": "2026-12-08T17:15:00+00:00"
      },
      {
-      "title": "Indian trading firms offering ₹2 crore salary packages to new IIT graduates in talent war with banks ; check details",
-      "url": "https://www.livemint.com/companies/news/indian-trading-firm-quants-offer-rs-2-crore-salary-package-new-iit-engineering-graduates-talent-war-banks-check-details-11796635897208.html",
-      "domain": "livemint.com",
-      "country": "India",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "Stocks ease as caution prevails before Nvidia earnings",
-      "url": "https://www.bendigoadvertiser.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
-      "domain": "bendigoadvertiser.com.au",
-      "country": "Australia",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "Bulls Extend Winning Streak As Sensex Surges 681 Points , Nifty Eyes 26 , 000 Amid IT - Led Rally",
-      "url": "https://www.freepressjournal.in/business/bulls-extend-winning-streak-as-sensex-surges-681-points-nifty-eyes-26000-amid-it-led-rally",
-      "domain": "freepressjournal.in",
-      "country": "India",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "Florida Anti - DEI Law Sparks LGBTQI Tourism Backlash and Global Travel Shift",
-      "url": "https://eturbonews.com/florida-anti-dei-law-lgbtqi-tourism-impact-fort-lauderdale-miami/",
-      "domain": "eturbonews.com",
-      "country": "United States",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "FTSE 100 near record highs as energy stocks gain ahead of central bank decisions",
-      "url": "https://www.aol.com/articles/ftse-100-near-record-highs-110401000.html",
+      "title": "Super Micro Stock Slides After Nvidia Reveals It Blocked Deals",
+      "url": "https://www.aol.com/articles/super-micro-stock-slides-nvidia-154709000.html",
       "domain": "aol.com",
       "country": "United States",
-      "published": "2026-12-07T11:45:00+00:00"
+      "published": "2026-12-08T17:15:00+00:00"
      },
      {
-      "title": "Gold Price Today on December 07 , 2026",
-      "url": "https://www.aol.com/articles/gold-price-today-december-07-111005000.html",
-      "domain": "aol.com",
+      "title": "RIA moves : Wealthspire , Waverly make $1B - plus additions in Ohio , NY",
+      "url": "https://www.investmentnews.com/ria-news/ria-moves-wealthspire-waverly-make-1b-plus-additions-in-ohio-ny/269365",
+      "domain": "investmentnews.com",
       "country": "United States",
-      "published": "2026-12-07T11:45:00+00:00"
+      "published": "2026-12-08T17:15:00+00:00"
      },
      {
-      "title": "ICICI Life Insurance disbursed over 660 crore as loan against traditional polices first seven months of FY2027 , up by 21 % YoY",
-      "url": "http://www.calcuttanews.net/news/279488435/icici-life-insurance-disbursed-over-660-crore-as-loan-against-traditional-polices-first-seven-months-of-fy2027-up-by-21-yoy",
-      "domain": "calcuttanews.net",
-      "country": "India",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "Sensex , Nifty open flat with modest gains as investors track global cues , Fed policy decision",
-      "url": "http://www.calcuttanews.net/news/279487888/sensex-nifty-open-flat-with-modest-gains-as-investors-track-global-cues-fed-policy-decision",
-      "domain": "calcuttanews.net",
-      "country": "India",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "Stocks ease as caution prevails before Nvidia earnings",
-      "url": "https://www.bordermail.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
-      "domain": "bordermail.com.au",
-      "country": "Australia",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "What is happening in the US Treasury bond market ?",
-      "url": "https://www.aol.com/articles/happening-us-treasury-bond-market-110059000.html",
-      "domain": "aol.com",
+      "title": "The Fed is expected to raise interest rates on Wednesday . How many more hikes could follow in 2027 ?",
+      "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
+      "domain": "cbsnews.com",
       "country": "United States",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "The CIO at $1 . 6 trillion TIAA shares 4 top market opportunities to capitalize on in 2027",
-      "url": "https://www.aol.com/articles/cio-1-6-trillion-tiaa-101501000.html",
-      "domain": "aol.com",
-      "country": "United States",
-      "published": "2026-12-07T11:45:00+00:00"
-     },
-     {
-      "title": "Uncovered : Florida homeowners expected cheaper insurance . Here why they didnt get it",
-      "url": "https://www.aol.com/articles/uncovered-florida-homeowners-expected-cheaper-150000000.html",
-      "domain": "aol.com",
-      "country": "United States",
-      "published": "2026-12-06T16:00:00+00:00"
-     },
-     {
-      "title": "Top Morgan Stanley Strategist Says : Buy U . S . Stocks Now . Should You Be Bullish ?",
-      "url": "https://www.fool.com/investing/2026/12/06/top-morgan-stanley-strategist-says-buy-u-s-stocks-now-should-you-be-bullish/",
-      "domain": "fool.com",
-      "country": "United States",
-      "published": "2026-12-06T16:00:00+00:00"
-     },
-     {
-      "title": "Pang Zhang - Whitaker",
-      "url": "https://natlawreview.com/author/pang-zhang-whitaker",
-      "domain": "natlawreview.com",
-      "country": "United States",
-      "published": "2026-12-06T07:30:00+00:00"
+      "published": "2026-12-08T17:15:00+00:00"
      }
     ]
    },
    "errors": {
     "commodities_agricolas": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "energia": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "comercio_internacional": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "geopolitica": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
+    "transporte_maritimo": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
    }
   }
  }
