@@ -1,5 +1,22 @@
 [
  {
+  "id": "57fca4b87a0d",
+  "indicator": "cp-mar_rojo",
+  "name": "Punto crítico logístico",
+  "group": "logistica",
+  "date": "2026-12-10",
+  "rule": "evento_riesgo",
+  "severity": "alto",
+  "title": "Mar Rojo / Bab el-Mandeb: 1 titular(es) en las últimas horas",
+  "evidence": "Titular principal: “Yemen Iran - backed Houthi rebels strike a second skyscraper in the Saudi capital” (texarkanagazette.com). Señal de prensa: confirmar con la autoridad o naviera.",
+  "action": "Consultar con navieras/agentes el impacto en tiempos de tránsito",
+  "source": "texarkanagazette.com",
+  "url": "https://www.texarkanagazette.com/news/2026/dec/10/yemens-iran-backed-houthi-rebels-strike-a-second/",
+  "frequency": "evento",
+  "official": false,
+  "first_seen": "2026-12-10T23:54:53-06:00"
+ },
+ {
   "id": "0a112282a846",
   "indicator": "cp-mar_rojo",
   "name": "Punto crítico logístico",
