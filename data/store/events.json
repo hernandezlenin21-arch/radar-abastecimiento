@@ -1,7 +1,7 @@
 {
  "nhc": {
   "ok": true,
-  "at": "2026-12-12T08:51:41-06:00",
+  "at": "2026-12-12T23:58:20-06:00",
   "data": {
    "storms": [],
    "url": "https://www.nhc.noaa.gov/"
@@ -9,7 +9,7 @@
  },
  "enso": {
   "ok": true,
-  "at": "2026-12-12T08:51:41-06:00",
+  "at": "2026-12-12T23:58:20-06:00",
   "data": {
    "status": "El Ni&ntilde;o Advisory &nbsp;",
    "synopsis_en": "&nbsp; A strong-to-very strong El Ni&ntilde;o is likely through January-March 2027 (remaining greater than an 81&#37; chance), before weakening through the Northern Hemisphere spring.",
@@ -18,292 +18,73 @@
  },
  "news": {
   "ok": true,
-  "at": "2026-12-12T08:51:41-06:00",
+  "at": "2026-12-12T23:58:20-06:00",
   "data": {
    "raw": {
-    "energia": [
-     {
-      "title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
-      "url": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
-      "domain": "israelherald.com",
-      "country": "Israel",
-      "published": "2026-12-12T08:30:00+00:00"
-     },
-     {
-      "title": "Prosecutors Seek 700 Million Yen in Fines Over Diesel Price Cartel",
-      "url": "https://newsonjapan.com/article/151707.php",
-      "domain": "newsonjapan.com",
-      "country": "Japan",
-      "published": "2026-12-12T01:30:00+00:00"
-     },
-     {
-      "title": "Round hay bale prices nearly double in East Texas",
-      "url": "https://www.kltv.com/2026/12/11/round-hay-bale-prices-nearly-double-east-texas/",
-      "domain": "kltv.com",
-      "country": "United States",
-      "published": "2026-12-12T01:30:00+00:00"
-     },
-     {
-      "title": "Markets Digest The Fed Hawkish Stance",
-      "url": "https://www.rttnews.com/story.aspx?Id=3722160",
-      "domain": "rttnews.com",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Inflation stays high at 3 . 7 % in November even as gas prices fall",
-      "url": "https://radio.wpsu.org/2026-12-10/inflation-stays-high-at-3-7-in-november-even-as-gas-prices-fall",
-      "domain": "radio.wpsu.org",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "GOP leaders at odds on how to fund government . And , Israel to swear in a new government",
-      "url": "https://www.wxxinews.org/npr-news/2026-12-10/gop-leaders-at-odds-on-how-to-fund-government-and-israel-to-swear-in-a-new-government",
-      "domain": "wxxinews.org",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Sales of Existing Single - Family Homes & Condos Collapsed , Supply Spikes Phenomenally , Median Price Declines YoY",
-      "url": "https://www.nakedcapitalism.com/2026/12/sales-of-existing-single-family-homes-condos-collapsed-supply-spikes-phenomenally-median-price-declines-yoy.html",
-      "domain": "nakedcapitalism.com",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "New - build homes become more expensive in Portugal",
-      "url": "https://www.theportugalnews.com/news/2026-12-10/new-build-homes-become-more-expensive-in-portugal/1128818",
-      "domain": "theportugalnews.com",
-      "country": "Portugal",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Inflation stays high at 3 . 7 % in November even as gas prices fall",
-      "url": "https://www.kenw.org/npr-news/2026-12-10/inflation-stays-high-at-3-7-in-november-even-as-gas-prices-fall",
-      "domain": "kenw.org",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "GOP leaders at odds on how to fund government . And , Israel to swear in a new government",
-      "url": "https://www.wglt.org/2026-12-10/gop-leaders-at-odds-on-how-to-fund-government-and-israel-to-swear-in-a-new-government",
-      "domain": "wglt.org",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Inflation stays high at 3 . 7 % in November even as gas prices fall",
-      "url": "https://www.northernpublicradio.org/2026-12-10/inflation-stays-high-at-3-7-in-november-even-as-gas-prices-fall",
-      "domain": "northernpublicradio.org",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Inflation stays high at 3 . 7 % in November even as gas prices fall",
-      "url": "https://www.wglt.org/2026-12-10/inflation-stays-high-at-3-7-in-november-even-as-gas-prices-fall",
-      "domain": "wglt.org",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "BPCL expects two Qatar LNG cargoes this month ; third possible",
-      "url": "https://www.thehindu.com/business/Industry/bpcl-expects-two-qatar-lng-cargoes-this-month-third-possible/article71800203.ece",
-      "domain": "thehindu.com",
-      "country": "India",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Soft inflation report does little to reduce inflation concerns",
-      "url": "https://www.aol.com/articles/soft-inflation-report-does-little-140739000.html",
-      "domain": "aol.com",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "India balance of payments deficit widens to $21 . 1 billion in October",
-      "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-balance-of-payments-deficit-widens-to-21-1-billion-in-october/articleshow/136626916.cms",
-      "domain": "economictimes.indiatimes.com",
-      "country": "India",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "US stocks fall following latest reminder that inflation remains high",
-      "url": "https://www.bostonherald.com/2026/12/10/us-markets-fed-rate-hike/",
-      "domain": "bostonherald.com",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Inflation stays high at 3 . 7 % in November even as gas prices fall",
-      "url": "https://www.wxxinews.org/npr-news/2026-12-10/inflation-stays-high-at-3-7-in-november-even-as-gas-prices-fall",
-      "domain": "wxxinews.org",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Fed rate rise targets shock that was already fading - The Royal Gazette | Bermuda News , Business , Sports , Events , & Community",
-      "url": "https://www.royalgazette.com/general/business/article/20261210/bryan-dooley-feds-rate-rise-targets-shock-that-was-already-fading/",
-      "domain": "royalgazette.com",
-      "country": "Bermuda",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
-      "url": "http://www.shanghainews.net/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
-      "domain": "shanghainews.net",
-      "country": "China",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "GOP leaders at odds on how to fund government . And , Israel to swear in a new government",
-      "url": "https://www.northernpublicradio.org/2026-12-10/gop-leaders-at-odds-on-how-to-fund-government-and-israel-to-swear-in-a-new-government",
-      "domain": "northernpublicradio.org",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Kaliningrad to receive 12 new Sinara trolleybuses by December 2026",
-      "url": "https://baltic-review.com/kaliningrad-new-sinara-trolleybuses-december-2026/",
-      "domain": "baltic-review.com",
-      "country": "Lithuania",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Daily Gold Trading Report - Thursday , December 10 , 2026",
-      "url": "https://www.investorideas.com/news/2026/mining/12101-daily-gold-trading-report-thursday-december-10-2026.asp",
-      "domain": "investorideas.com",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Bangladesh may face low gas pressure for 12 hours on Friday , Petrobangla warns",
-      "url": "https://bdnews24.com/bangladesh/knzh36gixd",
-      "domain": "bdnews24.com",
-      "country": "Bangladesh",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
-      "url": "http://www.mainemirror.com/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
-      "domain": "mainemirror.com",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Links 12 / 10 / 2026 | naked capitalism",
-      "url": "https://www.nakedcapitalism.com/2026/12/links-12-10-2026.html",
-      "domain": "nakedcapitalism.com",
-      "country": "United States",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
-      "url": "http://www.arabherald.com/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
-      "domain": "arabherald.com",
-      "country": "Syria",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "LCI to build Broadwing Energy plant in Illinois",
-      "url": "https://www.power-technology.com/news/lci-to-build-broadwing-energy/",
-      "domain": "power-technology.com",
-      "country": "United Kingdom",
-      "published": "2026-12-10T15:00:00+00:00"
-     },
-     {
-      "title": "The Fed gears up for a longer fight against inflation",
-      "url": "https://www.aol.com/articles/fed-gears-longer-fight-against-230000000.html",
-      "domain": "aol.com",
-      "country": "United States",
-      "published": "2026-12-09T23:45:00+00:00"
-     },
-     {
-      "title": "Rubio says US pressure on Iran will continue",
-      "url": "http://www.russiaherald.com/news/279493755/rubio-says-us-pressure-on-iran-will-continue-for-foreseeable-future",
-      "domain": "russiaherald.com",
-      "country": "Russia",
-      "published": "2026-12-09T23:45:00+00:00"
-     },
-     {
-      "title": "Rubio says US pressure on Iran will continue",
-      "url": "http://www.myanmarnews.net/news/279493755/rubio-says-us-pressure-on-iran-will-continue-for-foreseeable-future",
-      "domain": "myanmarnews.net",
-      "country": "Myanmar",
-      "published": "2026-12-09T23:45:00+00:00"
-     },
-     {
-      "title": "Refilling the Strategic Petroleum Reserves Should Be a Priority",
-      "url": "https://hotair.com/tree-hugging-sister/2026/12/09/refilling-the-strategic-petroleum-reserves-should-be-a-priority-n3821759",
-      "domain": "hotair.com",
-      "country": "United States",
-      "published": "2026-12-09T23:45:00+00:00"
-     },
-     {
-      "title": "Sri Lanka Quiet Drift towards the US and Israel – Sri Lanka Guardian",
-      "url": "https://slguardian.org/sri-lankas-quiet-drift-towards-the-us-and-israel/",
-      "domain": "slguardian.org",
-      "country": "Sri Lanka",
-      "published": "2026-12-09T23:45:00+00:00"
-     },
-     {
-      "title": "Iran imposes public - sector shutdown amid gas shortages as US ramps up economic pressure",
-      "url": "https://kesq.com/news/national-world/cnn-world/2026/12/09/iran-imposes-public-sector-shutdown-amid-gas-shortages-as-us-ramps-up-economic-pressure/",
-      "domain": "kesq.com",
-      "country": "United States",
-      "published": "2026-12-09T23:45:00+00:00"
-     },
-     {
-      "title": "CIDAN Market Research for the WE 03 - 12 - 26",
-      "url": "http://www.businessghana.com/site/news/business/361213/CIDAN-Market-Research-for-the-WE-03-12-26",
-      "domain": "businessghana.com",
-      "country": "Ghana",
-      "published": "2026-12-09T23:45:00+00:00"
-     },
-     {
-      "title": "The Era of Rationalization Is Over",
-      "url": "https://hotair.com/headlines/2026/12/09/the-era-of-rationalization-is-over-n3821702",
-      "domain": "hotair.com",
-      "country": "United States",
-      "published": "2026-12-09T23:45:00+00:00"
-     },
-     {
-      "title": "Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs",
-      "url": "https://www.wsls.com/business/2026/12/09/missouri-lawsuit-claims-a-fertilizer-industry-cartel-is-driving-up-farm-and-food-costs/",
-      "domain": "wsls.com",
-      "country": "United States",
-      "published": "2026-12-09T23:45:00+00:00"
-     },
-     {
-      "title": "Casey ( CASY ) Q2 2027 Earnings Call Transcript",
-      "url": "https://www.aol.com/articles/caseys-casy-q2-2027-earnings-222801000.html",
-      "domain": "aol.com",
-      "country": "United States",
-      "published": "2026-12-09T23:45:00+00:00"
-     },
-     {
-      "title": "UAE Aid Agency finances AED 40 million solar power project in the Comoros",
-      "url": "http://www.heraldglobe.com/news/279493792/uae-aid-agency-finances-aed-40-million-solar-power-project-in-the-comoros",
-      "domain": "heraldglobe.com",
-      "country": "United States",
-      "published": "2026-12-09T23:45:00+00:00"
-     },
-     {
-      "title": "Rubio says US pressure on Iran will continue",
-      "url": "http://www.newzealandstar.com/news/279493755/rubio-says-us-pressure-on-iran-will-continue-for-foreseeable-future",
-      "domain": "newzealandstar.com",
-      "country": "New Zealand",
-      "published": "2026-12-09T23:45:00+00:00"
-     },
-     {
-      "title": "Martin Lewis Wednesday alert for 950 fuel station Amazon Prime money off",
-      "url": "https://www.walesonline.co.uk/news/motoring/motoring-news/martin-lewis-wednesday-alert-950-35032561",
-      "domain": "walesonline.co.uk",
-      "country": "United Kingdom",
-      "published": "2026-12-09T15:15:00+00:00"
-     }
-    ],
     "geopolitica": [
+     {
+      "title": "Piyush Goyal says India diversified energy sources helped avert fuel crisis",
+      "url": "http://www.asiabulletin.com/news/279500646/piyush-goyal-says-india-diversified-energy-sources-helped-avert-fuel-crisis",
+      "domain": "asiabulletin.com",
+      "country": "China",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Piyush Goyal says India diversified energy sources helped avert fuel crisis",
+      "url": "http://www.greekherald.com/news/279500646/piyush-goyal-says-india-diversified-energy-sources-helped-avert-fuel-crisis",
+      "domain": "greekherald.com",
+      "country": "Greece",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Iran Orders Another Nationwide Shutdown to Deal with Power Shortages",
+      "url": "https://www.breitbart.com/national-security/2026/12/11/iran-orders-another-nationwide-shutdown-to-deal-with-power-shortages/",
+      "domain": "breitbart.com",
+      "country": "United States",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Iraq Prime Minister Pushes Militia Disarmament And Federal Control After US Counter - ISIS Withdrawal - OpEd",
+      "url": "https://www.eurasiareview.com/13122026-iraqs-prime-minister-pushes-militia-disarmament-and-federal-control-after-us-counter-isis-withdrawal-oped/",
+      "domain": "eurasiareview.com",
+      "country": "United States",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Caleb Ourigou flashes potential as Arkansas prepares for UT Arlington",
+      "url": "http://www.texasguardian.com/news/279500654/caleb-ourigou-flashes-potential-as-arkansas-prepares-for-ut-arlington",
+      "domain": "texasguardian.com",
+      "country": "United States",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Who Benefits From China Routes Through Myanmar ? - Analysis",
+      "url": "https://www.eurasiareview.com/13122026-who-benefits-from-chinas-routes-through-myanmar-analysis/",
+      "domain": "eurasiareview.com",
+      "country": "United States",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "the annual weather vane of china economic policy ....",
+      "url": "https://yourdemocracy.net/drupal/node/62201",
+      "domain": "yourdemocracy.net",
+      "country": "",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Every Oil Shock Like This One Ended With Demand Breaking - And The Fed Just Hiked Into Another",
+      "url": "https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another",
+      "domain": "zerohedge.com",
+      "country": "United States",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Daily World Briefing , Dec . 13",
+      "url": "http://www.asiabulletin.com/news/279500638/daily-world-briefing-dec-13",
+      "domain": "asiabulletin.com",
+      "country": "China",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
      {
       "title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
       "url": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
@@ -520,79 +301,427 @@
       "domain": "un.org",
       "country": "Syria",
       "published": "2026-12-10T15:00:00+00:00"
+     }
+    ],
+    "transporte_maritimo": [
+     {
+      "title": "Three Maritime Giants Compete for Corozal and Telfers Ports . The Bidding War for the Panama Canal Ports Continues .",
+      "url": "https://newsroompanama.com/2026/12/12/three-maritime-giants-compete-for-corozal-and-telfers-ports-the-bidding-war-for-the-panama-canal-ports-continues/",
+      "domain": "newsroompanama.com",
+      "country": "Panama",
+      "published": "2026-12-13T03:00:00+00:00"
      },
      {
-      "title": "The Dems are weaponizing government spending",
-      "url": "https://www.americanthinker.com/blog/2026/12/the-dems-are-weaponizing-government-spending/",
-      "domain": "americanthinker.com",
+      "title": "Andrew Carnegie And The Great Green Wall",
+      "url": "https://cleantechnica.com/2026/12/12/andrew-carnegie-and-the-great-green-wall/",
+      "domain": "cleantechnica.com",
+      "country": "United States",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Piyush Goyal says India diversified energy sources helped avert fuel crisis",
+      "url": "http://www.asiabulletin.com/news/279500646/piyush-goyal-says-india-diversified-energy-sources-helped-avert-fuel-crisis",
+      "domain": "asiabulletin.com",
+      "country": "China",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Dow chemical plant reports on - site incident in St . Charles Parish",
+      "url": "https://www.wdsu.com/article/dow-hahnville-on-site-incident-st-charles-parish/74685401",
+      "domain": "wdsu.com",
+      "country": "United States",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Piyush Goyal says India diversified energy sources helped avert fuel crisis",
+      "url": "http://www.greekherald.com/news/279500646/piyush-goyal-says-india-diversified-energy-sources-helped-avert-fuel-crisis",
+      "domain": "greekherald.com",
+      "country": "Greece",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "the annual weather vane of china economic policy ....",
+      "url": "https://yourdemocracy.net/drupal/node/62201",
+      "domain": "yourdemocracy.net",
+      "country": "",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Daily World Briefing , Dec . 13",
+      "url": "http://www.asiabulletin.com/news/279500638/daily-world-briefing-dec-13",
+      "domain": "asiabulletin.com",
+      "country": "China",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "How New Shipping Containers Reach U . S . Buyers",
+      "url": "https://newsroompanama.com/2026/12/11/how-new-shipping-containers-reach-u-s-buyers-from-the-factory-to-your-yard/",
+      "domain": "newsroompanama.com",
+      "country": "Panama",
+      "published": "2026-12-12T08:30:00+00:00"
+     },
+     {
+      "title": "John McCusker Discusses Kid Ory | WWOZ New Orleans 90 . 7 FM",
+      "url": "http://www.wwoz.org/events/1424166",
+      "domain": "wwoz.org",
+      "country": "United States",
+      "published": "2026-12-12T01:30:00+00:00"
+     },
+     {
+      "title": "McWhinney has no secrets over his love of the CFL – Winnipeg Free Press",
+      "url": "https://www.winnipegfreepress.com/breakingnews/2026/12/11/mcwhinney-has-no-secrets-over-his-love-of-the-cfl",
+      "domain": "winnipegfreepress.com",
+      "country": "Canada",
+      "published": "2026-12-12T01:30:00+00:00"
+     },
+     {
+      "title": "Feature : Amid the gunfire , beneath canvas roofs -- Yemen displaced struggle for a life beyond survival",
+      "url": "http://www.arabherald.com/news/279495575/feature-amid-the-gunfire-beneath-canvas-roofs-yemen-displaced-struggle-for-a-life-beyond-survival",
+      "domain": "arabherald.com",
+      "country": "Syria",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Trump Awkwardly Changes His Tune Days After Iran Victory Boast",
+      "url": "https://www.thedailybeast.com/trump-awkwardly-changes-his-tune-days-after-iran-victory-boast",
+      "domain": "thedailybeast.com",
       "country": "United States",
       "published": "2026-12-10T15:00:00+00:00"
      },
      {
-      "title": "Iraqi PM , Iranian FM stress dialogue as Baghdad proposes regional initiative to ease tensions",
-      "url": "http://www.iranherald.com/news/279493641/iraqi-pm-iranian-fm-stress-dialogue-as-baghdad-proposes-regional-initiative-to-ease-tensions",
-      "domain": "iranherald.com",
-      "country": "Iran",
-      "published": "2026-12-09T23:45:00+00:00"
-     },
-     {
-      "title": "Rubio says US pressure on Iran will continue",
-      "url": "http://www.russiaherald.com/news/279493755/rubio-says-us-pressure-on-iran-will-continue-for-foreseeable-future",
-      "domain": "russiaherald.com",
-      "country": "Russia",
-      "published": "2026-12-09T23:45:00+00:00"
-     },
-     {
-      "title": "Traffic at Sea of Azov Ports Has Collapsed Due to Ukrainian Strikes",
-      "url": "https://maritime-executive.com/article/traffic-at-sea-of-azov-ports-has-collapsed-due-to-ukrainian-strikes",
-      "domain": "maritime-executive.com",
+      "title": "Yemen Iran - backed Houthi rebels strike a second skyscraper in the Saudi capital",
+      "url": "https://www.texarkanagazette.com/news/2026/dec/10/yemens-iran-backed-houthi-rebels-strike-a-second/",
+      "domain": "texarkanagazette.com",
       "country": "United States",
-      "published": "2026-12-09T23:45:00+00:00"
+      "published": "2026-12-10T15:00:00+00:00"
      },
      {
-      "title": "Rubio says US pressure on Iran will continue",
-      "url": "http://www.myanmarnews.net/news/279493755/rubio-says-us-pressure-on-iran-will-continue-for-foreseeable-future",
-      "domain": "myanmarnews.net",
-      "country": "Myanmar",
-      "published": "2026-12-09T23:45:00+00:00"
+      "title": "Residents pay double amid 10 - month halt on new LPG connections",
+      "url": "https://timesofindia.indiatimes.com/city/ranchi/residents-pay-double-amid-10-month-halt-on-new-lpg-connections/articleshow/136626958.cms",
+      "domain": "timesofindia.indiatimes.com",
+      "country": "India",
+      "published": "2026-12-10T15:00:00+00:00"
      },
      {
-      "title": "What the Fed interest rate hike really means for Black households",
-      "url": "https://www.aol.com/articles/fed-interest-rate-hike-really-222717000.html",
+      "title": "Vance : US  not in a stage of major combat operation against Iran – The American Israelite Newspaper",
+      "url": "https://americanisraelite.com/vance-us-not-in-a-stage-of-major-combat-operations-against-iran/",
+      "domain": "americanisraelite.com",
+      "country": "Israel",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Fed rate rise targets shock that was already fading - The Royal Gazette | Bermuda News , Business , Sports , Events , & Community",
+      "url": "https://www.royalgazette.com/general/business/article/20261210/bryan-dooley-feds-rate-rise-targets-shock-that-was-already-fading/",
+      "domain": "royalgazette.com",
+      "country": "Bermuda",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Rubio calls Zelenskyy  ungrateful  and offers a grim view of talks on the Russia - Ukraine war",
+      "url": "https://www.texarkanagazette.com/news/2026/dec/10/rubio-calls-zelenskyy-ungrateful-and-offers-a/",
+      "domain": "texarkanagazette.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Daily Gold Trading Report - Thursday , December 10 , 2026",
+      "url": "https://www.investorideas.com/news/2026/mining/12101-daily-gold-trading-report-thursday-december-10-2026.asp",
+      "domain": "investorideas.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     }
+    ],
+    "riesgos_climaticos": [
+     {
+      "title": "Europe 2026 Hemp Harvest : Nordic Hemp Offers Stability in a Challenging Year",
+      "url": "http://www.bostonstar.com/news/279498584/europe-2026-hemp-harvest-nordic-hemp-offers-stability-in-a-challenging-year",
+      "domain": "bostonstar.com",
+      "country": "United States",
+      "published": "2026-12-12T01:30:00+00:00"
+     },
+     {
+      "title": "Farm optimism takes hit : survey – Winnipeg Free Press",
+      "url": "https://www.winnipegfreepress.com/business/2026/12/11/farm-optimism-takes-hit-survey",
+      "domain": "winnipegfreepress.com",
+      "country": "Canada",
+      "published": "2026-12-12T01:30:00+00:00"
+     },
+     {
+      "title": "The Hindu Morning Digest : December 12 , 2026",
+      "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-12-2026/article71806585.ece",
+      "domain": "thehindu.com",
+      "country": "India",
+      "published": "2026-12-12T01:30:00+00:00"
+     }
+    ],
+    "produccion_agroindustrial": [
+     {
+      "title": "India , Canada conclude trade deal talks , Ottawa to cut tariffs on 98 % lines",
+      "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html",
+      "domain": "business-standard.com",
+      "country": "India",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Transforming Ghana Agriculture : Food production as a panacea for food security in the new economy – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/10/transforming-ghanas-agriculture-food-production-as-a-panacea-for-food-security-in-the-new-economy/",
+      "domain": "ghanamma.com",
+      "country": "Ghana",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Belabored : Emma Tenayuca and the Fight for Labor Justice in Texas",
+      "url": "https://dissentmagazine.org/online_articles/belabored-emma-tenayuca-labor-texas/",
+      "domain": "dissentmagazine.org",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     }
+    ],
+    "economia_mundial": [
+     {
+      "title": "Will 2027 Be the year of the global Euro ?",
+      "url": "https://www.interest.co.nz/currencies/141511/barry-eichengreen-says-while-donald-trump-has-opened-door-rival-us-dollar-europe",
+      "domain": "interest.co.nz",
+      "country": "New Zealand",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Modi :  Idea born in Waterloo , take shape in Bengaluru : PM Modi lays out vision for India - Canada ties | India News",
+      "url": "https://timesofindia.indiatimes.com/india/idea-born-in-waterloo-take-shape-in-bengaluru-pm-modi-lays-out-vision-for-india-canada-ties/articleshow/136692581.cms",
+      "domain": "timesofindia.indiatimes.com",
+      "country": "India",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "the annual weather vane of china economic policy ....",
+      "url": "https://yourdemocracy.net/drupal/node/62201",
+      "domain": "yourdemocracy.net",
+      "country": "",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Every Oil Shock Like This One Ended With Demand Breaking - And The Fed Just Hiked Into Another",
+      "url": "https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another",
+      "domain": "zerohedge.com",
+      "country": "United States",
+      "published": "2026-12-13T03:00:00+00:00"
+     },
+     {
+      "title": "Economic outlook still cloudy despite storms passing , UHERO forecasts",
+      "url": "https://www.hawaiinewsnow.com/2026/12/12/economic-outlook-still-cloudy-despite-storms-passing-uhero-forecasts/",
+      "domain": "hawaiinewsnow.com",
+      "country": "United States",
+      "published": "2026-12-12T01:30:00+00:00"
+     },
+     {
+      "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+      "url": "http://www.newyorktelegraph.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+      "domain": "newyorktelegraph.com",
+      "country": "United States",
+      "published": "2026-12-12T01:30:00+00:00"
+     },
+     {
+      "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+      "url": "http://www.bostonstar.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+      "domain": "bostonstar.com",
+      "country": "United States",
+      "published": "2026-12-12T01:30:00+00:00"
+     },
+     {
+      "title": "Is CBD Now Illegal ? What the Federal Hemp Ban Means for Consumers",
+      "url": "https://ivn.us/is-cbd-illegal-federal-hemp-ban/",
+      "domain": "ivn.us",
+      "country": "United States",
+      "published": "2026-12-12T01:30:00+00:00"
+     },
+     {
+      "title": "Hemp industry calls ban that takes effect Friday devastating",
+      "url": "https://www.koaa.com/business/hemp-industry-calls-ban-that-takes-effect-friday-devastating-as-hope-dims-for-a-last-minute-deal",
+      "domain": "koaa.com",
+      "country": "United States",
+      "published": "2026-12-12T01:30:00+00:00"
+     },
+     {
+      "title": "Louisiana will benefit from bipartisan bill to bring film industry back to the U . S .",
+      "url": "https://www.wyomingnewsnow.tv/news/national/louisiana-will-benefit-from-bipartisan-bill-to-bring-film-industry-back-to-the-u-s/article_565a7397-b086-55b8-bcd1-a1510249c584.html",
+      "domain": "wyomingnewsnow.tv",
+      "country": "",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Markets Digest The Fed Hawkish Stance",
+      "url": "https://www.rttnews.com/story.aspx?Id=3722160",
+      "domain": "rttnews.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Gold Rebound Now Matches 2013 , Almost to the Percent",
+      "url": "https://www.investorideas.com/news/2026/mining/12102-golds-rebound-now-matches-2013s-almost-to-the-percent.asp",
+      "domain": "investorideas.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Gold price prediction : Gold price today : Gold rate crashes after US Fed decision , Silver falls too . What to expect for bullion throughout December ?",
+      "url": "https://economictimes.indiatimes.com/world/business/gold-price-today-gold-rate-crashes-after-us-fed-decision-silver-falls-too-what-to-expect-for-bullion-throughout-december/articleshow/136626294.cms",
+      "domain": "economictimes.indiatimes.com",
+      "country": "India",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Gold may remain rangebound in 2027 ; market stress could trigger 20 % rally : WGC",
+      "url": "http://www.mainemirror.com/news/279495299/gold-may-remain-rangebound-in-2027-market-stress-could-trigger-20-rally-wgc",
+      "domain": "mainemirror.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Major central banks keep hiking rates , but next year could see some cuts",
+      "url": "https://www.aol.com/articles/major-central-banks-keep-hiking-135534000.html",
       "domain": "aol.com",
       "country": "United States",
-      "published": "2026-12-09T23:45:00+00:00"
+      "published": "2026-12-10T15:00:00+00:00"
      },
      {
-      "title": "BLM Sells Leases Amid Core Elk Calving Grounds , Critical Trout Streams",
-      "url": "https://www.outdoorlife.com/conservation/blm-sells-contested-leases-colorado/",
-      "domain": "outdoorlife.com",
+      "title": "A 60 - Year - Old Who Bought 1 , 000 Broadcom Shares at $63 Just Watched Citi Name It Its Top Compute Chip Pick for 2027 . Here How Much His Gain Has Grown",
+      "url": "https://www.aol.com/articles/60-old-bought-1-000-141039000.html",
+      "domain": "aol.com",
       "country": "United States",
-      "published": "2026-12-09T23:45:00+00:00"
+      "published": "2026-12-10T15:00:00+00:00"
      },
      {
-      "title": "Bulgaria Proceeds with Salvage Plan After Tanker Owners Failed to Respond",
-      "url": "https://maritime-executive.com/article/bulgaria-proceeds-with-salvage-plan-after-tankers-owners-failed-to-respond",
-      "domain": "maritime-executive.com",
+      "title": "Sales of Existing Single - Family Homes & Condos Collapsed , Supply Spikes Phenomenally , Median Price Declines YoY",
+      "url": "https://www.nakedcapitalism.com/2026/12/sales-of-existing-single-family-homes-condos-collapsed-supply-spikes-phenomenally-median-price-declines-yoy.html",
+      "domain": "nakedcapitalism.com",
       "country": "United States",
-      "published": "2026-12-09T23:45:00+00:00"
+      "published": "2026-12-10T15:00:00+00:00"
      },
      {
-      "title": "Refilling the Strategic Petroleum Reserves Should Be a Priority",
-      "url": "https://hotair.com/tree-hugging-sister/2026/12/09/refilling-the-strategic-petroleum-reserves-should-be-a-priority-n3821759",
-      "domain": "hotair.com",
+      "title": "CPI inflation report November 2026 :",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "domain": "cnbc.com",
       "country": "United States",
-      "published": "2026-12-09T23:45:00+00:00"
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Gold may remain rangebound in 2027 ; market stress could trigger 20 % rally : WGC",
+      "url": "http://www.shanghainews.net/news/279495299/gold-may-remain-rangebound-in-2027-market-stress-could-trigger-20-rally-wgc",
+      "domain": "shanghainews.net",
+      "country": "China",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Huang Secret Hearing Today Could Save Nvidia ( Nasdaq : NVDA ) or Sink It",
+      "url": "https://www.investorideas.com/news/2026/technology/12101-huangs-secret-hearing-today-could-save-nvidia-nasdaq-nvda-or-sink-it.asp",
+      "domain": "investorideas.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Louisiana will benefit from bipartisan bill to bring film industry back to the U . S .",
+      "url": "https://www.kten.com/news/louisiana-will-benefit-from-bipartisan-bill-to-bring-film-industry-back-to-the-u-s/article_183ed768-6387-588f-af7e-20f795742ea3.html",
+      "domain": "kten.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Fed Ignores Trump , but It Firing at the Wrong Target",
+      "url": "https://www.investorideas.com/news/2026/main/12101-fed-ignores-trump-but-its-firing-at-the-wrong-target.asp",
+      "domain": "investorideas.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Inflation cooled a little in November due to a decline in energy prices",
+      "url": "https://www.aol.com/articles/inflation-cooled-little-november-due-133948000.html",
+      "domain": "aol.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Soft inflation report does little to reduce inflation concerns",
+      "url": "https://www.aol.com/articles/soft-inflation-report-does-little-140739000.html",
+      "domain": "aol.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "November CPI : Inflation cooled slightly",
+      "url": "https://www.nbcnews.com/business/economy/november-cpi-inflation-cooled-slightly-rcna613373",
+      "domain": "nbcnews.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "US stocks fall following latest reminder that inflation remains high",
+      "url": "https://www.bostonherald.com/2026/12/10/us-markets-fed-rate-hike/",
+      "domain": "bostonherald.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Fed rate rise targets shock that was already fading - The Royal Gazette | Bermuda News , Business , Sports , Events , & Community",
+      "url": "https://www.royalgazette.com/general/business/article/20261210/bryan-dooley-feds-rate-rise-targets-shock-that-was-already-fading/",
+      "domain": "royalgazette.com",
+      "country": "Bermuda",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Louisiana will benefit from bipartisan bill to bring film industry back to the U . S .",
+      "url": "https://www.hazard-herald.com/news/national/louisiana-will-benefit-from-bipartisan-bill-to-bring-film-industry-back-to-the-u-s/article_d766012d-3689-5d13-97c1-217266122608.html",
+      "domain": "hazard-herald.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
+      "url": "http://www.shanghainews.net/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
+      "domain": "shanghainews.net",
+      "country": "China",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "She Bought $5 , 000 of EE Savings Bonds in June 2008 and Put Them in a Drawer . On Their 20th Birthday in June 2028 the Treasury Will Double Them to $10 , 000 Overnight . Cashed a Month Early , Theyll Be Worth About a Third Less",
+      "url": "https://www.aol.com/articles/she-bought-5-000-ee-140520000.html",
+      "domain": "aol.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Must Be CoreWeave , Says Michael Burry of NVIDIA Year - Long Payment Terms . NVIDIA Has Tumbled 26 % in a Month . Here What It Means for a 60 - Year - Old With $100 , 000 in NVIDIA",
+      "url": "https://www.aol.com/articles/must-coreweave-says-michael-burry-141718000.html",
+      "domain": "aol.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
+      "url": "http://www.mainemirror.com/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
+      "domain": "mainemirror.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Trump open to working with Democrats in the new year to cap credit card interest rates at 10 %",
+      "url": "https://www.fox4news.com/news/trump-open-working-democrats-new-year-cap-credit-card-interest-rates-10",
+      "domain": "fox4news.com",
+      "country": "United States",
+      "published": "2026-12-10T15:00:00+00:00"
+     },
+     {
+      "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
+      "url": "http://www.arabherald.com/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
+      "domain": "arabherald.com",
+      "country": "Syria",
+      "published": "2026-12-10T15:00:00+00:00"
      }
     ]
    },
    "errors": {
     "commodities_agricolas": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "comercio_internacional": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "transporte_maritimo": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "produccion_agroindustrial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "economia_mundial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
+    "energia": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "comercio_internacional": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
    }
   }
  }
