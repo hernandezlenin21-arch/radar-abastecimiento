@@ -1,7 +1,7 @@
 {
  "nhc": {
   "ok": true,
-  "at": "2026-12-14T08:16:31-06:00",
+  "at": "2026-12-15T06:01:59-06:00",
   "data": {
    "storms": [],
    "url": "https://www.nhc.noaa.gov/"
@@ -9,7 +9,7 @@
  },
  "enso": {
   "ok": true,
-  "at": "2026-12-14T08:16:31-06:00",
+  "at": "2026-12-15T06:01:59-06:00",
   "data": {
    "status": "El Ni&ntilde;o Advisory &nbsp;",
    "synopsis_en": "&nbsp; A strong-to-very strong El Ni&ntilde;o is likely through January-March 2027 (remaining greater than an 81&#37; chance), before weakening through the Northern Hemisphere spring.",
@@ -18,351 +18,61 @@
  },
  "news": {
   "ok": true,
-  "at": "2026-12-14T08:16:31-06:00",
+  "at": "2026-12-15T06:01:59-06:00",
   "data": {
    "raw": {
-    "energia": [
+    "produccion_agroindustrial": [
      {
-      "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
-      "url": "https://abc7.com/story/holiday-delivery-costs-rise-due-fuel-surcharges-steeper-free-shipping-thresholds/20157355/",
-      "domain": "abc7.com",
-      "country": "United States",
-      "published": "2026-12-13T16:45:00+00:00"
+      "title": "Ingham ( ASX ING ) warns of $20 million hit due to Woolworths cyberattack disruptions",
+      "url": "https://www.afr.com/companies/retail/inghams-flags-20m-earnings-hit-from-woolworths-disruption-20261215-p61mi3",
+      "domain": "afr.com",
+      "country": "Australia",
+      "published": "2026-12-15T04:30:00+00:00"
      },
      {
-      "title": "Estwick proposes fuel price stabilisation fund",
-      "url": "https://barbadostoday.bb/2026/12/13/estwick-proposes-fuel-price-stabilisation-fund/",
-      "domain": "barbadostoday.bb",
-      "country": "Barbados",
-      "published": "2026-12-13T16:45:00+00:00"
-     },
-     {
-      "title": "MP Ndindi Nyoro urges sharp fuel price cuts ahead of EPRA December review",
-      "url": "https://kenya-today.com/report-mp-ndindi-nyoro-urges-sharp-fuel-price-cuts-ahead-of-epras-december-review-42384/",
-      "domain": "kenya-today.com",
-      "country": "Kenya",
-      "published": "2026-12-13T16:45:00+00:00"
-     },
-     {
-      "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
-      "url": "https://www.dailygazette.com/ap/business/holiday-delivery-costs-rise-due-to-fuel-surcharges-and-steeper-free-shipping-thresholds/article_1282e4ee-ab1a-5fd9-b3fb-66306dced610.html",
-      "domain": "dailygazette.com",
-      "country": "United States",
-      "published": "2026-12-13T16:45:00+00:00"
-     },
-     {
-      "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
-      "url": "https://www.dailygazette.com/ade/ap/business/holiday-delivery-costs-rise-due-to-fuel-surcharges-and-steeper-free-shipping-thresholds/article_1282e4ee-ab1a-5fd9-b3fb-66306dced610.html",
-      "domain": "dailygazette.com",
-      "country": "United States",
-      "published": "2026-12-13T16:45:00+00:00"
-     },
-     {
-      "title": "Trump embraces  crime bos persona Mueller used to indict him : historian",
-      "url": "https://www.alternet.org/trump-mueller-2678714279/",
-      "domain": "alternet.org",
-      "country": "United States",
-      "published": "2026-12-13T16:45:00+00:00"
-     },
-     {
-      "title": "Political Change In Central Europe Revives The Visegrád - 4 - Analysis",
-      "url": "https://www.eurasiareview.com/13122026-political-change-in-central-europe-revives-the-visegrad-4-analysis/",
-      "domain": "eurasiareview.com",
-      "country": "United States",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Malawi Says No To Hidden Costs In Zimbabwe Fuel Agreement | PlaneteAfrique",
-      "url": "https://planeteafrique.com/Actualites/index.asp?affiche=News_Display.asp&ID=19117",
-      "domain": "planeteafrique.com",
-      "country": "Niger",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "India , Canada conclude trade deal talks , Ottawa to cut tariffs on 98 % lines",
-      "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html",
-      "domain": "business-standard.com",
-      "country": "India",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "How Much Enterprise Products Stock Would It Take to Become a Millionaire ?",
-      "url": "https://www.fool.com/investing/2026/12/12/how-much-enterprise-products-stock-would-it-take-to-become-a-millionaire/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "country": "United States",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Every Oil Shock Like This One Ended With Demand Breaking - And The Fed Just Hiked Into Another",
-      "url": "https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another",
-      "domain": "zerohedge.com",
-      "country": "United States",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
-      "url": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
-      "domain": "israelherald.com",
-      "country": "Israel",
-      "published": "2026-12-12T08:30:00+00:00"
-     },
-     {
-      "title": "Prosecutors Seek 700 Million Yen in Fines Over Diesel Price Cartel",
-      "url": "https://newsonjapan.com/article/151707.php",
-      "domain": "newsonjapan.com",
-      "country": "Japan",
-      "published": "2026-12-12T01:30:00+00:00"
-     },
-     {
-      "title": "Round hay bale prices nearly double in East Texas",
-      "url": "https://www.kltv.com/2026/12/11/round-hay-bale-prices-nearly-double-east-texas/",
-      "domain": "kltv.com",
-      "country": "United States",
-      "published": "2026-12-12T01:30:00+00:00"
-     }
-    ],
-    "comercio_internacional": [
-     {
-      "title": "India , Canada agree on annual summits , sign pacts for CEPA implementation",
-      "url": "https://www.business-standard.com/economy/news/india-canada-agree-on-annual-summits-sign-pacts-for-cepa-implementation-126121300752_1.html",
-      "domain": "business-standard.com",
-      "country": "India",
-      "published": "2026-12-13T16:45:00+00:00"
-     },
-     {
-      "title": "Canada and India conclude talks to cut or eliminate tariffs on 95 % of trade",
-      "url": "https://www.eastlondonadvertiser.co.uk/news/national/26813564.canada-india-conclude-talks-cut-eliminate-tariffs-95-trade/",
-      "domain": "eastlondonadvertiser.co.uk",
-      "country": "United Kingdom",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "India , Canada conclude trade deal talks , Ottawa to cut tariffs on 98 % lines",
-      "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html",
-      "domain": "business-standard.com",
-      "country": "India",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Piyush Goyal says India diversified energy sources helped avert fuel crisis",
-      "url": "http://www.asiabulletin.com/news/279500646/piyush-goyal-says-india-diversified-energy-sources-helped-avert-fuel-crisis",
-      "domain": "asiabulletin.com",
-      "country": "China",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Canada and India conclude talks to cut or eliminate tariffs on 95 % of trade",
-      "url": "https://www.elystandard.co.uk/news/national/26813564.canada-india-conclude-talks-cut-eliminate-tariffs-95-trade/",
-      "domain": "elystandard.co.uk",
-      "country": "United Kingdom",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Canada and India conclude talks to cut or eliminate tariffs on 95 % of trade",
-      "url": "https://www.eastlothiancourier.com/news/national/26813564.canada-india-conclude-talks-cut-eliminate-tariffs-95-trade/",
-      "domain": "eastlothiancourier.com",
-      "country": "United Kingdom",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Piyush Goyal says India diversified energy sources helped avert fuel crisis",
-      "url": "http://www.greekherald.com/news/279500646/piyush-goyal-says-india-diversified-energy-sources-helped-avert-fuel-crisis",
-      "domain": "greekherald.com",
-      "country": "Greece",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Canada and India conclude talks to cut or eliminate tariffs on 95 % of trade",
-      "url": "https://www.barryanddistrictnews.co.uk/news/national/26813564.canada-india-conclude-talks-cut-eliminate-tariffs-95-trade/",
-      "domain": "barryanddistrictnews.co.uk",
-      "country": "United Kingdom",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Canada unveils  responsible  China pivot in first foreign policy plan in 20 years",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/canada-unveils-responsible-china-pivot-in-first-foreign-policy-plan-in-20-years",
-      "domain": "thestar.com.my",
-      "country": "Malaysia",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Canada and India conclude talks to cut or eliminate tariffs on 95 % of trade",
-      "url": "https://www.bromsgroveadvertiser.co.uk/news/national/26813564.canada-india-conclude-talks-cut-eliminate-tariffs-95-trade/",
-      "domain": "bromsgroveadvertiser.co.uk",
-      "country": "United Kingdom",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Every Oil Shock Like This One Ended With Demand Breaking - And The Fed Just Hiked Into Another",
-      "url": "https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another",
-      "domain": "zerohedge.com",
-      "country": "United States",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
-      "url": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
-      "domain": "israelherald.com",
-      "country": "Israel",
-      "published": "2026-12-12T08:30:00+00:00"
-     },
-     {
-      "title": "Economic outlook still cloudy despite storms passing , UHERO forecasts",
-      "url": "https://www.hawaiinewsnow.com/2026/12/12/economic-outlook-still-cloudy-despite-storms-passing-uhero-forecasts/",
-      "domain": "hawaiinewsnow.com",
-      "country": "United States",
-      "published": "2026-12-12T01:30:00+00:00"
-     }
-    ],
-    "transporte_maritimo": [
-     {
-      "title": "Eisenkot announces an Israeli inquiry into Oct . 7 security failures , and other Mideast news",
-      "url": "https://www.whec.com/ap-top-news/eisenkot-announces-an-israeli-inquiry-into-oct-7-security-failures-and-other-mideast-news/",
-      "domain": "whec.com",
-      "country": "United States",
-      "published": "2026-12-13T16:45:00+00:00"
-     },
-     {
-      "title": "Five tankers strike mines in Strait of Hormuz",
-      "url": "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz",
-      "domain": "straitstimes.com",
-      "country": "Singapore",
-      "published": "2026-12-13T16:45:00+00:00"
-     },
-     {
-      "title": "Houthis blame Saudi forces for deadly prison strike",
-      "url": "http://www.bangladeshsun.com/news/279500153/houthis-blame-saudi-forces-for-deadly-prison-strike",
+      "title": "17 % US tariff to give Indian exports competitive edge over Asian rivals under interim trade deal",
+      "url": "http://www.bangladeshsun.com/news/279504005/17-us-tariff-to-give-indian-exports-competitive-edge-over-asian-rivals-under-interim-trade-deal",
       "domain": "bangladeshsun.com",
       "country": "Bangladesh",
-      "published": "2026-12-13T16:45:00+00:00"
+      "published": "2026-12-15T03:30:00+00:00"
      },
      {
-      "title": "Race for Next UN Secretary - General and Battle for its Future",
-      "url": "https://thenewsnigeria.com.ng/2026/12/13/race-for-next-un-secretary-general-and-battle-for-its-future/",
-      "domain": "thenewsnigeria.com.ng",
-      "country": "Nigeria",
-      "published": "2026-12-13T16:45:00+00:00"
+      "title": "17 % US tariff to give Indian exports competitive edge over Asian rivals under interim trade deal",
+      "url": "http://www.bruneinews.net/news/279504005/17-us-tariff-to-give-indian-exports-competitive-edge-over-asian-rivals-under-interim-trade-deal",
+      "domain": "bruneinews.net",
+      "country": "Malaysia",
+      "published": "2026-12-15T03:30:00+00:00"
      },
      {
-      "title": "Houthis blame Saudi forces for deadly prison strike",
-      "url": "http://www.orlandoecho.com/news/279500153/houthis-blame-saudi-forces-for-deadly-prison-strike",
-      "domain": "orlandoecho.com",
-      "country": "United States",
-      "published": "2026-12-13T16:45:00+00:00"
+      "title": "17 % US tariff to give Indian exports competitive edge over Asian rivals under interim trade deal",
+      "url": "http://www.myanmarnews.net/news/279504005/17-us-tariff-to-give-indian-exports-competitive-edge-over-asian-rivals-under-interim-trade-deal",
+      "domain": "myanmarnews.net",
+      "country": "Myanmar",
+      "published": "2026-12-15T03:30:00+00:00"
      },
      {
-      "title": "Houthis blame Saudi forces for deadly prison strike",
-      "url": "http://www.saltlakecitysun.com/news/279500153/houthis-blame-saudi-forces-for-deadly-prison-strike",
-      "domain": "saltlakecitysun.com",
-      "country": "United States",
-      "published": "2026-12-13T16:45:00+00:00"
+      "title": "Govt promotes biogas to ease energy crisis",
+      "url": "https://banglamirrornews.com/2026/12/14/215962/",
+      "domain": "banglamirrornews.com",
+      "country": "United Kingdom",
+      "published": "2026-12-14T17:45:00+00:00"
      },
      {
-      "title": "6 soldiers killed in military helicopter crash in Indonesia",
-      "url": "https://tribune.com.pk/story/2645382/6-soldiers-killed-in-military-helicopter-crash-in-indonesia",
-      "domain": "tribune.com.pk",
-      "country": "Pakistan",
-      "published": "2026-12-13T16:45:00+00:00"
-     },
-     {
-      "title": "Three Maritime Giants Compete for Corozal and Telfers Ports . The Bidding War for the Panama Canal Ports Continues .",
-      "url": "https://newsroompanama.com/2026/12/12/three-maritime-giants-compete-for-corozal-and-telfers-ports-the-bidding-war-for-the-panama-canal-ports-continues/",
-      "domain": "newsroompanama.com",
-      "country": "Panama",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Andrew Carnegie And The Great Green Wall",
-      "url": "https://cleantechnica.com/2026/12/12/andrew-carnegie-and-the-great-green-wall/",
-      "domain": "cleantechnica.com",
-      "country": "United States",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Piyush Goyal says India diversified energy sources helped avert fuel crisis",
-      "url": "http://www.asiabulletin.com/news/279500646/piyush-goyal-says-india-diversified-energy-sources-helped-avert-fuel-crisis",
-      "domain": "asiabulletin.com",
-      "country": "China",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Dow chemical plant reports on - site incident in St . Charles Parish",
-      "url": "https://www.wdsu.com/article/dow-hahnville-on-site-incident-st-charles-parish/74685401",
-      "domain": "wdsu.com",
-      "country": "United States",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Piyush Goyal says India diversified energy sources helped avert fuel crisis",
-      "url": "http://www.greekherald.com/news/279500646/piyush-goyal-says-india-diversified-energy-sources-helped-avert-fuel-crisis",
-      "domain": "greekherald.com",
-      "country": "Greece",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "the annual weather vane of china economic policy ....",
-      "url": "https://yourdemocracy.net/drupal/node/62201",
-      "domain": "yourdemocracy.net",
-      "country": "",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "Daily World Briefing , Dec . 13",
-      "url": "http://www.asiabulletin.com/news/279500638/daily-world-briefing-dec-13",
-      "domain": "asiabulletin.com",
-      "country": "China",
-      "published": "2026-12-13T03:00:00+00:00"
-     },
-     {
-      "title": "How New Shipping Containers Reach U . S . Buyers",
-      "url": "https://newsroompanama.com/2026/12/11/how-new-shipping-containers-reach-u-s-buyers-from-the-factory-to-your-yard/",
-      "domain": "newsroompanama.com",
-      "country": "Panama",
-      "published": "2026-12-12T08:30:00+00:00"
-     },
-     {
-      "title": "John McCusker Discusses Kid Ory | WWOZ New Orleans 90 . 7 FM",
-      "url": "http://www.wwoz.org/events/1424166",
-      "domain": "wwoz.org",
-      "country": "United States",
-      "published": "2026-12-12T01:30:00+00:00"
-     },
-     {
-      "title": "McWhinney has no secrets over his love of the CFL – Winnipeg Free Press",
-      "url": "https://www.winnipegfreepress.com/breakingnews/2026/12/11/mcwhinney-has-no-secrets-over-his-love-of-the-cfl",
-      "domain": "winnipegfreepress.com",
-      "country": "Canada",
-      "published": "2026-12-12T01:30:00+00:00"
-     }
-    ],
-    "riesgos_climaticos": [
-     {
-      "title": "Europe 2026 Hemp Harvest : Nordic Hemp Offers Stability in a Challenging Year",
-      "url": "http://www.bostonstar.com/news/279498584/europe-2026-hemp-harvest-nordic-hemp-offers-stability-in-a-challenging-year",
-      "domain": "bostonstar.com",
-      "country": "United States",
-      "published": "2026-12-12T01:30:00+00:00"
-     },
-     {
-      "title": "Farm optimism takes hit : survey – Winnipeg Free Press",
-      "url": "https://www.winnipegfreepress.com/business/2026/12/11/farm-optimism-takes-hit-survey",
-      "domain": "winnipegfreepress.com",
-      "country": "Canada",
-      "published": "2026-12-12T01:30:00+00:00"
-     },
-     {
-      "title": "The Hindu Morning Digest : December 12 , 2026",
-      "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-12-2026/article71806585.ece",
-      "domain": "thehindu.com",
+      "title": "India , Canada conclude trade deal talks , Ottawa to cut tariffs on 98 % lines",
+      "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html",
+      "domain": "business-standard.com",
       "country": "India",
-      "published": "2026-12-12T01:30:00+00:00"
+      "published": "2026-12-13T03:00:00+00:00"
      }
     ]
    },
    "errors": {
     "commodities_agricolas": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "energia": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "comercio_internacional": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "geopolitica": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "produccion_agroindustrial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "transporte_maritimo": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "economia_mundial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
    }
   }
