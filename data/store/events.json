@@ -1,7 +1,7 @@
 {
  "nhc": {
   "ok": true,
-  "at": "2026-12-15T06:01:59-06:00",
+  "at": "2026-12-15T23:58:42-06:00",
   "data": {
    "storms": [],
    "url": "https://www.nhc.noaa.gov/"
@@ -9,7 +9,7 @@
  },
  "enso": {
   "ok": true,
-  "at": "2026-12-15T06:01:59-06:00",
+  "at": "2026-12-15T23:58:42-06:00",
   "data": {
    "status": "El Ni&ntilde;o Advisory &nbsp;",
    "synopsis_en": "&nbsp; A strong-to-very strong El Ni&ntilde;o is likely through January-March 2027 (remaining greater than an 81&#37; chance), before weakening through the Northern Hemisphere spring.",
@@ -18,10 +18,313 @@
  },
  "news": {
   "ok": true,
-  "at": "2026-12-15T06:01:59-06:00",
+  "at": "2026-12-15T23:58:42-06:00",
   "data": {
    "raw": {
+    "energia": [
+     {
+      "title": "Vanuatu cannot afford to ignore climate science : Regenvanu",
+      "url": "https://www.postcourier.com.pg/vanuatu-cannot-afford-to-ignore-climate-science-regenvanu/",
+      "domain": "postcourier.com.pg",
+      "country": "Papua New Guinea",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "CoBank expects US economic growth to slow in 2027",
+      "url": "https://www.thepoultrysite.com/news/2026/12/cobank-expects-us-economic-growth-to-slow-in-2027",
+      "domain": "thepoultrysite.com",
+      "country": "United States",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Indian indices open lower amid weak global cues , Nifty slips 0 . 42 %, Sensex down 335 points",
+      "url": "http://www.floridastatesman.com/news/279506575/indian-indices-open-lower-amid-weak-global-cues-nifty-slips-042-sensex-down-335-points",
+      "domain": "floridastatesman.com",
+      "country": "United States",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Brazilian President Lula says G20 Summit ignored climate change , warns against fossil fuel dependence",
+      "url": "https://www.orissapost.com/brazilian-president-lula-says-g20-summit-ignored-climate-change-warns-against-fossil-fuel-dependence/",
+      "domain": "orissapost.com",
+      "country": "India",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St",
+      "url": "https://www.2news.com/news/national/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/article_f9f856ff-5c06-5353-a145-0f9e85cbc802.html",
+      "domain": "2news.com",
+      "country": "",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Trump claims Greenland is",
+      "url": "http://www.middleeaststar.com/news/279506311/trump-claims-greenland-is-now-ours-defends-venezuela-operation-and-oil-output-figures",
+      "domain": "middleeaststar.com",
+      "country": "Syria",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Rupee falls by 11 paise to 92 . 10 against U . S . dollar in early trade",
+      "url": "https://www.thehindu.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821025.ece",
+      "domain": "thehindu.com",
+      "country": "India",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Trump will press G20 leaders for more energy production , make AI pitch",
+      "url": "https://www.troyrecord.com/2026/12/15/trump-g20-summit-ai/",
+      "domain": "troyrecord.com",
+      "country": "United States",
+      "published": "2026-12-15T15:30:00+00:00"
+     },
+     {
+      "title": "Pakistan : Hyderabad residents frustrated as gas supply cuts , soaring LPG prices hit households",
+      "url": "http://www.vietnamtribune.com/news/279504920/pakistan-hyderabad-residents-frustrated-as-gas-supply-cuts-soaring-lpg-prices-hit-households",
+      "domain": "vietnamtribune.com",
+      "country": "Vietnam",
+      "published": "2026-12-15T11:45:00+00:00"
+     },
+     {
+      "title": "No commitment , it an intention : Piyush Goyal says $500 bn US purchase plan is for India own good",
+      "url": "http://www.kenyastar.com/news/279504719/no-commitment-it-an-intention-piyush-goyal-says-500-bn-us-purchase-plan-is-for-india-own-good",
+      "domain": "kenyastar.com",
+      "country": "Kenya",
+      "published": "2026-12-15T11:45:00+00:00"
+     },
+     {
+      "title": "Minnesota Circle K Stations Offer Another 40 - Cent Fuel Discount",
+      "url": "https://krforadio.com/ixp/164/p/circle-k-fuel-discount-minnesota-dec2026/",
+      "domain": "krforadio.com",
+      "country": "United States",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Ampol sick of waiting for certainty : $3b biofuel refinery paused | Farm Weekly",
+      "url": "https://www.farmweekly.com.au/story/9409340/ampol-sick-of-waiting-for-certainty-3b-biofuel-refinery-paused/",
+      "domain": "farmweekly.com.au",
+      "country": "Australia",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "S & P 500 drops 1 . 2 % after an early gain evaporates",
+      "url": "https://www.ironmountaindailynews.com/news/business/2026/12/sp-500-drops-1-2-after-an-early-gain-evaporates/",
+      "domain": "ironmountaindailynews.com",
+      "country": "United States",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Rupee opens 19 paise stronger against greenback after India - US trade deal",
+      "url": "https://www.business-standard.com/markets/news/rupee-hits-9-month-high-opens-at-92-dollar-after-india-us-trade-deal-126121500205_1.html",
+      "domain": "business-standard.com",
+      "country": "India",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Coal terminal  failure threaten electricity generation - Newspaper",
+      "url": "https://www.dawn.com/news/2051346/coal-terminal-failures-threaten-electricity-generation",
+      "domain": "dawn.com",
+      "country": "Pakistan",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Minnesota Circle K Stations Offer Another 40 - Cent Fuel Discount",
+      "url": "https://power96radio.com/ixp/164/p/circle-k-fuel-discount-minnesota-dec2026/",
+      "domain": "power96radio.com",
+      "country": "United States",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Trump eyes US oil exports to China for first time in two years",
+      "url": "https://www.businesstimes.com.sg/international/trump-eyes-us-oil-exports-china-first-time-two-years",
+      "domain": "businesstimes.com.sg",
+      "country": "Singapore",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Market may open positive on India - US deal but inflation may temper bulls",
+      "url": "https://www.thehindubusinessline.com/markets/market-may-open-positive-on-india-us-deal-but-inflation-may-temper-bulls/article71816400.ece",
+      "domain": "thehindubusinessline.com",
+      "country": "India",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "S . Korea import prices fall for 2nd month in November on lower global oil costs - Xinhua",
+      "url": "https://english.news.cn/20261215/4ac852f76da142ee88555020e15ccd9d/c.html",
+      "domain": "english.news.cn",
+      "country": "",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Asian stocks near three - week low amid AI worries",
+      "url": "https://www.dailyliberal.com.au/story/9409603/asian-stocks-near-three-week-low-amid-ai-worries/",
+      "domain": "dailyliberal.com.au",
+      "country": "Australia",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Bakersfield police warn of spike in diesel fuel thefts as investigators track suspects",
+      "url": "https://bakersfieldnow.com/news/local/bakersfield-police-warn-of-spike-in-diesel-fuel-thefts-as-investigators-track-suspects",
+      "domain": "bakersfieldnow.com",
+      "country": "United States",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Asian stocks near 3 - week low as Oracle offers little relief to AI worries",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/asian-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
+      "domain": "freemalaysiatoday.com",
+      "country": "Malaysia",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Japanese Market Notably Lower",
+      "url": "https://www.rttnews.com/3723196/japanese-market-notably-lower.aspx",
+      "domain": "rttnews.com",
+      "country": "United States",
+      "published": "2026-12-15T03:30:00+00:00"
+     },
+     {
+      "title": "Energy Capital & Power / Press release | 5 Reasons Congo Is Becoming a Meeting Point for Central Africa Energy Industry",
+      "url": "https://energycapitalandpower.africa-newsroom.com/press/5-reasons-congo-is-becoming-a-meeting-point-for-central-africas-energy-industry",
+      "domain": "energycapitalandpower.africa-newsroom.com",
+      "country": "South Africa",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Xi Jinping warns G20 against trade restrictions , says cooperation key to addressing global trade imbalances",
+      "url": "https://news.webindia123.com/news/Articles/World/20261214/4532751.html",
+      "domain": "news.webindia123.com",
+      "country": "India",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Oil prices rise again",
+      "url": "https://banglamirrornews.com/2026/12/14/215978/",
+      "domain": "banglamirrornews.com",
+      "country": "United Kingdom",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Pelindo Offers a Number of Strategic Partnerships at New Asia Forum 2026",
+      "url": "http://www.iranherald.com/news/279502989/pelindo-offers-a-number-of-strategic-partnerships-at-new-asia-forum-2026",
+      "domain": "iranherald.com",
+      "country": "Iran",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Nigerian Palm Oil Firm Profits Diverge",
+      "url": "https://www.riotimesonline.com/nigeria-palm-oil-presco-okomu-profits-diverge/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "African Energy Chamber / Press release | Sierra Leone Taps Venezuelan Expertise to Accelerate Offshore Oil Ambitions",
+      "url": "https://africanenergychamber.africa-newsroom.com/press/sierra-leone-taps-venezuelan-expertise-to-accelerate-offshore-oil-ambitions",
+      "domain": "africanenergychamber.africa-newsroom.com",
+      "country": "South Africa",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Amazon stock forecast 2027 : Why one Wall Street bank sees big gains as AWS AI growth accelerates",
+      "url": "https://www.aol.com/articles/amazon-stock-forecast-2027-why-170225000.html",
+      "domain": "aol.com",
+      "country": "United States",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Pelindo Offers a Number of Strategic Partnerships at New Asia Forum 2026",
+      "url": "http://www.neworleanssun.com/news/279502989/pelindo-offers-a-number-of-strategic-partnerships-at-new-asia-forum-2026",
+      "domain": "neworleanssun.com",
+      "country": "United States",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Holiday shipping costs rise as free delivery minimums climb",
+      "url": "https://www.ktiv.com/2026/12/14/why-online-shoppers-may-have-spend-more-free-shipping-this-holiday-season/",
+      "domain": "ktiv.com",
+      "country": "United States",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "UAE $1 . 4 trillion US investment deal has exceeded first - year targets , says Yousef Al Otaiba",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/14/uaes-14-trillion-us-investment-deal-has-exceeded-first-year-targets-says-yousef-al-otaiba/",
+      "domain": "thenationalnews.com",
+      "country": "",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "The maths skills artificial intelligence cant replace in industry",
+      "url": "https://www.siliconrepublic.com/careers/maths-skills-ai-replace-industry-working-life-careers-education",
+      "domain": "siliconrepublic.com",
+      "country": "Ireland",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Colombia Oil Pipelines Hit in Arauca Attacks",
+      "url": "https://www.riotimesonline.com/colombia-oil-pipelines-attacked-arauca-cenit-emergency-plan/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
+      "url": "https://abc7.com/story/holiday-delivery-costs-rise-due-fuel-surcharges-steeper-free-shipping-thresholds/20157355/",
+      "domain": "abc7.com",
+      "country": "United States",
+      "published": "2026-12-13T16:45:00+00:00"
+     },
+     {
+      "title": "Estwick proposes fuel price stabilisation fund",
+      "url": "https://barbadostoday.bb/2026/12/13/estwick-proposes-fuel-price-stabilisation-fund/",
+      "domain": "barbadostoday.bb",
+      "country": "Barbados",
+      "published": "2026-12-13T16:45:00+00:00"
+     },
+     {
+      "title": "MP Ndindi Nyoro urges sharp fuel price cuts ahead of EPRA December review",
+      "url": "https://kenya-today.com/report-mp-ndindi-nyoro-urges-sharp-fuel-price-cuts-ahead-of-epras-december-review-42384/",
+      "domain": "kenya-today.com",
+      "country": "Kenya",
+      "published": "2026-12-13T16:45:00+00:00"
+     },
+     {
+      "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
+      "url": "https://www.dailygazette.com/ap/business/holiday-delivery-costs-rise-due-to-fuel-surcharges-and-steeper-free-shipping-thresholds/article_1282e4ee-ab1a-5fd9-b3fb-66306dced610.html",
+      "domain": "dailygazette.com",
+      "country": "United States",
+      "published": "2026-12-13T16:45:00+00:00"
+     },
+     {
+      "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
+      "url": "https://www.dailygazette.com/ade/ap/business/holiday-delivery-costs-rise-due-to-fuel-surcharges-and-steeper-free-shipping-thresholds/article_1282e4ee-ab1a-5fd9-b3fb-66306dced610.html",
+      "domain": "dailygazette.com",
+      "country": "United States",
+      "published": "2026-12-13T16:45:00+00:00"
+     }
+    ],
     "produccion_agroindustrial": [
+     {
+      "title": "CoBank expects US economic growth to slow in 2027",
+      "url": "https://www.thepoultrysite.com/news/2026/12/cobank-expects-us-economic-growth-to-slow-in-2027",
+      "domain": "thepoultrysite.com",
+      "country": "United States",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Have you checked your water lines lately ?",
+      "url": "https://www.thepoultrysite.com/articles/poultry-growers-have-you-checked-your-water-lines-lately",
+      "domain": "thepoultrysite.com",
+      "country": "United States",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Australians face empty shelves after cyberattacks",
+      "url": "http://www.sydneysun.com/news/279506537/australians-face-empty-shelves-after-cyberattacks",
+      "domain": "sydneysun.com",
+      "country": "Australia",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
      {
       "title": "Ingham ( ASX ING ) warns of $20 million hit due to Woolworths cyberattack disruptions",
       "url": "https://www.afr.com/companies/retail/inghams-flags-20m-earnings-hit-from-woolworths-disruption-20261215-p61mi3",
@@ -56,24 +359,290 @@
       "domain": "banglamirrornews.com",
       "country": "United Kingdom",
       "published": "2026-12-14T17:45:00+00:00"
+     }
+    ],
+    "economia_mundial": [
+     {
+      "title": "Tanzania Debt Remains Sustainable , Says Finance Minister",
+      "url": "https://allafrica.com/stories/202612160115.html",
+      "domain": "allafrica.com",
+      "country": "Nigeria",
+      "published": "2026-12-16T05:30:00+00:00"
      },
      {
-      "title": "India , Canada conclude trade deal talks , Ottawa to cut tariffs on 98 % lines",
-      "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html",
-      "domain": "business-standard.com",
+      "title": "CoBank expects US economic growth to slow in 2027",
+      "url": "https://www.thepoultrysite.com/news/2026/12/cobank-expects-us-economic-growth-to-slow-in-2027",
+      "domain": "thepoultrysite.com",
+      "country": "United States",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "I Still See Problems With the Index Itself , Bank of America Savita Subramanian Just Warned . Here What Wall Street Lowest Target Means for a 66 - Year - Old $900 , 000 Index Fund",
+      "url": "https://247wallst.com/investing/2026/12/15/i-still-see-problems-with-the-index-itself-bank-of-americas-savita-subramanian-just-warned-heres-what-wall-streets-lowest-target-means-for-a-66-year-olds-900000-index-fund/",
+      "domain": "247wallst.com",
+      "country": "United States",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St",
+      "url": "https://www.2news.com/news/national/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/article_f9f856ff-5c06-5353-a145-0f9e85cbc802.html",
+      "domain": "2news.com",
+      "country": "",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Gold Falls as Dollar Strength and Rate Expectations Pressure Bullion",
+      "url": "https://econotimes.com/Gold-Falls-as-Dollar-Strength-and-Rate-Expectations-Pressure-Bullion-1787196",
+      "domain": "econotimes.com",
+      "country": "United States",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Gold , silver slide as Fed rate hike bets hit bullion ; 82 % odds of January hike",
+      "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-slide-as-fed-rate-hike-bets-hit-bullion-82-odds-of-january-hike-573602-2026-12-16",
+      "domain": "businesstoday.in",
       "country": "India",
-      "published": "2026-12-13T03:00:00+00:00"
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Rupee falls by 11 paise to 92 . 10 against U . S . dollar in early trade",
+      "url": "https://www.thehindu.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821025.ece",
+      "domain": "thehindu.com",
+      "country": "India",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Betr Picks vs . ParlayPlay : Which Pickem App Should You Use ?",
+      "url": "https://www.rotowire.com/news/betr-picks-vs-parlayplay-which-pickem-app-should-you-use-151840",
+      "domain": "rotowire.com",
+      "country": "United States",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Oobit expands bank deposits for US dollar stablecoins",
+      "url": "https://cfotech.news/story/oobit-expands-bank-deposits-for-us-dollar-stablecoins",
+      "domain": "cfotech.news",
+      "country": "",
+      "published": "2026-12-16T05:30:00+00:00"
+     },
+     {
+      "title": "Naira struggles as dollar hits ₦1 , 534 on black market",
+      "url": "https://pmnewsnigeria.com/2026/12/15/naira-struggles-as-dollar-hits-%E2%82%A61534-on-black-market/",
+      "domain": "pmnewsnigeria.com",
+      "country": "Nigeria",
+      "published": "2026-12-15T11:45:00+00:00"
+     },
+     {
+      "title": "No commitment , it an intention : Piyush Goyal says $500 bn US purchase plan is for India own good",
+      "url": "http://www.kenyastar.com/news/279504719/no-commitment-it-an-intention-piyush-goyal-says-500-bn-us-purchase-plan-is-for-india-own-good",
+      "domain": "kenyastar.com",
+      "country": "Kenya",
+      "published": "2026-12-15T11:45:00+00:00"
+     },
+     {
+      "title": "Ampol sick of waiting for certainty : $3b biofuel refinery paused | Farm Weekly",
+      "url": "https://www.farmweekly.com.au/story/9409340/ampol-sick-of-waiting-for-certainty-3b-biofuel-refinery-paused/",
+      "domain": "farmweekly.com.au",
+      "country": "Australia",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "S & P 500 drops 1 . 2 % after an early gain evaporates",
+      "url": "https://www.ironmountaindailynews.com/news/business/2026/12/sp-500-drops-1-2-after-an-early-gain-evaporates/",
+      "domain": "ironmountaindailynews.com",
+      "country": "United States",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Today Gold Price in Pakistan – 18 , 21 , 22 , 24Karat Gold Rate Per Tola",
+      "url": "https://en.dailypakistan.com.pk/15-Dec-2026/today-gold-price-in-pakistan-18-21-22-24karat-gold-rate-per-tola-15-december-2026",
+      "domain": "en.dailypakistan.com.pk",
+      "country": "Pakistan",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Bitcoin weakens as macro headwinds compound security concerns",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/bitcoin-weakens-as-macro-headwinds-compound-security-concerns/article71816408.ece",
+      "domain": "thehindubusinessline.com",
+      "country": "India",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "RBI may hold rates until April 2027 as inflation pressures begin to ease : SBI Research",
+      "url": "https://timesofoman.com/article/180385-rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
+      "domain": "timesofoman.com",
+      "country": "Oman",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Free Virtual Home Buying Workshop : Buy with Confidence",
+      "url": "https://www.arlnow.com/events/free-virtual-home-buying-workshop-buy-with-confidence-100982/",
+      "domain": "arlnow.com",
+      "country": "United States",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Market may open positive on India - US deal but inflation may temper bulls",
+      "url": "https://www.thehindubusinessline.com/markets/market-may-open-positive-on-india-us-deal-but-inflation-may-temper-bulls/article71816400.ece",
+      "domain": "thehindubusinessline.com",
+      "country": "India",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "BIA : Local Advertising to Reach $187 . 2 Billion in 2027 | Radio & Television Business Report",
+      "url": "https://rbr.com/bia-local-advertising-to-reach-187-2-billion-in-2027/",
+      "domain": "rbr.com",
+      "country": "United States",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Asian stocks near three - week low amid AI worries",
+      "url": "https://www.dailyliberal.com.au/story/9409603/asian-stocks-near-three-week-low-amid-ai-worries/",
+      "domain": "dailyliberal.com.au",
+      "country": "Australia",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Economists raise Singapore full - year 2026 growth forecast , lower inflation projections after Q3 data",
+      "url": "https://www.businesstimes.com.sg/singapore/economists-raise-singapore-full-year-2026-growth-forecast-lower-inflation-projections-after-q3-data",
+      "domain": "businesstimes.com.sg",
+      "country": "Singapore",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "Asian stocks near 3 - week low as Oracle offers little relief to AI worries",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/asian-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
+      "domain": "freemalaysiatoday.com",
+      "country": "Malaysia",
+      "published": "2026-12-15T04:30:00+00:00"
+     },
+     {
+      "title": "AI reality check shifts Asia 2027 IPO spotlight to safer bets",
+      "url": "https://www.aol.com/articles/ai-reality-check-shifts-asia-021149000.html",
+      "domain": "aol.com",
+      "country": "United States",
+      "published": "2026-12-15T03:30:00+00:00"
+     },
+     {
+      "title": "Colombia Races to Pass Its Tax Rescue Bill",
+      "url": "https://www.riotimesonline.com/colombia-races-to-pass-tax-rescue-bill/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Brazil 2026 Inflation Forecast Rises to 5 . 2 %",
+      "url": "https://www.riotimesonline.com/brazil-inflation-forecast-5-2-percent-focus-december-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Brazil Lifts 2027 Budget Revenue by US$2 . 6B",
+      "url": "https://www.riotimesonline.com/brazil-2027-budget-revenue-fiscal-package-december-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Egypt Plans US$50 Million Battery Factory",
+      "url": "https://www.riotimesonline.com/egypt-sokhna-battery-factory-50-million/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "The S & P 500 is Nearly 10 % Below Its Peak . Analysts Said There Could be More Pain Ahead .",
+      "url": "https://www.ibtimes.com/wall-street-strategists-warn-more-sp500-selling-3810857",
+      "domain": "ibtimes.com",
+      "country": "United States",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Nigeria Seeks US Minerals Deals at G20",
+      "url": "https://www.riotimesonline.com/nigeria-seeks-us-minerals-deals-g20-miami/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Mexico Tourist Arrivals Rise 7 . 7 % in October",
+      "url": "https://www.riotimesonline.com/mexico-tourist-arrivals-rise-october-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Is a Stock Market Crash Coming in 2027 ? Here What History Says .",
+      "url": "https://www.fool.com/investing/2026/12/14/is-a-stock-market-crash-coming-in-2027-heres-what-history-says/",
+      "domain": "fool.com",
+      "country": "United States",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Brasília Bank Gets No Federal Takeover",
+      "url": "https://www.riotimesonline.com/brasilia-bank-brb-no-federal-takeover-caixa/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Nigerian Palm Oil Firm Profits Diverge",
+      "url": "https://www.riotimesonline.com/nigeria-palm-oil-presco-okomu-profits-diverge/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "The Smartest Consumer Stocks to Buy While Tech Stocks Stumble",
+      "url": "https://www.fool.com/investing/2026/12/14/the-smartest-consumer-stocks-to-buy-while-tech-stocks-stumble/",
+      "domain": "fool.com",
+      "country": "United States",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "France Forces Spending Budget Past the Left",
+      "url": "https://www.riotimesonline.com/france-state-budget-spending-49-3-left-motions-fail/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Chile Economists Urge December Rate Hold",
+      "url": "https://www.riotimesonline.com/chile-economists-urge-central-bank-rate-hold-4-5-percent-december-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-14T17:45:00+00:00"
+     },
+     {
+      "title": "Sobi appoints Tolga Tanguler as Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/sobi-appoints-tolga-tanguler-as-chief-executive-officer-302966121.html",
+      "domain": "prnewswire.com",
+      "country": "United States",
+      "published": "2026-12-13T16:45:00+00:00"
+     },
+     {
+      "title": "Sobi appoints Tolga Tanguler as Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/sobi-appoints-tolga-tanguler-as-chief-executive-officer-302966122.html",
+      "domain": "prnewswire.com",
+      "country": "United States",
+      "published": "2026-12-13T16:45:00+00:00"
+     },
+     {
+      "title": "Value stocks beat growth by widest margin since 2000",
+      "url": "https://www.financial-news.co.uk/value-stocks-beat-growth-by-widest-margin-since-2000/",
+      "domain": "financial-news.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-13T16:45:00+00:00"
      }
     ]
    },
    "errors": {
     "commodities_agricolas": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "energia": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "comercio_internacional": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "geopolitica": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "transporte_maritimo": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "economia_mundial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
+    "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
    }
   }
  }
