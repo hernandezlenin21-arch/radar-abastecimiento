@@ -1,7 +1,7 @@
 {
  "nhc": {
   "ok": true,
-  "at": "2026-12-18T23:18:45-06:00",
+  "at": "2026-12-19T06:18:06-06:00",
   "data": {
    "storms": [],
    "url": "https://www.nhc.noaa.gov/"
@@ -9,7 +9,7 @@
  },
  "enso": {
   "ok": true,
-  "at": "2026-12-18T23:18:45-06:00",
+  "at": "2026-12-19T06:18:06-06:00",
   "data": {
    "status": "El Ni&ntilde;o Advisory &nbsp;",
    "synopsis_en": "&nbsp; A strong-to-very strong El Ni&ntilde;o is likely through January-March 2027 (remaining greater than an 81&#37; chance), before weakening through the Northern Hemisphere spring.",
@@ -18,9 +18,53 @@
  },
  "news": {
   "ok": true,
-  "at": "2026-12-18T23:18:45-06:00",
+  "at": "2026-12-19T06:18:06-06:00",
   "data": {
    "raw": {
+    "commodities_agricolas": [
+     {
+      "title": "Congress delivers farm bill , but Tennessee farmers face a costly catch",
+      "url": "https://www.fox13memphis.com/news/congress-delivers-farm-bill-but-tennessee-farmers-face-a-costly-catch/article_868ec3f6-4b90-42a4-bc61-9926740d8b98.html",
+      "domain": "fox13memphis.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Congress passes farm bill with changes for gas , groceries and farmers",
+      "url": "https://www.wmur.com/article/congress-passes-farm-bill-with-changes-for-gas-groceries-and-farmers/74747176",
+      "domain": "wmur.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Preferential Access to Nearly Half the World  - The Economic Times",
+      "url": "https://economictimes.indiatimes.com/satet-front/preferential-access-to-nearly-half-the-world/articleshow/136863556.cms",
+      "domain": "economictimes.indiatimes.com",
+      "country": "India",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Azerbaijani agriculture minister : Agricultural exports increase by 14 . 2 % in 11 months",
+      "url": "https://en.apa.az/agrarian-industry/azerbaijani-agriculture-minister-agricultural-exports-increase-by-142-in-11-months-542848",
+      "domain": "en.apa.az",
+      "country": "Azerbaijan",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Giriraj Singh credits Modi govt for expanding India export opportunities , targets USD 100 billion in textile exports",
+      "url": "http://www.newzealandstar.com/news/279508201/giriraj-singh-credits-modi-govt-for-expanding-india-export-opportunities-targets-usd-100-billion-in-textile-exports",
+      "domain": "newzealandstar.com",
+      "country": "New Zealand",
+      "published": "2026-12-16T21:15:00+00:00"
+     },
+     {
+      "title": "Modi Visit to the North American Continent : Exploring New Possibilities",
+      "url": "https://thenorthlines.com/modis-visit-to-the-north-american-continent-exploring-new-possibilities/",
+      "domain": "thenorthlines.com",
+      "country": "India",
+      "published": "2026-12-16T21:15:00+00:00"
+     }
+    ],
     "comercio_internacional": [
      {
       "title": "Gold Carried Ghana Through the Oil Shock . The Harder Test Starts Now – Ghanamma . com",
@@ -119,206 +163,395 @@
       "domain": "thenorthlines.com",
       "country": "India",
       "published": "2026-12-16T21:15:00+00:00"
-     },
-     {
-      "title": "Congres Surendra Rajput demands terms of India - US trade deal be made public",
-      "url": "http://www.texasguardian.com/news/279506757/congress-surendra-rajput-demands-terms-of-india-us-trade-deal-be-made-public",
-      "domain": "texasguardian.com",
-      "country": "United States",
-      "published": "2026-12-16T07:30:00+00:00"
-     },
-     {
-      "title": "美國 「 政 、 經 」 備忘錄 – 開欄文 - 時事論壇",
-      "url": "https://city.udn.com/2976/7295372?raid=7301531",
-      "domain": "city.udn.com",
-      "country": "Taiwan",
-      "published": "2026-12-16T07:30:00+00:00"
-     },
-     {
-      "title": "Brazil , Canada and Mexico agree to deepen trade ties and fight organized crime",
-      "url": "https://www.manilatimes.net/2026/12/16/world/americas-emea/brazil-canada-and-mexico-agree-to-deepen-trade-ties-and-fight-organized-crime/2491121",
-      "domain": "manilatimes.net",
-      "country": "Philippines",
-      "published": "2026-12-16T07:30:00+00:00"
-     },
-     {
-      "title": "Father of trade deal : CTI thanks PM Modi for India - US trade agreement , projects 10 lakh new jobs",
-      "url": "http://www.indiagazette.com/news/279506606/father-of-trade-deal-cti-thanks-pm-modi-for-india-us-trade-agreement-projects-10-lakh-new-jobs",
-      "domain": "indiagazette.com",
-      "country": "India",
-      "published": "2026-12-16T07:30:00+00:00"
-     },
-     {
-      "title": "US trade deals with India and Vietnam signed at G20 – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/16/us-trade-deals-with-india-and-vietnam-signed-at-g20-14/",
-      "domain": "ghanamma.com",
-      "country": "Ghana",
-      "published": "2026-12-16T07:30:00+00:00"
-     },
-     {
-      "title": "Congres Surendra Rajput demands terms of India - US trade deal be made public",
-      "url": "http://www.sandiegosun.com/news/279506757/congress-surendra-rajput-demands-terms-of-india-us-trade-deal-be-made-public",
-      "domain": "sandiegosun.com",
-      "country": "United States",
-      "published": "2026-12-16T07:30:00+00:00"
-     },
-     {
-      "title": "Rupee falls by 11 paise to 92 . 10 against US dollar in early trade",
-      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821017.ece",
-      "domain": "thehindubusinessline.com",
-      "country": "India",
-      "published": "2026-12-16T07:30:00+00:00"
-     },
-     {
-      "title": "Diamonds To Drugs : What The US Deal Delivers - News Today",
-      "url": "https://newstodaynet.com/2026/12/16/diamonds-to-drugs-what-the-us-deal-delivers/",
-      "domain": "newstodaynet.com",
-      "country": "India",
-      "published": "2026-12-16T07:30:00+00:00"
-     },
-     {
-      "title": "US trade deals with India and Vietnam signed at G20 – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/16/us-trade-deals-with-india-and-vietnam-signed-at-g20-6/",
-      "domain": "ghanamma.com",
-      "country": "Ghana",
-      "published": "2026-12-16T05:30:00+00:00"
-     },
-     {
-      "title": "Underlying U . S . producer prices rise as energy shock lingers",
-      "url": "https://www.spokesman.com/stories/2026/dec/15/underlying-us-producer-prices-rise-as-energy-shock/",
-      "domain": "spokesman.com",
-      "country": "United States",
-      "published": "2026-12-16T05:30:00+00:00"
-     },
-     {
-      "title": "Rupee falls by 11 paise to 92 . 10 against U . S . dollar in early trade",
-      "url": "https://www.thehindu.com/business/markets/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821025.ece",
-      "domain": "thehindu.com",
-      "country": "India",
-      "published": "2026-12-16T05:30:00+00:00"
-     },
-     {
-      "title": "Trump ko surrender , kar diya Narendra : Congress slams PM on India - U . S . trade deal talks",
-      "url": "https://www.thehindu.com/news/national/trump-ko-surrender-kar-diya-narendra-congress-slams-pm-on-india-us-trade-deal-talks/article71821000.ece",
-      "domain": "thehindu.com",
-      "country": "India",
-      "published": "2026-12-16T05:30:00+00:00"
-     },
-     {
-      "title": "Govt  trading  India future : Opp over trade deal with US",
-      "url": "https://theshillongtimes.com/2026/12/16/govt-trading-indias-future-opp-over-trade-deal-with-us/",
-      "domain": "theshillongtimes.com",
-      "country": "India",
-      "published": "2026-12-16T05:30:00+00:00"
-     },
-     {
-      "title": "CoBank expects US economic growth to slow in 2027",
-      "url": "https://www.thepoultrysite.com/news/2026/12/cobank-expects-us-economic-growth-to-slow-in-2027",
-      "domain": "thepoultrysite.com",
-      "country": "United States",
-      "published": "2026-12-16T05:30:00+00:00"
      }
     ],
-    "produccion_agroindustrial": [
+    "geopolitica": [
      {
-      "title": "Preferential Access to Nearly Half the World  - The Economic Times",
-      "url": "https://economictimes.indiatimes.com/satet-front/preferential-access-to-nearly-half-the-world/articleshow/136863556.cms",
-      "domain": "economictimes.indiatimes.com",
-      "country": "India",
+      "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
+      "url": "https://www.thereporterethiopia.com/54105/",
+      "domain": "thereporterethiopia.com",
+      "country": "Ethiopia",
+      "published": "2026-12-19T08:30:00+00:00"
+     },
+     {
+      "title": "Stock rules to tighten after year of fuel fears",
+      "url": "https://www.centralwesterndaily.com.au/story/9412233/stock-rules-to-tighten-after-year-of-fuel-fears/",
+      "domain": "centralwesterndaily.com.au",
+      "country": "Australia",
+      "published": "2026-12-19T08:30:00+00:00"
+     },
+     {
+      "title": "Ukraine Hits Crimean Bridge Rail Line Days Before Holiday Truce",
+      "url": "https://www.hngn.com/articles/274169/20261218/ukraine-hits-crimean-bridge-rail-line-days-before-holiday-truce.htm",
+      "domain": "hngn.com",
+      "country": "United States",
       "published": "2026-12-19T01:00:00+00:00"
      },
      {
-      "title": "Killing u : farmers crippled as Woolworths scrambles",
-      "url": "https://www.portstephensexaminer.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
-      "domain": "portstephensexaminer.com.au",
-      "country": "Australia",
+      "title": "Argentina advances sovereignty bill over disputed islands , but critics warn of political crackdown",
+      "url": "http://www.theuknews.com/news/279512037/argentina-advances-sovereignty-bill-over-disputed-islands-but-critics-warn-of-political-crackdown",
+      "domain": "theuknews.com",
+      "country": "United Kingdom",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Gold Carried Ghana Through the Oil Shock . The Harder Test Starts Now – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/19/gold-carried-ghana-through-the-oil-shock-the-harder-test-starts-now-2/",
+      "domain": "ghanamma.com",
+      "country": "Ghana",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Senate Passes Massive Farm Bill in Year - End Rush",
+      "url": "https://www.thefiscaltimes.com:443/newsletter/20261218-Senate-Passes-Massive-Farm-Bill-Year-End-Rush",
+      "domain": "thefiscaltimes.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
+      "url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281",
+      "domain": "channelnewsasia.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "World News : Ukraine strike damages vital Crimean bridge ahead of holiday ceasefires",
+      "url": "https://www.gdnonline.com:443/Details/1416277",
+      "domain": "gdnonline.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Analysis : Stuck at the top : Indonesia inflexible airfares - Academia",
+      "url": "http://www.thejakartapost.com/opinion/2026/12/19/analysis-stuck-at-the-top-indonesias-inflexible-airfares",
+      "domain": "thejakartapost.com",
+      "country": "Indonesia",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "World News : Zelenskiy presses for more US support",
+      "url": "https://www.gdnonline.com:443/Details/1416276",
+      "domain": "gdnonline.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Can religious devotion distract from inequality ? - Academia",
+      "url": "http://www.thejakartapost.com/opinion/2026/12/19/can-religious-devotion-distract-from-inequality",
+      "domain": "thejakartapost.com",
+      "country": "Indonesia",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Ukraine : Attacks on Energy Infrastructure Threaten Essential Services",
+      "url": "http://www.philippinetimes.com/news/279508920/ukraine-attacks-on-energy-infrastructure-threaten-essential-services",
+      "domain": "philippinetimes.com",
+      "country": "Philippines",
       "published": "2026-12-17T10:00:00+00:00"
      },
      {
-      "title": "Killing u : farmers crippled as Woolworths scrambles",
-      "url": "https://www.armidaleexpress.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
-      "domain": "armidaleexpress.com.au",
-      "country": "Australia",
+      "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert – NaturalNews . com",
+      "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+      "domain": "naturalnews.com",
+      "country": "United States",
       "published": "2026-12-17T10:00:00+00:00"
      },
      {
-      "title": "Killing u : farmers crippled as Woolworths scrambles",
-      "url": "https://www.oberonreview.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
-      "domain": "oberonreview.com.au",
-      "country": "Australia",
-      "published": "2026-12-17T10:00:00+00:00"
-     },
-     {
-      "title": "Killing u : farmers crippled as Woolworths scrambles",
-      "url": "https://www.maitlandmercury.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
-      "domain": "maitlandmercury.com.au",
-      "country": "Australia",
-      "published": "2026-12-17T10:00:00+00:00"
-     },
-     {
-      "title": "Killing u : farmers crippled as Woolworths scrambles",
-      "url": "https://www.standard.net.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
-      "domain": "standard.net.au",
-      "country": "Australia",
-      "published": "2026-12-17T10:00:00+00:00"
-     },
-     {
-      "title": "Killing u : farmers crippled as Woolworths scrambles",
-      "url": "https://www.therural.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
-      "domain": "therural.com.au",
-      "country": "Australia",
-      "published": "2026-12-17T10:00:00+00:00"
-     },
-     {
-      "title": "Modi Visit to the North American Continent : Exploring New Possibilities",
-      "url": "https://thenorthlines.com/modis-visit-to-the-north-american-continent-exploring-new-possibilities/",
-      "domain": "thenorthlines.com",
+      "title": "Abhishek Banerjee raises suspicion after massive fire at West Bengal CEO office",
+      "url": "https://news.webindia123.com/news/Articles/India/20261217/4534036.html",
+      "domain": "news.webindia123.com",
       "country": "India",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Energy , geopolitics , and the transatlantic divergence",
+      "url": "https://wattsupwiththat.com/2026/12/16/energy-geopolitics-and-the-transatlantic-divergence/",
+      "domain": "wattsupwiththat.com",
+      "country": "United States",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
+      "url": "https://www.intelligencer.ca/press-releases/pr-newswire/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says/",
+      "domain": "intelligencer.ca",
+      "country": "Canada",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Asian stocks rally as AI trades roar back , central banks loom",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
+      "domain": "thestar.com.my",
+      "country": "Malaysia",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "£100 energy payment Government letters arriving this week",
+      "url": "https://www.theargus.co.uk/news/26825765.100-energy-payment-government-letters-arriving-week/",
+      "domain": "theargus.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "EU values India Black Sea role , urges New Delhi push to end Ukraine war",
+      "url": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
+      "domain": "thehindu.com",
+      "country": "India",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Nigeria Gas Flare Paradox : Fiscal Incentives as Licence to Burn – THISDAYLIVE",
+      "url": "https://www.thisdaylive.com/2026/12/17/nigerias-gas-flare-paradox-fiscal-incentives-as-licence-to-burn/",
+      "domain": "thisdaylive.com",
+      "country": "Nigeria",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Interest rates LIVE : Bank of England to announce major decision at 12pm | Personal Finance | Finance",
+      "url": "https://www.express.co.uk/finance/personalfinance/2274806/interest-rates-live-bank-england",
+      "domain": "express.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
+      "url": "https://www.prnewswire.com/news-releases/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says-302970577.html",
+      "domain": "prnewswire.com",
+      "country": "United States",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
+      "url": "https://www.prnewswire.com/news-releases/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says-302970570.html",
+      "domain": "prnewswire.com",
+      "country": "United States",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+      "url": "https://tribune.com.pk/story/2646010/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns",
+      "domain": "tribune.com.pk",
+      "country": "Pakistan",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
+      "url": "https://www.theobserver.ca/press-releases/pr-newswire/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says/",
+      "domain": "theobserver.ca",
+      "country": "Canada",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Gaza : Israeli Forces Kill , Wound Children",
+      "url": "http://www.philippinetimes.com/news/279508886/gaza-israeli-forces-kill-wound-children",
+      "domain": "philippinetimes.com",
+      "country": "Philippines",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "How a logistics genius helped turn back the Nazi offensive in the Battle of the Bulge",
+      "url": "https://www.marinecorpstimes.com/veterans/military-history/2026/12/16/how-a-logistics-genius-helped-turn-back-the-nazi-offensive-in-the-battle-of-the-bulge/",
+      "domain": "marinecorpstimes.com",
+      "country": "United States",
       "published": "2026-12-16T21:15:00+00:00"
      },
      {
-      "title": "Trump claims India agreed to reduce , eliminate tariffs on all US industrial goods",
-      "url": "https://scroll.in/latest/1097780/trump-claims-india-agreed-to-reduce-eliminate-tariffs-on-all-us-industrial-goods",
-      "domain": "scroll.in",
-      "country": "India",
-      "published": "2026-12-16T07:30:00+00:00"
-     },
-     {
-      "title": "Diamonds To Drugs : What The US Deal Delivers - News Today",
-      "url": "https://newstodaynet.com/2026/12/16/diamonds-to-drugs-what-the-us-deal-delivers/",
-      "domain": "newstodaynet.com",
-      "country": "India",
-      "published": "2026-12-16T07:30:00+00:00"
-     },
-     {
-      "title": "CoBank expects US economic growth to slow in 2027",
-      "url": "https://www.thepoultrysite.com/news/2026/12/cobank-expects-us-economic-growth-to-slow-in-2027",
-      "domain": "thepoultrysite.com",
+      "title": "Lutnick faces Senate over Nvidia scandal with few friends and no plans to apologize",
+      "url": "https://www.kten.com/news/politics/lutnick-faces-senate-over-nvidia-scandal-with-few-friends-and-no-plans-to-apologize/article_3cd0a448-a3a3-5581-a634-2135f1ac410b.html",
+      "domain": "kten.com",
       "country": "United States",
-      "published": "2026-12-16T05:30:00+00:00"
+      "published": "2026-12-16T21:15:00+00:00"
      },
      {
-      "title": "Have you checked your water lines lately ?",
-      "url": "https://www.thepoultrysite.com/articles/poultry-growers-have-you-checked-your-water-lines-lately",
-      "domain": "thepoultrysite.com",
+      "title": "Kremlin : Witkoff , Kushner not visiting Moscow",
+      "url": "https://www.azernews.az/region/269384.html",
+      "domain": "azernews.az",
+      "country": "Azerbaijan",
+      "published": "2026-12-16T21:15:00+00:00"
+     },
+     {
+      "title": "Serbia , explosion in an explosives factory : 11 dead and over 1 , 700 injured . Mattarella condolences",
+      "url": "https://www.odnako.org/serbia-explosion-in-an-explosives-factory-11-dead-and-over-1700-injured-mattarellas-condolences/",
+      "domain": "odnako.org",
+      "country": "Russia",
+      "published": "2026-12-16T21:15:00+00:00"
+     },
+     {
+      "title": "Palworld Side by Side Update Is Now Live , Adds Extreme Difficulty",
+      "url": "https://gamerant.com/palworld-side-by-side-update-live-extreme-difficulty/",
+      "domain": "gamerant.com",
       "country": "United States",
-      "published": "2026-12-16T05:30:00+00:00"
+      "published": "2026-12-16T21:15:00+00:00"
      },
      {
-      "title": "Australians face empty shelves after cyberattacks",
-      "url": "http://www.sydneysun.com/news/279506537/australians-face-empty-shelves-after-cyberattacks",
-      "domain": "sydneysun.com",
-      "country": "Australia",
-      "published": "2026-12-16T05:30:00+00:00"
+      "title": "Lower gasoline prices curb US retail sales in November , but other spending strong",
+      "url": "https://www.oann.com/business/lower-gasoline-prices-curb-us-retail-sales-in-november-but-other-spending-strong/",
+      "domain": "oann.com",
+      "country": "United States",
+      "published": "2026-12-16T21:15:00+00:00"
+     }
+    ],
+    "transporte_maritimo": [
+     {
+      "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
+      "url": "https://www.thereporterethiopia.com/54105/",
+      "domain": "thereporterethiopia.com",
+      "country": "Ethiopia",
+      "published": "2026-12-19T08:30:00+00:00"
+     },
+     {
+      "title": "Snoop Dogg and Roc Nation Lenny S . Join South Florida Rap Film  Savage Land as Executive Producers",
+      "url": "https://v1019.com/2026/12/18/snoop-dogg-and-roc-nations-lenny-s-join-south-florida-rap-film-savage-lands-as-executive-producers/",
+      "domain": "v1019.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "World News : Call for safe passage of commercial ships",
+      "url": "https://www.gdnonline.com:443/Details/1416263",
+      "domain": "gdnonline.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Analysis : Stuck at the top : Indonesia inflexible airfares - Academia",
+      "url": "http://www.thejakartapost.com/opinion/2026/12/19/analysis-stuck-at-the-top-indonesias-inflexible-airfares",
+      "domain": "thejakartapost.com",
+      "country": "Indonesia",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Oil nears US$88 as Gulf tanker attacks spread – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/17/oil-nears-us88-as-gulf-tanker-attacks-spread-2/",
+      "domain": "ghanamma.com",
+      "country": "Ghana",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
+      "url": "https://www.intelligencer.ca/press-releases/pr-newswire/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says/",
+      "domain": "intelligencer.ca",
+      "country": "Canada",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "A Saudi - linked oil tanker sank off Djibouti and 7 people are missing",
+      "url": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
+      "domain": "abcnews.com",
+      "country": "United States",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "EU values India Black Sea role , urges New Delhi push to end Ukraine war",
+      "url": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
+      "domain": "thehindu.com",
+      "country": "India",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Exclusive : Incheon ambassador eyes closer China - South Korea ties , proposes greater Yellow Sea economic connectivity",
+      "url": "https://www.globaltimes.cn/page/202612/1376433.shtml",
+      "domain": "globaltimes.cn",
+      "country": "China",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Vivo Energy Assigned as Bulk Fuel Supplier for Feb - April 2027",
+      "url": "https://www.thevillager.com.na/national/2026/vivo-energy-assigned-as-bulk-fuel-supplier-for-feb-april-2027/",
+      "domain": "thevillager.com.na",
+      "country": "Namibia",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Interest rates LIVE : Bank of England to announce major decision at 12pm | Personal Finance | Finance",
+      "url": "https://www.express.co.uk/finance/personalfinance/2274806/interest-rates-live-bank-england",
+      "domain": "express.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Somalia : Somaliland President Receives New UAE Representative , Discusses Investment and Maritime Security",
+      "url": "https://allafrica.com/stories/202612170198.html",
+      "domain": "allafrica.com",
+      "country": "Nigeria",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
+      "url": "https://www.prnewswire.com/news-releases/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says-302970577.html",
+      "domain": "prnewswire.com",
+      "country": "United States",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict",
+      "url": "https://allafrica.com/stories/202612170109.html",
+      "domain": "allafrica.com",
+      "country": "Nigeria",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
+      "url": "https://www.prnewswire.com/news-releases/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says-302970570.html",
+      "domain": "prnewswire.com",
+      "country": "United States",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+      "url": "https://tribune.com.pk/story/2646010/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns",
+      "domain": "tribune.com.pk",
+      "country": "Pakistan",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
+      "url": "https://www.theobserver.ca/press-releases/pr-newswire/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says/",
+      "domain": "theobserver.ca",
+      "country": "Canada",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Where to Go in Israel : From Safed to the Negev",
+      "url": "https://www.afar.com/magazine/where-to-go-in-israel-from-safed-to-the-negev",
+      "domain": "afar.com",
+      "country": "United States",
+      "published": "2026-12-16T21:15:00+00:00"
+     },
+     {
+      "title": "Rising fertilizer costs are trimming the budgets of Christmas tree farmers",
+      "url": "https://www.wgbh.org/news/local/2026-12-16/rising-fertilizer-costs-are-trimming-the-budgets-of-christmas-tree-farmers",
+      "domain": "wgbh.org",
+      "country": "United States",
+      "published": "2026-12-16T21:15:00+00:00"
+     },
+     {
+      "title": "Celebrity Cruises Orders 2+4 for a New Class of Large Cruise Ships",
+      "url": "https://maritime-executive.com/article/celebrity-cruises-orders-2-4-for-a-new-class-of-large-cruise-ships",
+      "domain": "maritime-executive.com",
+      "country": "United States",
+      "published": "2026-12-16T21:15:00+00:00"
+     },
+     {
+      "title": "IRGC reports explosions on four oil tankers near Strait of Hormuz",
+      "url": "https://en.apa.az/asia/irgc-reports-explosions-on-four-oil-tankers-near-strait-of-hormuz-542746",
+      "domain": "en.apa.az",
+      "country": "Azerbaijan",
+      "published": "2026-12-16T21:15:00+00:00"
+     },
+     {
+      "title": "Klobuchar picks Republican former St . Cloud mayor Dave Kleis for Cabinet role",
+      "url": "https://www.pineandlakes.com/news/minnesota/klobuchar-picks-republican-former-st-cloud-mayor-dave-kleis-for-cabinet-role",
+      "domain": "pineandlakes.com",
+      "country": "United States",
+      "published": "2026-12-16T21:15:00+00:00"
      }
     ]
    },
    "errors": {
-    "commodities_agricolas": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "energia": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "geopolitica": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "transporte_maritimo": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "produccion_agroindustrial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "economia_mundial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
    }
   }
