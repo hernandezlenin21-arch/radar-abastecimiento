@@ -1,7 +1,7 @@
 {
  "nhc": {
   "ok": true,
-  "at": "2026-12-19T17:53:57-06:00",
+  "at": "2026-12-19T23:08:40-06:00",
   "data": {
    "storms": [],
    "url": "https://www.nhc.noaa.gov/"
@@ -9,7 +9,7 @@
  },
  "enso": {
   "ok": true,
-  "at": "2026-12-19T17:53:57-06:00",
+  "at": "2026-12-19T23:08:40-06:00",
   "data": {
    "status": "El Ni&ntilde;o Advisory &nbsp;",
    "synopsis_en": "&nbsp; A strong-to-very strong El Ni&ntilde;o is likely through January-March 2027 (remaining greater than an 81&#37; chance), before weakening through the Northern Hemisphere spring.",
@@ -18,39 +18,9 @@
  },
  "news": {
   "ok": true,
-  "at": "2026-12-19T17:53:57-06:00",
+  "at": "2026-12-19T23:08:40-06:00",
   "data": {
    "raw": {
-    "commodities_agricolas": [
-     {
-      "title": "Congress delivers farm bill , but Tennessee farmers face a costly catch",
-      "url": "https://www.fox13memphis.com/news/congress-delivers-farm-bill-but-tennessee-farmers-face-a-costly-catch/article_868ec3f6-4b90-42a4-bc61-9926740d8b98.html",
-      "domain": "fox13memphis.com",
-      "country": "United States",
-      "published": "2026-12-19T01:00:00+00:00"
-     },
-     {
-      "title": "Congress passes farm bill with changes for gas , groceries and farmers",
-      "url": "https://www.wmur.com/article/congress-passes-farm-bill-with-changes-for-gas-groceries-and-farmers/74747176",
-      "domain": "wmur.com",
-      "country": "United States",
-      "published": "2026-12-19T01:00:00+00:00"
-     },
-     {
-      "title": "Preferential Access to Nearly Half the World  - The Economic Times",
-      "url": "https://economictimes.indiatimes.com/satet-front/preferential-access-to-nearly-half-the-world/articleshow/136863556.cms",
-      "domain": "economictimes.indiatimes.com",
-      "country": "India",
-      "published": "2026-12-19T01:00:00+00:00"
-     },
-     {
-      "title": "Azerbaijani agriculture minister : Agricultural exports increase by 14 . 2 % in 11 months",
-      "url": "https://en.apa.az/agrarian-industry/azerbaijani-agriculture-minister-agricultural-exports-increase-by-142-in-11-months-542848",
-      "domain": "en.apa.az",
-      "country": "Azerbaijan",
-      "published": "2026-12-17T10:00:00+00:00"
-     }
-    ],
     "energia": [
      {
       "title": "Russian state - backed blockbuster glorifies tsar praised by Putin for war of conquest",
@@ -207,6 +177,64 @@
       "published": "2026-12-17T10:00:00+00:00"
      }
     ],
+    "comercio_internacional": [
+     {
+      "title": "Gold Carried Ghana Through the Oil Shock . The Harder Test Starts Now – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/19/gold-carried-ghana-through-the-oil-shock-the-harder-test-starts-now-2/",
+      "domain": "ghanamma.com",
+      "country": "Ghana",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+      "url": "https://www.ksat.com/news/politics/2026/12/18/democratic-leader-jeffries-unveils-agenda-for-the-first-100-hours-of-the-new-congress/",
+      "domain": "ksat.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Preferential Access to Nearly Half the World  - The Economic Times",
+      "url": "https://economictimes.indiatimes.com/satet-front/preferential-access-to-nearly-half-the-world/articleshow/136863556.cms",
+      "domain": "economictimes.indiatimes.com",
+      "country": "India",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+      "url": "https://www.nvdaily.com/associated_press_national/democratic-leader-jeffries-unveils-agenda-for-the-first-100-hours-of-the-new-congress/article_939d1b54-8ada-5ddf-95c7-b679a45bd987.html",
+      "domain": "nvdaily.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+      "url": "https://mymotherlode.com/news/national/general-election/11400766/democratic-leader-jeffries-unveils-agenda-for-the-first-100-hours-of-the-new-congress.html",
+      "domain": "mymotherlode.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Kashmir growers seek 100 % duty on imported apples",
+      "url": "https://kashmirreader.com/2026/12/19/kashmir-growers-seek-100-duty-on-imported-apples/",
+      "domain": "kashmirreader.com",
+      "country": "India",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Energy , geopolitics , and the transatlantic divergence",
+      "url": "https://wattsupwiththat.com/2026/12/16/energy-geopolitics-and-the-transatlantic-divergence/",
+      "domain": "wattsupwiththat.com",
+      "country": "United States",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "India And The United States - Trade To Reach $500B By 2030",
+      "url": "https://www.armstrongeconomics.com/world-news/world-trade/india-and-the-united-states-trade-to-reach-500b-by-2030/",
+      "domain": "armstrongeconomics.com",
+      "country": "United States",
+      "published": "2026-12-17T10:00:00+00:00"
+     }
+    ],
     "transporte_maritimo": [
      {
       "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
@@ -327,13 +355,85 @@
       "country": "Canada",
       "published": "2026-12-17T10:00:00+00:00"
      }
+    ],
+    "riesgos_climaticos": [
+     {
+      "title": "Congress passes farm bill with changes for gas , groceries and farmers",
+      "url": "https://www.wmur.com/article/congress-passes-farm-bill-with-changes-for-gas-groceries-and-farmers/74747176",
+      "domain": "wmur.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Texas farmers and ranchers relieved after Congress passes new farm bill",
+      "url": "https://www.ksat.com/news/texas/2026/12/18/texas-farmers-and-ranchers-relieved-after-congress-passes-new-farm-bill/",
+      "domain": "ksat.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Farm bill passes , providing much - needed help to Texas farmers",
+      "url": "https://www.texastribune.org/2026/12/18/texas-farm-bill-approved-congress/",
+      "domain": "texastribune.org",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     }
+    ],
+    "produccion_agroindustrial": [
+     {
+      "title": "Preferential Access to Nearly Half the World  - The Economic Times",
+      "url": "https://economictimes.indiatimes.com/satet-front/preferential-access-to-nearly-half-the-world/articleshow/136863556.cms",
+      "domain": "economictimes.indiatimes.com",
+      "country": "India",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Killing u : farmers crippled as Woolworths scrambles",
+      "url": "https://www.portstephensexaminer.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
+      "domain": "portstephensexaminer.com.au",
+      "country": "Australia",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Killing u : farmers crippled as Woolworths scrambles",
+      "url": "https://www.armidaleexpress.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
+      "domain": "armidaleexpress.com.au",
+      "country": "Australia",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Killing u : farmers crippled as Woolworths scrambles",
+      "url": "https://www.oberonreview.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
+      "domain": "oberonreview.com.au",
+      "country": "Australia",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Killing u : farmers crippled as Woolworths scrambles",
+      "url": "https://www.maitlandmercury.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
+      "domain": "maitlandmercury.com.au",
+      "country": "Australia",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Killing u : farmers crippled as Woolworths scrambles",
+      "url": "https://www.standard.net.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
+      "domain": "standard.net.au",
+      "country": "Australia",
+      "published": "2026-12-17T10:00:00+00:00"
+     },
+     {
+      "title": "Killing u : farmers crippled as Woolworths scrambles",
+      "url": "https://www.therural.com.au/story/9411258/killing-us-farmers-crippled-as-woolworths-scrambles/",
+      "domain": "therural.com.au",
+      "country": "Australia",
+      "published": "2026-12-17T10:00:00+00:00"
+     }
     ]
    },
    "errors": {
-    "comercio_internacional": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "commodities_agricolas": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "geopolitica": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "produccion_agroindustrial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "economia_mundial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
    }
   }
