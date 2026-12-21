@@ -1,5 +1,22 @@
 [
  {
+  "id": "86879a543fff",
+  "indicator": "cp-mar_rojo",
+  "name": "Punto crítico logístico",
+  "group": "logistica",
+  "date": "2026-12-21",
+  "rule": "evento_riesgo",
+  "severity": "alto",
+  "title": "Mar Rojo / Bab el-Mandeb: 2 titular(es) en las últimas horas",
+  "evidence": "Titular principal: “21 Indian seafarers safe after Iraq drone attack ; 19 safe after Red Sea tanker hit : Sonowal” (arabherald.com). Señal de prensa: confirmar con la autoridad o naviera.",
+  "action": "Consultar con navieras/agentes el impacto en tiempos de tránsito",
+  "source": "arabherald.com",
+  "url": "http://www.arabherald.com/news/279515808/21-indian-seafarers-safe-after-iraq-drone-attack-19-safe-after-red-sea-tanker-hit-sonowal",
+  "frequency": "evento",
+  "official": false,
+  "first_seen": "2026-12-21T04:42:30-06:00"
+ },
+ {
   "indicator": "usd_index",
   "name": "Índice del dólar (amplio, nominal)",
   "group": "macro",
