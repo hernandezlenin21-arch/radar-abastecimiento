@@ -1,7 +1,7 @@
 {
  "nhc": {
   "ok": true,
-  "at": "2026-12-20T13:21:48-06:00",
+  "at": "2026-12-20T18:25:05-06:00",
   "data": {
    "storms": [],
    "url": "https://www.nhc.noaa.gov/"
@@ -9,7 +9,7 @@
  },
  "enso": {
   "ok": true,
-  "at": "2026-12-20T13:21:48-06:00",
+  "at": "2026-12-20T18:25:05-06:00",
   "data": {
    "status": "El Ni&ntilde;o Advisory &nbsp;",
    "synopsis_en": "&nbsp; A strong-to-very strong El Ni&ntilde;o is likely through January-March 2027 (remaining greater than an 81&#37; chance), before weakening through the Northern Hemisphere spring.",
@@ -18,9 +18,39 @@
  },
  "news": {
   "ok": true,
-  "at": "2026-12-20T13:21:48-06:00",
+  "at": "2026-12-20T18:25:05-06:00",
   "data": {
    "raw": {
+    "commodities_agricolas": [
+     {
+      "title": "Supreme Court ruling on Kalshi sports betting likely to come in June",
+      "url": "https://fortune.com/2026/12/20/kalshi-supreme-court/",
+      "domain": "fortune.com",
+      "country": "United States",
+      "published": "2026-12-20T17:45:00+00:00"
+     },
+     {
+      "title": "Congress delivers farm bill , but Tennessee farmers face a costly catch",
+      "url": "https://www.fox13memphis.com/news/congress-delivers-farm-bill-but-tennessee-farmers-face-a-costly-catch/article_868ec3f6-4b90-42a4-bc61-9926740d8b98.html",
+      "domain": "fox13memphis.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Congress passes farm bill with changes for gas , groceries and farmers",
+      "url": "https://www.wmur.com/article/congress-passes-farm-bill-with-changes-for-gas-groceries-and-farmers/74747176",
+      "domain": "wmur.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Preferential Access to Nearly Half the World  - The Economic Times",
+      "url": "https://economictimes.indiatimes.com/satet-front/preferential-access-to-nearly-half-the-world/articleshow/136863556.cms",
+      "domain": "economictimes.indiatimes.com",
+      "country": "India",
+      "published": "2026-12-19T01:00:00+00:00"
+     }
+    ],
     "energia": [
      {
       "title": "Drum - Tidbit - Post Courier",
@@ -135,75 +165,12 @@
       "published": "2026-12-19T01:00:00+00:00"
      }
     ],
-    "geopolitica": [
-     {
-      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
-      "url": "http://www.dailyadvance.com/news/national/jordan-executes-9-including-3-convicted-in-church-attack-and-other-mideast-news/article_27472910-801d-5663-aa28-a26172755fb4.html",
-      "domain": "dailyadvance.com",
-      "country": "United States",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "Cinema Vérité 2026 : Iranian documentaries bring stories of war , resilience and humanity to light",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/16/783339/cinema-verit%C3%A9-announces-winners-honoring-documentaries-on-war-identity-and-human-resilience",
-      "domain": "presstv.co.uk",
-      "country": "",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "No Pinoy seafarer on ship attacked in Arabian Gulf",
-      "url": "https://www.philstar.com/nation/2026/12/21/2578109/no-pinoy-seafarer-ship-attacked-arabian-gulf",
-      "domain": "philstar.com",
-      "country": "Philippines",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "Cuban Diplomat Ousted from Colombia Targets Marco Rubio , Gets Shut Down by Carlos Giménez",
-      "url": "https://www.cubaheadlines.com/articles/348752",
-      "domain": "cubaheadlines.com",
-      "country": "Cuba",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "US senator sees  no indication  Trump interested in invading Cuba",
-      "url": "https://aa.com.tr/en/americas/us-senator-sees-no-indication-trump-interested-in-invading-cuba/4165336",
-      "domain": "aa.com.tr",
-      "country": "Turkey",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "Government raises ₹60 , 262 cr through disinvestment in 2026 , highest in 8 years ; IDBI Bank sale emerges as biggest deal",
-      "url": "https://www.livemint.com/companies/news/government-raises-rs-60-262-cr-through-disinvestment-in-2026-highest-in-8-years-idbi-bank-sale-emerges-as-biggest-deal-11797775436175.html",
-      "domain": "livemint.com",
-      "country": "India",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "US blames Russian spies for deadly Serbian factory explosions",
-      "url": "https://www.westhawaiitoday.com/2026/12/20/nation-world-news/us-blames-russian-spies-for-deadly-serbian-factory-explosions/",
-      "domain": "westhawaiitoday.com",
-      "country": "United States",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
-      "url": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/",
-      "domain": "wral.com",
-      "country": "United States",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
+    "riesgos_climaticos": [
      {
       "title": "Drum - Tidbit - Post Courier",
       "url": "https://www.postcourier.com.pg/drum21-12-26/",
       "domain": "postcourier.com.pg",
       "country": "Papua New Guinea",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "Faith & Values : Bringing the light this time of year",
-      "url": "https://www.dailypress.com/2026/12/20/faith-values-bringing-the-light-this-time-of-year/",
-      "domain": "dailypress.com",
-      "country": "United States",
       "published": "2026-12-20T17:45:00+00:00"
      },
      {
@@ -214,180 +181,24 @@
       "published": "2026-12-20T17:45:00+00:00"
      },
      {
-      "title": "Best breakfasts to lower blood pressure , according to dietitians – NBC 6 South Florida",
-      "url": "https://www.nbcmiami.com/news/health/best-breakfasts-lower-blood-pressure/3902775/",
-      "domain": "nbcmiami.com",
-      "country": "United States",
-      "published": "2026-12-20T12:15:00+00:00"
-     },
-     {
-      "title": "Canada - Brazil - Mexico partnership puts very different players on 1 team",
-      "url": "https://www.cbc.ca/news/politics/carney-sheinbaum-lula-carney-analysis-9.7466437",
-      "domain": "cbc.ca",
-      "country": "Canada",
-      "published": "2026-12-20T12:15:00+00:00"
-     },
-     {
-      "title": "Arab News | Pakistani PM to visit Oman on Monday",
-      "url": "https://www.arabnews.com/middle-east/pakistani-pm-to-visit-oman-on-monday-3017169",
-      "domain": "arabnews.com",
-      "country": "Saudi Arabia",
-      "published": "2026-12-20T12:15:00+00:00"
-     },
-     {
-      "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
-      "url": "https://www.thereporterethiopia.com/54105/",
-      "domain": "thereporterethiopia.com",
-      "country": "Ethiopia",
-      "published": "2026-12-19T08:30:00+00:00"
-     },
-     {
-      "title": "Stock rules to tighten after year of fuel fears",
-      "url": "https://www.centralwesterndaily.com.au/story/9412233/stock-rules-to-tighten-after-year-of-fuel-fears/",
-      "domain": "centralwesterndaily.com.au",
-      "country": "Australia",
-      "published": "2026-12-19T08:30:00+00:00"
-     },
-     {
-      "title": "Ukraine Hits Crimean Bridge Rail Line Days Before Holiday Truce",
-      "url": "https://www.hngn.com/articles/274169/20261218/ukraine-hits-crimean-bridge-rail-line-days-before-holiday-truce.htm",
-      "domain": "hngn.com",
+      "title": "Congress passes farm bill with changes for gas , groceries and farmers",
+      "url": "https://www.wmur.com/article/congress-passes-farm-bill-with-changes-for-gas-groceries-and-farmers/74747176",
+      "domain": "wmur.com",
       "country": "United States",
       "published": "2026-12-19T01:00:00+00:00"
      },
      {
-      "title": "Argentina advances sovereignty bill over disputed islands , but critics warn of political crackdown",
-      "url": "http://www.theuknews.com/news/279512037/argentina-advances-sovereignty-bill-over-disputed-islands-but-critics-warn-of-political-crackdown",
-      "domain": "theuknews.com",
-      "country": "United Kingdom",
-      "published": "2026-12-19T01:00:00+00:00"
-     },
-     {
-      "title": "Gold Carried Ghana Through the Oil Shock . The Harder Test Starts Now – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/19/gold-carried-ghana-through-the-oil-shock-the-harder-test-starts-now-2/",
-      "domain": "ghanamma.com",
-      "country": "Ghana",
-      "published": "2026-12-19T01:00:00+00:00"
-     },
-     {
-      "title": "Senate Passes Massive Farm Bill in Year - End Rush",
-      "url": "https://www.thefiscaltimes.com:443/newsletter/20261218-Senate-Passes-Massive-Farm-Bill-Year-End-Rush",
-      "domain": "thefiscaltimes.com",
+      "title": "Texas farmers and ranchers relieved after Congress passes new farm bill",
+      "url": "https://www.ksat.com/news/texas/2026/12/18/texas-farmers-and-ranchers-relieved-after-congress-passes-new-farm-bill/",
+      "domain": "ksat.com",
       "country": "United States",
       "published": "2026-12-19T01:00:00+00:00"
      },
      {
-      "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
-      "url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281",
-      "domain": "channelnewsasia.com",
+      "title": "Farm bill passes , providing much - needed help to Texas farmers",
+      "url": "https://www.texastribune.org/2026/12/18/texas-farm-bill-approved-congress/",
+      "domain": "texastribune.org",
       "country": "United States",
-      "published": "2026-12-19T01:00:00+00:00"
-     },
-     {
-      "title": "World News : Ukraine strike damages vital Crimean bridge ahead of holiday ceasefires",
-      "url": "https://www.gdnonline.com:443/Details/1416277",
-      "domain": "gdnonline.com",
-      "country": "United States",
-      "published": "2026-12-19T01:00:00+00:00"
-     },
-     {
-      "title": "Analysis : Stuck at the top : Indonesia inflexible airfares - Academia",
-      "url": "http://www.thejakartapost.com/opinion/2026/12/19/analysis-stuck-at-the-top-indonesias-inflexible-airfares",
-      "domain": "thejakartapost.com",
-      "country": "Indonesia",
-      "published": "2026-12-19T01:00:00+00:00"
-     },
-     {
-      "title": "World News : Zelenskiy presses for more US support",
-      "url": "https://www.gdnonline.com:443/Details/1416276",
-      "domain": "gdnonline.com",
-      "country": "United States",
-      "published": "2026-12-19T01:00:00+00:00"
-     },
-     {
-      "title": "Can religious devotion distract from inequality ? - Academia",
-      "url": "http://www.thejakartapost.com/opinion/2026/12/19/can-religious-devotion-distract-from-inequality",
-      "domain": "thejakartapost.com",
-      "country": "Indonesia",
-      "published": "2026-12-19T01:00:00+00:00"
-     }
-    ],
-    "transporte_maritimo": [
-     {
-      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
-      "url": "http://www.dailyadvance.com/news/national/jordan-executes-9-including-3-convicted-in-church-attack-and-other-mideast-news/article_27472910-801d-5663-aa28-a26172755fb4.html",
-      "domain": "dailyadvance.com",
-      "country": "United States",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "Cinema Vérité 2026 : Iranian documentaries bring stories of war , resilience and humanity to light",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/16/783339/cinema-verit%C3%A9-announces-winners-honoring-documentaries-on-war-identity-and-human-resilience",
-      "domain": "presstv.co.uk",
-      "country": "",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "No Pinoy seafarer on ship attacked in Arabian Gulf",
-      "url": "https://www.philstar.com/nation/2026/12/21/2578109/no-pinoy-seafarer-ship-attacked-arabian-gulf",
-      "domain": "philstar.com",
-      "country": "Philippines",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "Iran says 2 oil tankers hit sea mines in Strait of Hormuz",
-      "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-in-strait-of-hormuz/4165340",
-      "domain": "aa.com.tr",
-      "country": "Turkey",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
-      "url": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/",
-      "domain": "wral.com",
-      "country": "United States",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "Drum - Tidbit - Post Courier",
-      "url": "https://www.postcourier.com.pg/drum21-12-26/",
-      "domain": "postcourier.com.pg",
-      "country": "Papua New Guinea",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "Arab News | Pakistani PM to visit Oman on Monday",
-      "url": "https://www.arabnews.com/middle-east/pakistani-pm-to-visit-oman-on-monday-3017169",
-      "domain": "arabnews.com",
-      "country": "Saudi Arabia",
-      "published": "2026-12-20T12:15:00+00:00"
-     },
-     {
-      "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
-      "url": "https://www.thereporterethiopia.com/54105/",
-      "domain": "thereporterethiopia.com",
-      "country": "Ethiopia",
-      "published": "2026-12-19T08:30:00+00:00"
-     },
-     {
-      "title": "Snoop Dogg and Roc Nation Lenny S . Join South Florida Rap Film  Savage Land as Executive Producers",
-      "url": "https://v1019.com/2026/12/18/snoop-dogg-and-roc-nations-lenny-s-join-south-florida-rap-film-savage-lands-as-executive-producers/",
-      "domain": "v1019.com",
-      "country": "United States",
-      "published": "2026-12-19T01:00:00+00:00"
-     },
-     {
-      "title": "World News : Call for safe passage of commercial ships",
-      "url": "https://www.gdnonline.com:443/Details/1416263",
-      "domain": "gdnonline.com",
-      "country": "United States",
-      "published": "2026-12-19T01:00:00+00:00"
-     },
-     {
-      "title": "Analysis : Stuck at the top : Indonesia inflexible airfares - Academia",
-      "url": "http://www.thejakartapost.com/opinion/2026/12/19/analysis-stuck-at-the-top-indonesias-inflexible-airfares",
-      "domain": "thejakartapost.com",
-      "country": "Indonesia",
       "published": "2026-12-19T01:00:00+00:00"
      }
     ],
@@ -406,13 +217,98 @@
       "country": "India",
       "published": "2026-12-19T01:00:00+00:00"
      }
+    ],
+    "economia_mundial": [
+     {
+      "title": "Avengers : Doomsday  Leads Biggest Box Office Weekend Ever With $975 Million Global Opening",
+      "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/",
+      "domain": "thewrap.com",
+      "country": "United States",
+      "published": "2026-12-20T17:45:00+00:00"
+     },
+     {
+      "title": "Chinese assets becoming a must - have for global investors , says HKEX CEO",
+      "url": "http://www.chinanationalnews.com/news/279515032/chinese-assets-becoming-a-must-have-for-global-investors-says-hkex-ceo",
+      "domain": "chinanationalnews.com",
+      "country": "China",
+      "published": "2026-12-20T17:45:00+00:00"
+     },
+     {
+      "title": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/20/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-125/",
+      "domain": "ghanamma.com",
+      "country": "Ghana",
+      "published": "2026-12-20T17:45:00+00:00"
+     },
+     {
+      "title": "Drum - Tidbit - Post Courier",
+      "url": "https://www.postcourier.com.pg/drum21-12-26/",
+      "domain": "postcourier.com.pg",
+      "country": "Papua New Guinea",
+      "published": "2026-12-20T17:45:00+00:00"
+     },
+     {
+      "title": "Supreme Court ruling on Kalshi sports betting likely to come in June",
+      "url": "https://fortune.com/2026/12/20/kalshi-supreme-court/",
+      "domain": "fortune.com",
+      "country": "United States",
+      "published": "2026-12-20T17:45:00+00:00"
+     },
+     {
+      "title": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/20/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-103/",
+      "domain": "ghanamma.com",
+      "country": "Ghana",
+      "published": "2026-12-20T12:15:00+00:00"
+     },
+     {
+      "title": "2026 Year in Review : 10 Major US Visa and Immigration Changes Impacting Indians",
+      "url": "https://www.siliconindia.com/article/2026-year-in-review-10-major-us-visa-and-immigration-changes-impacting-indians-nid-243529-cid-106.html",
+      "domain": "siliconindia.com",
+      "country": "India",
+      "published": "2026-12-19T08:30:00+00:00"
+     },
+     {
+      "title": "Bipartisan No Betting on Patients Act Would Ban Wagers on Clinical Trials and FDA Drug Approval Decisions",
+      "url": "https://www.medicaldaily.com/no-betting-patients-act-clinical-trial-fda-bets-482560",
+      "domain": "medicaldaily.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "U . S . stocks end week on high , Nasdaq jumps 468 points",
+      "url": "http://www.pakistantelegraph.com/news/279512269/u-s-stocks-end-week-on-high-nasdaq-jumps-468-points",
+      "domain": "pakistantelegraph.com",
+      "country": "Pakistan",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Senate Passes Massive Farm Bill in Year - End Rush",
+      "url": "https://www.thefiscaltimes.com:443/newsletter/20261218-Senate-Passes-Massive-Farm-Bill-Year-End-Rush",
+      "domain": "thefiscaltimes.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "Artdaily - The First Art Newspaper on the Net",
+      "url": "https://artdaily.com/?date=12/19/2026",
+      "domain": "artdaily.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     },
+     {
+      "title": "US stocks close higher for third day but Micron weighs on chip rally",
+      "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
+      "domain": "channelnewsasia.com",
+      "country": "United States",
+      "published": "2026-12-19T01:00:00+00:00"
+     }
     ]
    },
    "errors": {
-    "commodities_agricolas": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "comercio_internacional": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "economia_mundial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
+    "geopolitica": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "transporte_maritimo": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
    }
   }
  }
