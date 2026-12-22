@@ -1,7 +1,7 @@
 {
  "nhc": {
   "ok": true,
-  "at": "2026-12-21T20:42:22-06:00",
+  "at": "2026-12-22T04:20:53-06:00",
   "data": {
    "storms": [],
    "url": "https://www.nhc.noaa.gov/"
@@ -9,7 +9,7 @@
  },
  "enso": {
   "ok": true,
-  "at": "2026-12-21T20:42:22-06:00",
+  "at": "2026-12-22T04:20:53-06:00",
   "data": {
    "status": "El Ni&ntilde;o Advisory &nbsp;",
    "synopsis_en": "&nbsp; A strong-to-very strong El Ni&ntilde;o is likely through January-March 2027 (remaining greater than an 81&#37; chance), before weakening through the Northern Hemisphere spring.",
@@ -18,10 +18,122 @@
  },
  "news": {
   "ok": true,
-  "at": "2026-12-21T20:42:22-06:00",
+  "at": "2026-12-22T04:20:53-06:00",
   "data": {
    "raw": {
-    "commodities_agricolas": [
+    "energia": [
+     {
+      "title": "What rural hospitals can teach mines and industry about power",
+      "url": "https://www.esi-africa.com/industry-sectors/asset-maintenance/what-rural-hospitals-teach-mines-industry-about-power/",
+      "domain": "esi-africa.com",
+      "country": "South Africa",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "Victorian gas ban overturned : Coalition scraps Labor push for home electrification in new builds",
+      "url": "https://www.smh.com.au/politics/victoria/coalition-scraps-gas-bans-as-critics-warn-of-rising-energy-bills-20261222-p61o54.html",
+      "domain": "smh.com.au",
+      "country": "Australia",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "Mozambique Court Orders Galp to Pay US$176m",
+      "url": "https://www.riotimesonline.com/mozambique-court-orders-galp-pay-tax-175-million-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "Oil Prices Slip as Saudi Crude Exports Hit an Eight - Month High",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
+      "domain": "oilprice.com",
+      "country": "United States",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "Smith : Not only fossil fuels",
+      "url": "https://www.rutlandherald.com/opinion/commentary/smith-not-only-fossil-fuels/article_2c395064-6039-5647-9f14-8a8ed9ecfaa0.html",
+      "domain": "rutlandherald.com",
+      "country": "United States",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "From Iran war to Trump - Xi - Putin talks : How geopolitics shaped 2026 globally",
+      "url": "https://www.business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
+      "domain": "business-standard.com",
+      "country": "India",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "EU Approaches Christmas With Half - Empty Gas Reserves - GIE",
+      "url": "https://sputnikglobe.com/20261222/eu-approaches-christmas-with-half-empty-gas-reserves---gie-1125284736.html",
+      "domain": "sputnikglobe.com",
+      "country": "",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "Currency Check | Rupee opens marginally lower at 92 . 43 per dollar ; Asian peers mixed",
+      "url": "https://www.moneycontrol.com/news/currency/currency-check-rupee-opens-marginally-lower-at-92-43-per-dollar-asian-peers-mixed-14108558.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "Vote : What was Utah top storyline in 2026 ?",
+      "url": "https://www.ksl.com:443/article/51653150/vote-what-was-utahs-top-storyline-in-2026",
+      "domain": "ksl.com",
+      "country": "United States",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "Ringgit opens higher against US dollar on sustained demand",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/ringgit-opens-higher-against-us-dollar-on-sustained-demand",
+      "domain": "freemalaysiatoday.com",
+      "country": "Malaysia",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "GIFT Nifty gains , signals mildly positive start for Sensex , Nifty ; Asian markets fall , Brent above $90",
+      "url": "https://www.moneycontrol.com/news/business/markets/gift-nifty-gains-signals-mildly-positive-start-for-sensex-nifty-asian-markets-fall-brent-above-90-14108832.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "EIG MidOcean Energy Completes Acquisition of Additional Gorgon LNG Interest from JERA",
+      "url": "https://torontosun.com/press-releases/business-wire/eigs-midocean-energy-completes-acquisition-of-additional-gorgon-lng-interest-from-jera/",
+      "domain": "torontosun.com",
+      "country": "Canada",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "2026 : When Net Zero Met Reality and Lost - Watts Up With That ?",
+      "url": "https://wattsupwiththat.com/2026/12/21/2026-when-net-zero-met-reality-and-lost/",
+      "domain": "wattsupwiththat.com",
+      "country": "United States",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "From Theft To Money Laundering : How Organized Crime Exploits Latin America Fuel Industry - Analysis",
+      "url": "https://www.eurasiareview.com/22122026-from-theft-to-money-laundering-how-organized-crime-exploits-latin-americas-fuel-industry-analysis/",
+      "domain": "eurasiareview.com",
+      "country": "United States",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "Big business bets on India 55 - tonne electric truck market",
+      "url": "https://www.moneycontrol.com/automobile/big-business-bets-on-india-s-55-tonne-electric-truck-market-article-14108515.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "EIG MidOcean Energy Completes Acquisition of Additional Gorgon LNG Interest from JERA",
+      "url": "https://www.elliotlakestandard.ca/press-releases/business-wire/eigs-midocean-energy-completes-acquisition-of-additional-gorgon-lng-interest-from-jera/",
+      "domain": "elliotlakestandard.ca",
+      "country": "Canada",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
      {
       "title": "Plantation stocks could rise on higher palm oil prices",
       "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/plantation-stocks-could-rise-higher-palm-oil-prices-2027-regulatory-risks-loom",
@@ -30,238 +142,17 @@
       "published": "2026-12-22T01:15:00+00:00"
      },
      {
-      "title": "Farmers pleased to see Farm Bill on president desk for first time in eight years",
-      "url": "https://www.sdpb.org/politics/2026-12-21/farmers-pleased-to-see-farm-bill-on-presidents-desk-for-first-time-in-eight-years",
-      "domain": "sdpb.org",
+      "title": "Eddie Murphy and Dan Aykroyd Got Rich Shorting Orange Juice Futures in Trading Places . Here How the Trade Really Works",
+      "url": "https://247wallst.com/investing/2026/12/21/eddie-murphy-and-dan-aykroyd-got-rich-shorting-orange-juice-futures-in-trading-places-heres-how-the-trade-really-works/",
+      "domain": "247wallst.com",
       "country": "United States",
       "published": "2026-12-22T01:15:00+00:00"
      },
      {
-      "title": "Chestnut demand leads more U . S . farmer to grow the nut",
-      "url": "https://www.wglt.org/2026-12-21/chestnuts-midwest-farmers-demand-up",
-      "domain": "wglt.org",
-      "country": "United States",
-      "published": "2026-12-21T13:15:00+00:00"
-     },
-     {
-      "title": "Farm bill brings back beef origin labels , delays SNAP changes",
-      "url": "http://www.bangladeshsun.com/news/279513765/farm-bill-brings-back-beef-origin-labels-delays-snap-changes",
-      "domain": "bangladeshsun.com",
-      "country": "Bangladesh",
-      "published": "2026-12-21T13:15:00+00:00"
-     },
-     {
-      "title": "Best stocking stuffers for cats",
-      "url": "https://www.orlandosentinel.com/2026/12/21/best-stocking-stuffers-for-cats-2/",
-      "domain": "orlandosentinel.com",
-      "country": "United States",
-      "published": "2026-12-21T13:15:00+00:00"
-     },
-     {
-      "title": "Farm bill brings back beef origin labels , delays SNAP changes",
-      "url": "http://www.heraldglobe.com/news/279513765/farm-bill-brings-back-beef-origin-labels-delays-snap-changes",
-      "domain": "heraldglobe.com",
-      "country": "United States",
-      "published": "2026-12-21T13:15:00+00:00"
-     },
-     {
-      "title": "Supreme Court ruling on Kalshi sports betting likely to come in June",
-      "url": "https://fortune.com/2026/12/20/kalshi-supreme-court/",
-      "domain": "fortune.com",
-      "country": "United States",
-      "published": "2026-12-20T17:45:00+00:00"
-     }
-    ],
-    "comercio_internacional": [
-     {
-      "title": "Will South - east Asia currencies find relief in 2027 after bruising year under greenback heat ?",
-      "url": "https://www.businesstimes.com.sg/international/asean/will-south-east-asias-currencies-find-relief-2027-after-bruising-year-under-greenbacks-heat",
+      "title": "Gold holds loss as crude rally revives inflation risks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-loss-rally-crude-oil-revives-inflation-risks",
       "domain": "businesstimes.com.sg",
       "country": "Singapore",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "U . S . FDA Approves Intravenous ENTYVIO® ( vedolizumab ) as First and Only Gut - Focused Treatment for Pediatric Moderately to Severely Active Ulcerative Colitis and Crohn Disease",
-      "url": "https://www.standard-freeholder.com/press-releases/business-wire/u-s-fda-approves-intravenous-entyvio-vedolizumab-as-first-and-only-gut-focused-treatment-for-pediatric-moderately-to-severely-active-ulcerative-colitis-and-crohns-disease/",
-      "domain": "standard-freeholder.com",
-      "country": "Canada",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "India triple FTA : Time to seize the opportunities - The HinduBusinessLine",
-      "url": "https://www.thehindubusinessline.com/opinion/indias-triple-fta-time-to-seize-the-opportunities/article71841128.ece",
-      "domain": "thehindubusinessline.com",
-      "country": "India",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "U . S . FDA Approves Intravenous ENTYVIO® ( vedolizumab ) as First and Only Gut - Focused Treatment for Pediatric Moderately to Severely Active Ulcerative Colitis and Crohn Disease",
-      "url": "https://www.thesudburystar.com/press-releases/business-wire/u-s-fda-approves-intravenous-entyvio-vedolizumab-as-first-and-only-gut-focused-treatment-for-pediatric-moderately-to-severely-active-ulcerative-colitis-and-crohns-disease/",
-      "domain": "thesudburystar.com",
-      "country": "Canada",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "U . S . FDA Approves Intravenous ENTYVIO® ( vedolizumab ) as First and Only Gut - Focused Treatment for Pediatric Moderately to Severely Active Ulcerative Colitis and Crohn Disease",
-      "url": "https://www.timminspress.com/press-releases/business-wire/u-s-fda-approves-intravenous-entyvio-vedolizumab-as-first-and-only-gut-focused-treatment-for-pediatric-moderately-to-severely-active-ulcerative-colitis-and-crohns-disease/",
-      "domain": "timminspress.com",
-      "country": "Canada",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "Schumer races to visit all 62 counties in NY in 2026",
-      "url": "https://www.dailygazette.com/hv360/cjfund/political/schumer-62-counties-new-york-senate-montgomery-fulton/article_f5bb9bfb-19be-4eb7-a931-893938c9e186.html",
-      "domain": "dailygazette.com",
-      "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "Telix to Present at 2027 J . P . Morgan Healthcare Conference – Thailand Business News",
-      "url": "https://www.thailand-business-news.com/pr-news/telix-to-present-at-2027-j-p-morgan-healthcare-conference",
-      "domain": "thailand-business-news.com",
-      "country": "Thailand",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "U . S . FDA Approves Intravenous ENTYVIO® ( vedolizumab ) as First and Only Gut - Focused Treatment for Pediatric Moderately to Severely Active Ulcerative Colitis and Crohn Disease",
-      "url": "https://edmontonsun.com/press-releases/business-wire/u-s-fda-approves-intravenous-entyvio-vedolizumab-as-first-and-only-gut-focused-treatment-for-pediatric-moderately-to-severely-active-ulcerative-colitis-and-crohns-disease/",
-      "domain": "edmontonsun.com",
-      "country": "Canada",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "Cuban Canadians urge Ottawa to do more to tackle suffering in the Caribbean nation",
-      "url": "https://lethbridgeherald.com/news/national-news/2026/12/21/cuban-canadians-urge-ottawa-to-do-more-to-tackle-suffering-in-the-caribbean-nation/",
-      "domain": "lethbridgeherald.com",
-      "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "DynaRep Shipping Consultants Appointed Exclusive Representative of Ocean Group Harbour Towing Services in British Columbia for Greece and Cyprus",
-      "url": "https://www.hellenicshippingnews.com/dynarep-shipping-consultants-appointed-exclusive-representative-of-ocean-groups-harbour-towing-services-in-british-columbia-for-greece-and-cyprus/",
-      "domain": "hellenicshippingnews.com",
-      "country": "China",
-      "published": "2026-12-21T23:15:00+00:00"
-     },
-     {
-      "title": "U . S . FDA Approves Intravenous ENTYVIO® ( vedolizumab ) as First and Only Gut - Focused Treatment for Pediatric Moderately to Severely Active Ulcerative Colitis and Crohn Disease",
-      "url": "https://www.elliotlakestandard.ca/press-releases/business-wire/u-s-fda-approves-intravenous-entyvio-vedolizumab-as-first-and-only-gut-focused-treatment-for-pediatric-moderately-to-severely-active-ulcerative-colitis-and-crohns-disease/",
-      "domain": "elliotlakestandard.ca",
-      "country": "Canada",
-      "published": "2026-12-21T23:15:00+00:00"
-     },
-     {
-      "title": "Farm bill brings back beef origin labels , delays SNAP changes",
-      "url": "http://www.bangladeshsun.com/news/279513765/farm-bill-brings-back-beef-origin-labels-delays-snap-changes",
-      "domain": "bangladeshsun.com",
-      "country": "Bangladesh",
-      "published": "2026-12-21T13:15:00+00:00"
-     },
-     {
-      "title": "EU at  final stage  on India - Pakistan competing applications for GI status for Basmati rice",
-      "url": "http://www.heraldglobe.com/news/279516617/eu-at-final-stage-on-india-pakistan-competing-applications-for-gi-status-for-basmati-rice",
-      "domain": "heraldglobe.com",
-      "country": "United States",
-      "published": "2026-12-21T13:15:00+00:00"
-     },
-     {
-      "title": "India and EU deepen research ties with Horizon Europe deal",
-      "url": "https://thepienews.com/india-and-eu-deepen-research-ties-with-horizon-europe-deal/",
-      "domain": "thepienews.com",
-      "country": "United Kingdom",
-      "published": "2026-12-21T13:15:00+00:00"
-     },
-     {
-      "title": "Krispy Kreme Completes Canada Refranchising , Advancing Capital - Light Growth Strategy",
-      "url": "https://www.nugget.ca/press-releases/business-wire/krispy-kreme-completes-canada-refranchising-advancing-capital-light-growth-strategy/",
-      "domain": "nugget.ca",
-      "country": "Canada",
-      "published": "2026-12-21T13:15:00+00:00"
-     },
-     {
-      "title": "Farm bill brings back beef origin labels , delays SNAP changes",
-      "url": "http://www.heraldglobe.com/news/279513765/farm-bill-brings-back-beef-origin-labels-delays-snap-changes",
-      "domain": "heraldglobe.com",
-      "country": "United States",
-      "published": "2026-12-21T13:15:00+00:00"
-     },
-     {
-      "title": "Non - tariff barriers Sri Lankan agricultural exporters face in India",
-      "url": "https://www.ft.lk/columns/Non-tariff-barriers-Sri-Lankan-agricultural-exporters-face-in-India/4-801808",
-      "domain": "ft.lk",
-      "country": "Sri Lanka",
-      "published": "2026-12-21T06:15:00+00:00"
-     },
-     {
-      "title": "India Holds Just 1 % Of Canada $550 Billion Market",
-      "url": "https://www.rediff.com/business/interview/india-holds-just-1-of-canadas-550-billion-market/20261221.htm",
-      "domain": "rediff.com",
-      "country": "India",
-      "published": "2026-12-21T06:15:00+00:00"
-     },
-     {
-      "title": "Retail flow moderation can trigger market volatility : Sandip Bansal",
-      "url": "https://www.business-standard.com/markets/news/retail-flow-moderation-can-trigger-market-volatility-sandip-bansal-ask-investment-managers-126122100161_1.html",
-      "domain": "business-standard.com",
-      "country": "India",
-      "published": "2026-12-21T06:15:00+00:00"
-     },
-     {
-      "title": "40 tonnes of biscuits from Varanasi to Oman in a month : PM Modi explains the power of trade deals",
-      "url": "https://www.businesstoday.in/india/story/40-tonnes-of-biscuits-from-varanasi-to-oman-in-a-month-pm-modi-explains-the-power-of-trade-deals-574591-2026-12-20",
-      "domain": "businesstoday.in",
-      "country": "India",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "India concludes 2026 BRICS Chairship , formally hands over gavel to China for 2027 at Jaipur Sherpa meet",
-      "url": "http://www.taiwansun.com/news/279514795/india-concludes-2026-brics-chairship-formally-hands-over-gavel-to-china-for-2027-at-jaipur-sherpa-meet",
-      "domain": "taiwansun.com",
-      "country": "China",
-      "published": "2026-12-20T12:15:00+00:00"
-     },
-     {
-      "title": "Non - U . S . exports soar as Canada works to diversify its global trade tries",
-      "url": "https://www.niagarafallsreview.ca/business/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_002124d2-596e-5da4-86b3-cd93591f980e.html",
-      "domain": "niagarafallsreview.ca",
-      "country": "Canada",
-      "published": "2026-12-20T12:15:00+00:00"
-     },
-     {
-      "title": "MKP condemns NERSA 2027 / 28 electricity tariff hikes",
-      "url": "https://www.politicsweb.co.za/news/mkp-condemns-nersas-2027-28-electricity-tariff-hikes",
-      "domain": "politicsweb.co.za",
-      "country": "South Africa",
-      "published": "2026-12-20T12:15:00+00:00"
-     },
-     {
-      "title": "India concludes 2026 BRICS Chairship , formally hands over gavel to China for 2027 at Jaipur Sherpa meet",
-      "url": "http://www.japanherald.com/news/279514795/india-concludes-2026-brics-chairship-formally-hands-over-gavel-to-china-for-2027-at-jaipur-sherpa-meet",
-      "domain": "japanherald.com",
-      "country": "Japan",
-      "published": "2026-12-20T12:15:00+00:00"
-     },
-     {
-      "title": "Canada - Brazil - Mexico partnership puts very different players on 1 team",
-      "url": "https://www.cbc.ca/news/politics/carney-sheinbaum-lula-carney-analysis-9.7466437",
-      "domain": "cbc.ca",
-      "country": "Canada",
-      "published": "2026-12-20T12:15:00+00:00"
-     }
-    ],
-    "economia_mundial": [
-     {
-      "title": "U . S . stock markets kick off new week with moderate gains",
-      "url": "http://www.austinglobe.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-      "domain": "austinglobe.com",
-      "country": "United States",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "How to get your retirement buckets ready for 2027",
-      "url": "https://wnax.com/news/030030-how-to-get-your-retirement-buckets-ready-for-2027/",
-      "domain": "wnax.com",
-      "country": "United States",
       "published": "2026-12-22T01:15:00+00:00"
      },
      {
@@ -269,13 +160,6 @@
       "url": "https://www.businesstimes.com.sg/international/asean/will-south-east-asias-currencies-find-relief-2027-after-bruising-year-under-greenbacks-heat",
       "domain": "businesstimes.com.sg",
       "country": "Singapore",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "Govt economic recovery is reaching ordinary Ghanaians – Tamakloe – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/22/govts-economic-recovery-is-reaching-ordinary-ghanaians-tamakloe-25/",
-      "domain": "ghanamma.com",
-      "country": "Ghana",
       "published": "2026-12-22T01:15:00+00:00"
      },
      {
@@ -286,185 +170,80 @@
       "published": "2026-12-22T01:15:00+00:00"
      },
      {
-      "title": "Nasdaq climbs 129 points Monday in hesitant start to new week",
-      "url": "http://www.myanmarnews.net/news/279517465/nasdaq-climbs-129-points-monday-in-hesitant-start-to-new-week",
-      "domain": "myanmarnews.net",
-      "country": "Myanmar",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "U . S . stock markets kick off new week with moderate gains",
-      "url": "http://www.philippinetimes.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-      "domain": "philippinetimes.com",
-      "country": "Philippines",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "Canadian Goldfields Closes Upsized Private Placement Financing",
-      "url": "https://www.thesudburystar.com/press-releases/globe-newswire/canadian-goldfields-closes-upsized-private-placement-financing/",
-      "domain": "thesudburystar.com",
-      "country": "Canada",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "BT BIG STORY | From a $7 . 3 bn valuation to default days : What ailing Ola Consumer ?",
-      "url": "https://www.businesstoday.in/auto/story/bt-big-story-from-a-7-3-bn-valuation-to-default-days-whats-ailing-ola-consumer-574857-2026-12-21",
-      "domain": "businesstoday.in",
-      "country": "India",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "U . S . stock markets kick off new week with moderate gains",
-      "url": "http://www.argentinastar.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-      "domain": "argentinastar.com",
-      "country": "Argentina",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/22/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-251/",
-      "domain": "ghanamma.com",
-      "country": "Ghana",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "U . S . stock markets kick off new week with moderate gains",
-      "url": "http://www.northkoreatimes.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-      "domain": "northkoreatimes.com",
-      "country": "North Korea",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "Canadian Goldfields Closes Upsized Private Placement Financing",
-      "url": "https://www.standard-freeholder.com/press-releases/globe-newswire/canadian-goldfields-closes-upsized-private-placement-financing/",
-      "domain": "standard-freeholder.com",
-      "country": "Canada",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "Banner Ridge Fund Raises $1 . 26B for Credit Strategy",
-      "url": "https://ventureburn.com/banner-ridge-raises-126b-opportunistic-credit-fund/",
-      "domain": "ventureburn.com",
-      "country": "South Africa",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
-      "url": "https://www.thesudburystar.com/press-releases/pr-newswire/bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/",
-      "domain": "thesudburystar.com",
-      "country": "Canada",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
-      "url": "https://www.standard-freeholder.com/press-releases/pr-newswire/bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/",
-      "domain": "standard-freeholder.com",
-      "country": "Canada",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "U . S exporters face compounding headwinds",
-      "url": "https://www.marketplace.org/story/2026/12/21/its-a-tough-time-to-be-an-american-exporter",
-      "domain": "marketplace.org",
+      "title": "DOE invokes wartime powers to spend millions on refining capacity",
+      "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4842105/energy-department-invokes-wartime-powers-spend-millions-refining-capacity/",
+      "domain": "washingtonexaminer.com",
       "country": "United States",
       "published": "2026-12-22T01:15:00+00:00"
      },
      {
-      "title": "U . S . stock markets kick off new week with moderate gains",
-      "url": "http://www.dallassun.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-      "domain": "dallassun.com",
+      "title": "NNPC Targets 150 Gas Stations , 32 More CNG Facilities in Q1 2027 – THISDAYLIVE",
+      "url": "https://www.thisdaylive.com/2026/12/22/nnpc-targets-150-gas-stations-32-more-cng-facilities-in-q1-2027/",
+      "domain": "thisdaylive.com",
+      "country": "Nigeria",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "Pomerantz Law Firm Announces The Filing of a Class Action Against Caterpillar ...",
+      "url": "https://www.pr-inside.com/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-caterpillar-r5255982.htm",
+      "domain": "pr-inside.com",
       "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
+      "published": "2026-12-22T01:15:00+00:00"
      },
      {
-      "title": "Gold vs . the Dollar : The Tug - of - War of the Century",
-      "url": "https://www.wealthdaily.com/gold-vs-the-dollar-the-tug-of-war-of-the-century/",
-      "domain": "wealthdaily.com",
+      "title": "2027 Mitsubishi Pajero review",
+      "url": "http://www.racv.com.au/royalauto/car-reviews/mitsubishi/2027-mitsubishi-pajero-review.html",
+      "domain": "racv.com.au",
+      "country": "Australia",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "Iran gas shortage forces third nationwide shutdown of offices and schools",
+      "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
+      "domain": "foxnews.com",
       "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
+      "published": "2026-12-22T01:15:00+00:00"
      },
      {
-      "title": "U . S . stock markets kick off new week with moderate gains",
-      "url": "http://www.africaleader.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-      "domain": "africaleader.com",
-      "country": "South Africa",
-      "published": "2026-12-21T23:30:00+00:00"
+      "title": "Local Refineries Get 82 % of Crude Intake as Dangote Cuts Imported Oil by 47 % – THISDAYLIVE",
+      "url": "https://www.thisdaylive.com/2026/12/22/local-refineries-get-82-of-crude-intake-as-dangote-cuts-imported-oil-by-47/",
+      "domain": "thisdaylive.com",
+      "country": "Nigeria",
+      "published": "2026-12-22T01:15:00+00:00"
      },
      {
-      "title": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
-      "url": "https://www.timminspress.com/press-releases/pr-newswire/bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/",
-      "domain": "timminspress.com",
-      "country": "Canada",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "Homebuilder land strategy in 2027 ; why re - trading options is back",
-      "url": "https://www.housingwire.com/articles/homebuilder-land-retrade-options/",
-      "domain": "housingwire.com",
+      "title": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Big-Oil-Resists-Spending-Spree-Despite-Record-2026-Windfall.html",
+      "domain": "oilprice.com",
       "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
+      "published": "2026-12-22T01:15:00+00:00"
      },
      {
-      "title": "Azamara Quest Sets the Stage for Cruise Line Future",
-      "url": "https://www.travelmarketreport.com/cruises/articles/azamara-quest-sets-the-stage-for-cruise-lines-future",
-      "domain": "travelmarketreport.com",
+      "title": "TURNING AFRICA US INVESTMENT MOMENTUM INTO LASTING PROSPERITY – THISDAYLIVE",
+      "url": "https://www.thisdaylive.com/2026/12/22/turning-africas-us-investment-momentum-into-lasting-prosperity/",
+      "domain": "thisdaylive.com",
+      "country": "Nigeria",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "Saudi Arabia Overtakes Russia as China Top Oil Supplier in November",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html",
+      "domain": "oilprice.com",
       "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "GasBuddy : Gas prices continue to fall in Wyoming , across the country",
+      "url": "http://www.wyomingnews.com/news/local_news/gasbuddy-gas-prices-continue-to-fall-in-wyoming-across-the-country/article_17804d84-18b2-4363-b099-67ed7327ca8e.html",
+      "domain": "wyomingnews.com",
+      "country": "United States",
+      "published": "2026-12-22T01:15:00+00:00"
      },
      {
       "title": "Stock market news : U . S . stocks roll to another gain",
       "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
       "domain": "bnnbloomberg.ca",
       "country": "Canada",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "If a Stock Market Crash Is Coming , Warren Buffett Said This Is the No . 1 Move Investors Should Make",
-      "url": "https://www.fool.com/investing/2026/12/21/if-a-stock-market-crash-is-coming-warren-buffett-said-this-is-the-no-1-move-investors-should-make/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "If a Stock Market Crash Is Coming , Warren Buffett Said This Is the No . 1 Move Investors Should Make",
-      "url": "https://www.aol.com/articles/stock-market-crash-coming-warren-222001000.html",
-      "domain": "aol.com",
-      "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "Thailand Pushes Higher - Value Industry and ASEAN Trade as Growth Cools – Thailand Business News",
-      "url": "https://www.thailand-business-news.com/business/345222-thailand-pushes-higher-value-industry-and-asean-trade-as-growth-cools",
-      "domain": "thailand-business-news.com",
-      "country": "Thailand",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
-      "url": "https://edmontonsun.com/press-releases/pr-newswire/bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/",
-      "domain": "edmontonsun.com",
-      "country": "Canada",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "U . S . stock markets kick off new week with moderate gains",
-      "url": "http://www.japanherald.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-      "domain": "japanherald.com",
-      "country": "Japan",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "Govt economic recovery is reaching ordinary Ghanaians – Tamakloe – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/21/govts-economic-recovery-is-reaching-ordinary-ghanaians-tamakloe-18/",
-      "domain": "ghanamma.com",
-      "country": "Ghana",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/21/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-244/",
-      "domain": "ghanamma.com",
-      "country": "Ghana",
       "published": "2026-12-21T23:30:00+00:00"
      },
      {
@@ -475,69 +254,424 @@
       "published": "2026-12-21T23:30:00+00:00"
      },
      {
-      "title": "U . S . stock markets kick off new week with moderate gains",
-      "url": "http://www.newyorktelegraph.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-      "domain": "newyorktelegraph.com",
-      "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
+      "title": "Crude oil settles higher at $81 . 67 . Buyers maintain the technical advantage .",
+      "url": "https://investinglive.com/commodities/crude-oil-settles-higher-at-81-67-buyers-maintain-the-technical-advantage/",
+      "domain": "investinglive.com",
+      "country": "",
+      "published": "2026-12-21T23:15:00+00:00"
      },
      {
-      "title": "Solstice Advanced Materials Takes Legal Action to Block Allegedly Patent - Infringing Refrigerant Imports into U . S .",
-      "url": "https://www.prnewswire.com/news-releases/solstice-advanced-materials-takes-legal-action-to-block-allegedly-patent-infringing-refrigerant-imports-into-us-302973181.html",
-      "domain": "prnewswire.com",
-      "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
+      "title": "Recap 2026 : Gulf war nearly triples LNG bunker prices before late - year retreat | Hellenic Shipping News Worldwide",
+      "url": "https://www.hellenicshippingnews.com/recap-2026-gulf-war-nearly-triples-lng-bunker-prices-before-late-year-retreat/",
+      "domain": "hellenicshippingnews.com",
+      "country": "China",
+      "published": "2026-12-21T23:15:00+00:00"
      },
      {
-      "title": "Tech stocks lift TSX higher , U . S . markets also rise",
-      "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/tech-stocks-lift-sptsx-composite-higher/",
-      "domain": "bnnbloomberg.ca",
-      "country": "Canada",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "Fortune Brands Innovations : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/21/fortune-brands-innovations-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "U . S . stock markets kick off new week with moderate gains",
-      "url": "http://www.ohiostandard.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-      "domain": "ohiostandard.com",
+      "title": "Jerry Summers : Sewanee Gas Pipe Line - Chattanoogan . com",
+      "url": "https://www.chattanoogan.com/2026/12/21/527578/Jerry-Summers-Sewanees-Gas-Pipe-Line.aspx",
+      "domain": "chattanoogan.com",
       "country": "United States",
       "published": "2026-12-21T23:15:00+00:00"
      },
      {
-      "title": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/21/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-243/",
-      "domain": "ghanamma.com",
-      "country": "Ghana",
+      "title": "Strait of Hormuz disruptions leave developing economies facing higher costs and slower growth in 2027",
+      "url": "https://www.hellenicshippingnews.com/strait-of-hormuz-disruptions-leave-developing-economies-facing-higher-costs-and-slower-growth-in-2027/",
+      "domain": "hellenicshippingnews.com",
+      "country": "China",
       "published": "2026-12-21T23:15:00+00:00"
      },
      {
-      "title": "Commentary : How is 2026 like 1929 ? Check worker share of the economy",
-      "url": "https://www.citizensvoice.com/2026/12/21/commentary-how-is-2026-like-1929-check-workers-share-of-the-economy/",
-      "domain": "citizensvoice.com",
+      "title": "The weakening economic case for new gas - fired power in Indonesia | Hellenic Shipping News Worldwide",
+      "url": "https://www.hellenicshippingnews.com/the-weakening-economic-case-for-new-gas-fired-power-in-indonesia/",
+      "domain": "hellenicshippingnews.com",
+      "country": "China",
+      "published": "2026-12-21T23:15:00+00:00"
+     },
+     {
+      "title": "Assembly Speaker Greta Neubauer Says Dems  Ironing Out Kink of New Policies » Urban Milwaukee",
+      "url": "https://urbanmilwaukee.com/2026/12/21/assembly-speaker-greta-neubauer-says-dems-ironing-out-kinks-of-new-policies/",
+      "domain": "urbanmilwaukee.com",
       "country": "United States",
       "published": "2026-12-21T23:15:00+00:00"
      },
      {
-      "title": "Policy Continuity On The Ballot : Why Nigeria January 2027 Election Is Testing Foreign Investors",
-      "url": "https://naija247news.com/policy-continuity-on-the-ballot-why-nigerias-january-2027-election-is-testing-foreign-investors/",
-      "domain": "naija247news.com",
-      "country": "Nigeria",
+      "title": "Hyundai Samho orders compressors for LNG trio | Hellenic Shipping News Worldwide",
+      "url": "https://www.hellenicshippingnews.com/hyundai-samho-orders-compressors-for-lng-trio/",
+      "domain": "hellenicshippingnews.com",
+      "country": "China",
       "published": "2026-12-21T23:15:00+00:00"
+     }
+    ],
+    "transporte_maritimo": [
+     {
+      "title": "Oil Prices Slip as Saudi Crude Exports Hit an Eight - Month High",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
+      "domain": "oilprice.com",
+      "country": "United States",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "Iran vows to break US naval blockade in Strait of Hormuz",
+      "url": "http://www.iranherald.com/news/279517807/iran-vows-to-break-us-naval-blockade-in-strait-of-hormuz",
+      "domain": "iranherald.com",
+      "country": "Iran",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "St . Charles Parish president calls for accountability following report of 2024 chemical release",
+      "url": "https://www.wdsu.com/article/st-charles-parish-president-calls-accountability-dow-chemical-release/74765284",
+      "domain": "wdsu.com",
+      "country": "United States",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "St . James Parish assures Christmas Eve bonfires will continue amid severe weather threat",
+      "url": "https://www.wdsu.com/article/st-james-parish-assures-christmas-eve-bonfires-will-continue-amid-severe-weather-threat-this-week/74765489",
+      "domain": "wdsu.com",
+      "country": "United States",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "From Iran war to Trump - Xi - Putin talks : How geopolitics shaped 2026 globally",
+      "url": "https://www.business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
+      "domain": "business-standard.com",
+      "country": "India",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "Ex - US Marine Extradited in China Pilot Case",
+      "url": "https://www.riotimesonline.com/ex-us-marine-daniel-duggan-extradited-china-pilot-case/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "Iran claims strike on US air defence system at Kuwait Ali Al Salem air base",
+      "url": "https://www.moneycontrol.com/world/iran-claims-strike-on-us-air-defence-system-at-kuwait-s-ali-al-salem-air-base-watch-article-14108815.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "GIFT Nifty gains , signals mildly positive start for Sensex , Nifty ; Asian markets fall , Brent above $90",
+      "url": "https://www.moneycontrol.com/news/business/markets/gift-nifty-gains-signals-mildly-positive-start-for-sensex-nifty-asian-markets-fall-brent-above-90-14108832.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "Historic Gaslamp bar flooded after downtown San Diego water main break",
+      "url": "https://www.10news.com/news/local-news/historic-gaslamp-bar-flooded-after-downtown-san-diego-water-main-break",
+      "domain": "10news.com",
+      "country": "United States",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "US approves possible sale to Saudi of ballistic missile warning , satellite communications system",
+      "url": "https://whbl.com/2026/12/21/us-approves-possible-sale-to-saudi-of-ballistic-missile-warning-satellite-communications-system/",
+      "domain": "whbl.com",
+      "country": "United States",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "St . Paul council accepts rescue grant for Fire Department without police drones",
+      "url": "https://www.insightnews.com/news/st-paul-council-accepts-rescue-grant-for-fire-department-without-police-drones/article_0ddb6089-f22b-4295-8a58-acda913a6017.html",
+      "domain": "insightnews.com",
+      "country": "United States",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "Rubio Says US Is Not Closer to Ending Iran War as Strait of Hormuz Tanker Attacks Continue",
+      "url": "https://www.military.com/rubio-says-us-is-not-closer-to-ending-iran-war-as-strait-of-hormuz-tanker-attacks-continue",
+      "domain": "military.com",
+      "country": "United States",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands",
+      "url": "https://star1025.com/news/030030-heavy-pacific-northwest-snow-snarls-christmas-travel-and-knocks-out-power-for-hundreds-of-thousands/",
+      "domain": "star1025.com",
+      "country": "United States",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "Oil steadies with vessel attacks , Trump - Eisenkot meeting in focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-steadies-vessel-attacks-trump-eisenkot-meeting-focus",
+      "domain": "businesstimes.com.sg",
+      "country": "Singapore",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Big-Oil-Resists-Spending-Spree-Despite-Record-2026-Windfall.html",
+      "domain": "oilprice.com",
+      "country": "United States",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "GasBuddy : Gas prices continue to fall in Wyoming , across the country",
+      "url": "http://www.wyomingnews.com/news/local_news/gasbuddy-gas-prices-continue-to-fall-in-wyoming-across-the-country/article_17804d84-18b2-4363-b099-67ed7327ca8e.html",
+      "domain": "wyomingnews.com",
+      "country": "United States",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
+      "url": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
+      "domain": "maritime-executive.com",
+      "country": "United States",
+      "published": "2026-12-21T23:30:00+00:00"
+     },
+     {
+      "title": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands",
+      "url": "https://981theriver.com/news/030030-heavy-pacific-northwest-snow-snarls-christmas-travel-and-knocks-out-power-for-hundreds-of-thousands/",
+      "domain": "981theriver.com",
+      "country": "United States",
+      "published": "2026-12-21T23:30:00+00:00"
+     },
+     {
+      "title": "Winter Storm Warning : More than 4 inches of snow likely starting Tuesday night",
+      "url": "https://www.postbulletin.com/news/local/winter-storm-warning-more-than-4-inches-of-snow-likely-starting-tuesday-night",
+      "domain": "postbulletin.com",
+      "country": "United States",
+      "published": "2026-12-21T23:30:00+00:00"
+     },
+     {
+      "title": "China Hengli wins 32 Maersk ship orders worth an estimated 9 trillion won | Hellenic Shipping News Worldwide",
+      "url": "https://www.hellenicshippingnews.com/chinas-hengli-wins-32-maersk-ship-orders-worth-an-estimated-9-trillion-won/",
+      "domain": "hellenicshippingnews.com",
+      "country": "China",
+      "published": "2026-12-21T23:15:00+00:00"
+     },
+     {
+      "title": "Recap 2026 : Gulf war nearly triples LNG bunker prices before late - year retreat | Hellenic Shipping News Worldwide",
+      "url": "https://www.hellenicshippingnews.com/recap-2026-gulf-war-nearly-triples-lng-bunker-prices-before-late-year-retreat/",
+      "domain": "hellenicshippingnews.com",
+      "country": "China",
+      "published": "2026-12-21T23:15:00+00:00"
+     },
+     {
+      "title": "Strait of Hormuz disruptions leave developing economies facing higher costs and slower growth in 2027",
+      "url": "https://www.hellenicshippingnews.com/strait-of-hormuz-disruptions-leave-developing-economies-facing-higher-costs-and-slower-growth-in-2027/",
+      "domain": "hellenicshippingnews.com",
+      "country": "China",
+      "published": "2026-12-21T23:15:00+00:00"
+     },
+     {
+      "title": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
+      "url": "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week/",
+      "domain": "gcaptain.com",
+      "country": "United States",
+      "published": "2026-12-21T23:15:00+00:00"
+     },
+     {
+      "title": "Two vessels struck , set ablaze in Hormuz",
+      "url": "https://www.surinametimes.com/artikel/two-vessels-struck-set-ablaze-in-hormuz",
+      "domain": "surinametimes.com",
+      "country": "Suriname",
+      "published": "2026-12-21T23:15:00+00:00"
+     },
+     {
+      "title": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands",
+      "url": "https://1370wfea.com/news/030030-heavy-pacific-northwest-snow-snarls-christmas-travel-and-knocks-out-power-for-hundreds-of-thousands/",
+      "domain": "1370wfea.com",
+      "country": "United States",
+      "published": "2026-12-21T23:15:00+00:00"
+     },
+     {
+      "title": "Houthi Militia Exploits Migrants and Marginalized Groups to Offset Manpower Shortages",
+      "url": "https://www.khabaragency.net/news257529.html",
+      "domain": "khabaragency.net",
+      "country": "Yemen",
+      "published": "2026-12-21T23:15:00+00:00"
+     },
+     {
+      "title": "Barclays doubts the 2027 oil glut and sees upside risk to its $88 Brent forecast",
+      "url": "https://investinglive.com/commodities/barclays-doubts-the-2027-oil-glut-and-sees-upside-risk-to-its-88-brent-forecast/",
+      "domain": "investinglive.com",
+      "country": "",
+      "published": "2026-12-21T23:15:00+00:00"
+     },
+     {
+      "title": "YEAR - ENDER - 2026 brings renewed war and deeper humanitarian pain to Yemen",
+      "url": "https://aa.com.tr/en/middle-east/year-ender-2026-brings-renewed-war-and-deeper-humanitarian-pain-to-yemen/4165886",
+      "domain": "aa.com.tr",
+      "country": "Turkey",
+      "published": "2026-12-21T13:15:00+00:00"
+     },
+     {
+      "title": "Protests Rock Israel as Eisenkot Leaves for Washington ; Assassination in Iran",
+      "url": "https://cbn.com/news/israel/protests-rock-israel-eisenkot-leaves-washington-assassination-iran",
+      "domain": "cbn.com",
+      "country": "United States",
+      "published": "2026-12-21T13:15:00+00:00"
+     },
+     {
+      "title": "EU should expand cooperation with Türkiye by focusing on common interests : Experts",
+      "url": "https://aa.com.tr/en/europe/eu-should-expand-cooperation-with-turkiye-by-focusing-on-common-interests-experts/4165793",
+      "domain": "aa.com.tr",
+      "country": "Turkey",
+      "published": "2026-12-21T13:15:00+00:00"
+     },
+     {
+      "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+      "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+      "domain": "cnbc.com",
+      "country": "United States",
+      "published": "2026-12-21T13:15:00+00:00"
+     },
+     {
+      "title": "21 Indian seafarers safe after Iraq drone attack ; 19 safe after Red Sea tanker hit : Sonowal",
+      "url": "http://www.arabherald.com/news/279515808/21-indian-seafarers-safe-after-iraq-drone-attack-19-safe-after-red-sea-tanker-hit-sonowal",
+      "domain": "arabherald.com",
+      "country": "Syria",
+      "published": "2026-12-21T06:15:00+00:00"
+     },
+     {
+      "title": "Two oil tankers catch fire after hitting sea mines in Strait of Hormuz : Report",
+      "url": "http://www.caribbeanherald.com/news/279515784/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report",
+      "domain": "caribbeanherald.com",
+      "country": "United States",
+      "published": "2026-12-21T06:15:00+00:00"
+     },
+     {
+      "title": "Houthi military spokesperson claims Saudi coalition conducted 146 airstrikes across Yemen in 24 hours",
+      "url": "http://www.arabherald.com/news/279515761/houthi-military-spokesperson-claims-saudi-coalition-conducted-146-airstrikes-across-yemen-in-24-hours",
+      "domain": "arabherald.com",
+      "country": "Syria",
+      "published": "2026-12-21T06:15:00+00:00"
+     },
+     {
+      "title": "Two oil tankers catch fire after hitting sea mines in Strait of Hormuz : Report",
+      "url": "http://www.azerbaijannews.net/news/279515784/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report",
+      "domain": "azerbaijannews.net",
+      "country": "Azerbaijan",
+      "published": "2026-12-21T06:15:00+00:00"
+     },
+     {
+      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
+      "url": "http://www.dailyadvance.com/news/national/jordan-executes-9-including-3-convicted-in-church-attack-and-other-mideast-news/article_27472910-801d-5663-aa28-a26172755fb4.html",
+      "domain": "dailyadvance.com",
+      "country": "United States",
+      "published": "2026-12-20T17:45:00+00:00"
+     },
+     {
+      "title": "Cinema Vérité 2026 : Iranian documentaries bring stories of war , resilience and humanity to light",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/16/783339/cinema-verit%C3%A9-announces-winners-honoring-documentaries-on-war-identity-and-human-resilience",
+      "domain": "presstv.co.uk",
+      "country": "",
+      "published": "2026-12-20T17:45:00+00:00"
+     },
+     {
+      "title": "No Pinoy seafarer on ship attacked in Arabian Gulf",
+      "url": "https://www.philstar.com/nation/2026/12/21/2578109/no-pinoy-seafarer-ship-attacked-arabian-gulf",
+      "domain": "philstar.com",
+      "country": "Philippines",
+      "published": "2026-12-20T17:45:00+00:00"
+     },
+     {
+      "title": "Iran says 2 oil tankers hit sea mines in Strait of Hormuz",
+      "url": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-in-strait-of-hormuz/4165340",
+      "domain": "aa.com.tr",
+      "country": "Turkey",
+      "published": "2026-12-20T17:45:00+00:00"
+     },
+     {
+      "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
+      "url": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/",
+      "domain": "wral.com",
+      "country": "United States",
+      "published": "2026-12-20T17:45:00+00:00"
+     }
+    ],
+    "riesgos_climaticos": [
+     {
+      "title": "Long thaw : How global warming is melting Christmas magic",
+      "url": "https://www.heraldgoa.in/goa/long-thaw-how-global-warming-is-melting-christmas-magic/499705/",
+      "domain": "heraldgoa.in",
+      "country": "India",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "LatAm Expat & Nomad Daily Guide for Tuesday , December 22 , 2026",
+      "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-tuesday-december-22-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
+      "published": "2026-12-22T06:30:00+00:00"
+     },
+     {
+      "title": "Eddie Murphy and Dan Aykroyd Got Rich Shorting Orange Juice Futures in Trading Places . Here How the Trade Really Works",
+      "url": "https://247wallst.com/investing/2026/12/21/eddie-murphy-and-dan-aykroyd-got-rich-shorting-orange-juice-futures-in-trading-places-heres-how-the-trade-really-works/",
+      "domain": "247wallst.com",
+      "country": "United States",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "Digit Insurance , UNDP and LeadsConnect Launch First - of - Its - Kind Individual Farm - Level Crop Insurance Cover Across Four States",
+      "url": "https://www.business-standard.com/content/press-releases-ani/digit-insurance-undp-and-leadsconnect-launch-first-of-its-kind-individual-farm-level-crop-insurance-cover-across-four-states-126122100772_1.html",
+      "domain": "business-standard.com",
+      "country": "India",
+      "published": "2026-12-21T13:15:00+00:00"
+     },
+     {
+      "title": "Drum - Tidbit - Post Courier",
+      "url": "https://www.postcourier.com.pg/drum21-12-26/",
+      "domain": "postcourier.com.pg",
+      "country": "Papua New Guinea",
+      "published": "2026-12-20T17:45:00+00:00"
+     },
+     {
+      "title": "Supreme Court ruling on Kalshi sports betting likely to come in June",
+      "url": "https://fortune.com/2026/12/20/kalshi-supreme-court/",
+      "domain": "fortune.com",
+      "country": "United States",
+      "published": "2026-12-20T17:45:00+00:00"
+     }
+    ],
+    "produccion_agroindustrial": [
+     {
+      "title": "U . S . court finalizes settlement with poultry companies , ending 21 - year Illinois River watershed lawsuit",
+      "url": "https://www.5newsonline.com/article/news/local/settlement-poultry-companies-illinois-river-watershed-lawsuit/527-221eb734-0551-4a9d-b499-26a38d680b86",
+      "domain": "5newsonline.com",
+      "country": "United States",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "How a Maasai women finance group turned to grassland restoration to hedge against droughts",
+      "url": "https://news.mongabay.com/2026/12/how-a-maasai-womens-finance-group-turned-to-grassland-restoration-to-hedge-against-droughts/",
+      "domain": "news.mongabay.com",
+      "country": "Indonesia",
+      "published": "2026-12-21T23:15:00+00:00"
+     },
+     {
+      "title": "Non - tariff barriers Sri Lankan agricultural exporters face in India",
+      "url": "https://www.ft.lk/columns/Non-tariff-barriers-Sri-Lankan-agricultural-exporters-face-in-India/4-801808",
+      "domain": "ft.lk",
+      "country": "Sri Lanka",
+      "published": "2026-12-21T06:15:00+00:00"
+     },
+     {
+      "title": "Chicken meat companies reject calls for more regulation",
+      "url": "https://www.abc.net.au/news/2026-12-21/chicken-meat-industry-review-abares-code-of-conduct/107524424",
+      "domain": "abc.net.au",
+      "country": "Australia",
+      "published": "2026-12-21T06:15:00+00:00"
+     },
+     {
+      "title": "Drum - Tidbit - Post Courier",
+      "url": "https://www.postcourier.com.pg/drum21-12-26/",
+      "domain": "postcourier.com.pg",
+      "country": "Papua New Guinea",
+      "published": "2026-12-20T17:45:00+00:00"
      }
     ]
    },
    "errors": {
-    "energia": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "commodities_agricolas": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "comercio_internacional": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "geopolitica": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "transporte_maritimo": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "produccion_agroindustrial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
+    "economia_mundial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
    }
   }
  }
