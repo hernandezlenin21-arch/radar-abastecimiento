@@ -1,5 +1,21 @@
 [
  {
+  "indicator": "usd_index",
+  "name": "Índice del dólar (amplio, nominal)",
+  "group": "macro",
+  "date": "2026-12-18",
+  "source": "FRED — Federal Reserve Bank of St. Louis",
+  "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+  "frequency": "diaria",
+  "id": "f39599b58482",
+  "rule": "anomalia_z",
+  "severity": "informativo",
+  "title": "Índice del dólar (amplio, nominal): valor atípico (+2.0 desviaciones estándar)",
+  "evidence": "Último valor 125.88 frente a la media de referencia. Umbral ±2.0 σ.",
+  "action": "Verificar en la fuente original y buscar el evento que explica el movimiento.",
+  "first_seen": "2026-12-21T20:42:22-06:00"
+ },
+ {
   "id": "86879a543fff",
   "indicator": "cp-mar_rojo",
   "name": "Punto crítico logístico",
