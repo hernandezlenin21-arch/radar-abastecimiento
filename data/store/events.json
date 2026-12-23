@@ -1,7 +1,7 @@
 {
  "nhc": {
   "ok": true,
-  "at": "2026-12-23T04:12:29-06:00",
+  "at": "2026-12-23T13:02:48-06:00",
   "data": {
    "storms": [],
    "url": "https://www.nhc.noaa.gov/"
@@ -9,7 +9,7 @@
  },
  "enso": {
   "ok": true,
-  "at": "2026-12-23T04:12:29-06:00",
+  "at": "2026-12-23T13:02:48-06:00",
   "data": {
    "status": "El Ni&ntilde;o Advisory &nbsp;",
    "synopsis_en": "&nbsp; A strong-to-very strong El Ni&ntilde;o is likely through January-March 2027 (remaining greater than an 81&#37; chance), before weakening through the Northern Hemisphere spring.",
@@ -18,10 +18,17 @@
  },
  "news": {
   "ok": true,
-  "at": "2026-12-23T04:12:29-06:00",
+  "at": "2026-12-23T13:02:48-06:00",
   "data": {
    "raw": {
     "commodities_agricolas": [
+     {
+      "title": "Iowa ag leaders celebrate E15 language of bill",
+      "url": "https://siouxcityjournal.com/news/state-regional/business/article_48029f8e-6132-4a0a-b3c6-25cc2b52b72b.html",
+      "domain": "siouxcityjournal.com",
+      "country": "United States",
+      "published": "2026-12-23T14:30:00+00:00"
+     },
      {
       "title": "US Senate clears 5 - year farm bill with delay to SNAP funding changes",
       "url": "https://www.mississippivalleypublishing.com/daily_gate/daily_gate/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/article_ead1337b-6f06-45f3-a957-62c34aacad30.html",
@@ -119,49 +126,70 @@
       "domain": "heraldglobe.com",
       "country": "United States",
       "published": "2026-12-21T13:15:00+00:00"
-     },
-     {
-      "title": "Supreme Court ruling on Kalshi sports betting likely to come in June",
-      "url": "https://fortune.com/2026/12/20/kalshi-supreme-court/",
-      "domain": "fortune.com",
-      "country": "United States",
-      "published": "2026-12-20T17:45:00+00:00"
      }
     ],
-    "geopolitica": [
+    "energia": [
      {
-      "title": "Senate Committee Summons Hegseth For Iran Hearing",
-      "url": "https://wjno.iheart.com/content/2026-12-22-senate-committee-summons-hegseth-for-iran-hearing/",
-      "domain": "wjno.iheart.com",
+      "title": "Futures Suggest Wall Street To Open Mostly Up",
+      "url": "https://www.rttnews.com/story.aspx?Id=3725248",
+      "domain": "rttnews.com",
+      "country": "United States",
+      "published": "2026-12-23T14:30:00+00:00"
+     },
+     {
+      "title": "Qatar among GCC fastest - growing economies in 2027 with projected 10 . 9 % surge : Fitch",
+      "url": "https://www.zawya.com/en/economy/qatar-among-gccs-fastest-growing-economies-in-2027-with-projected-10.9-surge-fitch-3088885",
+      "domain": "zawya.com",
+      "country": "United Arab Emirates",
+      "published": "2026-12-23T14:30:00+00:00"
+     },
+     {
+      "title": "Iowa ag leaders celebrate E15 language of bill",
+      "url": "https://siouxcityjournal.com/news/state-regional/business/article_48029f8e-6132-4a0a-b3c6-25cc2b52b72b.html",
+      "domain": "siouxcityjournal.com",
+      "country": "United States",
+      "published": "2026-12-23T14:30:00+00:00"
+     },
+     {
+      "title": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 %",
+      "url": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
+      "domain": "sandiegouniontribune.com",
+      "country": "United States",
+      "published": "2026-12-23T14:30:00+00:00"
+     },
+     {
+      "title": "Financial Services led FPI inflows in November 2026 with Rs 83 , 318 crore : SEBI Bulletin",
+      "url": "http://www.pakistantelegraph.com/news/279520593/financial-services-led-fpi-inflows-in-november-2026-with-rs-83318-crore-sebi-bulletin",
+      "domain": "pakistantelegraph.com",
+      "country": "Pakistan",
+      "published": "2026-12-23T14:30:00+00:00"
+     },
+     {
+      "title": "Drops for Nvidia and other chip stocks threaten Wall Street 4 - day winning streak",
+      "url": "http://www.reflector.com/news/national/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_2eda43b2-b926-58af-b704-021bdd4b6321.html",
+      "domain": "reflector.com",
       "country": "United States",
       "published": "2026-12-22T18:15:00+00:00"
      },
      {
-      "title": "US - Iran 2027 : Another round of war or a Trump deal ?",
-      "url": "https://www.middleeasteye.net/opinion/us-iran-another-round-war-or-trump-deal",
-      "domain": "middleeasteye.net",
-      "country": "Israel",
+      "title": "AAA Reports A Dip In Idaho Gas Prices Ahead Of Christmas Holiday",
+      "url": "https://newsradio1310.com/ixp/94/p/holiday-average-gas-prices-idaho/",
+      "domain": "newsradio1310.com",
+      "country": "United States",
       "published": "2026-12-22T18:15:00+00:00"
      },
      {
-      "title": "How a 1958 law involving onions affects Kalshi and Polymarket regulatory scrutiny in the US",
-      "url": "https://www.thenationalnews.com/news/us/2026/12/22/kalshi-polymarket-onions-prediction-markets/",
-      "domain": "thenationalnews.com",
+      "title": "African Energy Chamber / Press release | UTM $2 . 5B Floating Liquefied Natural Gas ( FLNG ) Final Investment Decision Signals a New Era for African - Led Gas Development",
+      "url": "https://africanenergychamber.africa-newsroom.com/press/utm-offshore-limiteds-25b-floating-liquefied-natural-gas-flng-final-investment-decision-signals-a-new-era-for-africanled-gas-development",
+      "domain": "africanenergychamber.africa-newsroom.com",
+      "country": "South Africa",
+      "published": "2026-12-22T18:15:00+00:00"
+     },
+     {
+      "title": "European stocks close higher as AI and chip stocks move lower in the US",
+      "url": "https://investinglive.com/stocks/european-stocks-close-higher-as-ai-and-chip-stocks-move-lower-in-the-us/",
+      "domain": "investinglive.com",
       "country": "",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "Ukraine says strikes on Putin Crimean Bridge halted rail traffic",
-      "url": "https://www.surinametimes.com/artikel/ukraine-says-strikes-on-putins-crimean-bridge-halted-rail-traffic",
-      "domain": "surinametimes.com",
-      "country": "Suriname",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "Iran Revolutionary Guard reports explosions on 4 oil tankers near Strait of Hormuz",
-      "url": "https://aa.com.tr/en/middle-east/iran-s-revolutionary-guard-reports-explosions-on-4-oil-tankers-near-strait-of-hormuz/4167537",
-      "domain": "aa.com.tr",
-      "country": "Turkey",
       "published": "2026-12-22T18:15:00+00:00"
      },
      {
@@ -172,87 +200,45 @@
       "published": "2026-12-22T18:15:00+00:00"
      },
      {
-      "title": "Ministry of Foreign Affairs conducts annual activity assessment meeting",
-      "url": "https://shabait.com/2026/12/22/ministry-of-foreign-affairs-conducts-annual-activity-assessment-meeting/",
-      "domain": "shabait.com",
-      "country": "Eritrea",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "Senate Committee Summons Hegseth For Iran Hearing",
-      "url": "https://650keni.iheart.com/content/2026-12-22-senate-committee-summons-hegseth-for-iran-hearing/",
-      "domain": "650keni.iheart.com",
-      "country": "United States",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "Senate Committee Summons Hegseth For Iran Hearing",
-      "url": "https://kwhn.iheart.com/content/2026-12-22-senate-committee-summons-hegseth-for-iran-hearing/",
-      "domain": "kwhn.iheart.com",
-      "country": "United States",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "Drone incidents : Romania has scrambled military aircraft 117 times in 2026",
-      "url": "https://sofiaglobe.com/2026/12/22/drone-incidents-romania-has-scrambled-military-aircraft-117-times-in-2026/",
-      "domain": "sofiaglobe.com",
-      "country": "Bulgaria",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "Senate Committee Summons Hegseth For Iran Hearing",
-      "url": "https://wgiram.iheart.com/content/2026-12-22-senate-committee-summons-hegseth-for-iran-hearing/",
-      "domain": "wgiram.iheart.com",
-      "country": "United States",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "Jack Reed warns US military operation in Cuba would invite disaster – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
-      "url": "https://thestatesmanonline.com/jack-reed-warns-us-military-operation-in-cuba-would-invite-disaster/",
+      "title": "PURC increases electricity and water tariffs for early 2027 – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+      "url": "https://thestatesmanonline.com/purc-increases-electricity-and-water-tariffs-for-early-2027/",
       "domain": "thestatesmanonline.com",
       "country": "Ghana",
       "published": "2026-12-22T18:15:00+00:00"
      },
      {
-      "title": "Senate Committee Summons Hegseth For Iran Hearing",
-      "url": "https://wsyr.iheart.com/content/2026-12-22-senate-committee-summons-hegseth-for-iran-hearing/",
-      "domain": "wsyr.iheart.com",
+      "title": "Pakistan Increases Petrol Price by Rs1 Per Litre , Keeps Diesel",
+      "url": "https://dailyk2.com/pakistan-increases-petrol-price-by-rs1-per-litre-keeps-diesel-unchanged/",
+      "domain": "dailyk2.com",
+      "country": "Pakistan",
+      "published": "2026-12-22T18:15:00+00:00"
+     },
+     {
+      "title": "Casey Just Raised Its Outlook . Is This Pizza - Powered Stock a Buy Before 2027 ?",
+      "url": "https://www.fool.com/investing/2026/12/22/caseys-just-raised-its-outlook-is-this-pizza-powered-stock-a-buy-before-2027/?source=iedfolrf0000001",
+      "domain": "fool.com",
       "country": "United States",
       "published": "2026-12-22T18:15:00+00:00"
      },
      {
-      "title": "US Congress passes Bill to tighten chip exports in wake of Nvidia scandal",
-      "url": "https://www.business-standard.com/world-news/us-congress-passes-bill-to-tighten-chip-exports-in-wake-of-nvidia-scandal-126122200199_1.html",
-      "domain": "business-standard.com",
-      "country": "India",
+      "title": "What rural hospitals can teach mines and industry about power",
+      "url": "https://www.esi-africa.com/industry-sectors/asset-maintenance/what-rural-hospitals-teach-mines-industry-about-power/",
+      "domain": "esi-africa.com",
+      "country": "South Africa",
       "published": "2026-12-22T06:30:00+00:00"
      },
      {
-      "title": "Five - meter cardboard walls transform Milan Shed into a living organism",
-      "url": "https://artdaily.com/story/1048",
-      "domain": "artdaily.com",
-      "country": "United States",
-      "published": "2026-12-22T06:30:00+00:00"
-     },
-     {
-      "title": "RBA on tenterhooks about the effect of housing and war",
-      "url": "https://www.juneesoutherncross.com.au/story/9413195/rba-on-tenterhooks-about-the-effect-of-housing-and-war/",
-      "domain": "juneesoutherncross.com.au",
+      "title": "Victorian gas ban overturned : Coalition scraps Labor push for home electrification in new builds",
+      "url": "https://www.smh.com.au/politics/victoria/coalition-scraps-gas-bans-as-critics-warn-of-rising-energy-bills-20261222-p61o54.html",
+      "domain": "smh.com.au",
       "country": "Australia",
       "published": "2026-12-22T06:30:00+00:00"
      },
      {
-      "title": "Anti - drone defences planned for notorious HMP Frankland",
-      "url": "https://www.thenorthernecho.co.uk/news/26834616.anti-drone-defences-planned-notorious-hmp-frankland/",
-      "domain": "thenorthernecho.co.uk",
-      "country": "United Kingdom",
-      "published": "2026-12-22T06:30:00+00:00"
-     },
-     {
-      "title": "Our favorite shows of 2026 - Criticism",
-      "url": "https://www.e-flux.com/criticism/6782511/our-favorite-shows-of-2026",
-      "domain": "e-flux.com",
-      "country": "United States",
+      "title": "Mozambique Court Orders Galp to Pay US$176m",
+      "url": "https://www.riotimesonline.com/mozambique-court-orders-galp-pay-tax-175-million-2026/",
+      "domain": "riotimesonline.com",
+      "country": "Brazil",
       "published": "2026-12-22T06:30:00+00:00"
      },
      {
@@ -263,10 +249,10 @@
       "published": "2026-12-22T06:30:00+00:00"
      },
      {
-      "title": "Iran vows to break US naval blockade in Strait of Hormuz",
-      "url": "http://www.iranherald.com/news/279517807/iran-vows-to-break-us-naval-blockade-in-strait-of-hormuz",
-      "domain": "iranherald.com",
-      "country": "Iran",
+      "title": "Smith : Not only fossil fuels",
+      "url": "https://www.rutlandherald.com/opinion/commentary/smith-not-only-fossil-fuels/article_2c395064-6039-5647-9f14-8a8ed9ecfaa0.html",
+      "domain": "rutlandherald.com",
+      "country": "United States",
       "published": "2026-12-22T06:30:00+00:00"
      },
      {
@@ -277,66 +263,122 @@
       "published": "2026-12-22T06:30:00+00:00"
      },
      {
-      "title": "Delek , PBF refineries get $26 million in US Defense Production Act funds to expand fuel output",
-      "url": "https://whbl.com/2026/12/21/delek-pbf-refineries-get-26-million-in-us-defense-production-act-funds-to-expand-fuel-output/",
-      "domain": "whbl.com",
-      "country": "United States",
-      "published": "2026-12-22T04:00:00+00:00"
+      "title": "EU Approaches Christmas With Half - Empty Gas Reserves - GIE",
+      "url": "https://sputnikglobe.com/20261222/eu-approaches-christmas-with-half-empty-gas-reserves---gie-1125284736.html",
+      "domain": "sputnikglobe.com",
+      "country": "",
+      "published": "2026-12-22T06:30:00+00:00"
      },
      {
-      "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
-      "url": "https://wyofile.com/trump-administration-shakes-up-national-parks-and-wildlife-service-after-deep-staff-cuts/",
-      "domain": "wyofile.com",
-      "country": "United States",
-      "published": "2026-12-22T04:00:00+00:00"
-     },
-     {
-      "title": "Iran claims strike on US air defence system at Kuwait Ali Al Salem air base",
-      "url": "https://www.moneycontrol.com/world/iran-claims-strike-on-us-air-defence-system-at-kuwait-s-ali-al-salem-air-base-watch-article-14108815.html",
-      "domain": "moneycontrol.com",
-      "country": "India",
-      "published": "2026-12-22T04:00:00+00:00"
-     },
-     {
-      "title": "RBA on tenterhooks about the effect of housing and war",
-      "url": "https://www.manningrivertimes.com.au/story/9413195/rba-on-tenterhooks-about-the-effect-of-housing-and-war/",
-      "domain": "manningrivertimes.com.au",
-      "country": "Australia",
-      "published": "2026-12-22T04:00:00+00:00"
-     },
-     {
-      "title": "US approves possible sale to Saudi of ballistic missile warning , satellite communications system",
-      "url": "https://whbl.com/2026/12/21/us-approves-possible-sale-to-saudi-of-ballistic-missile-warning-satellite-communications-system/",
-      "domain": "whbl.com",
-      "country": "United States",
-      "published": "2026-12-22T04:00:00+00:00"
-     },
-     {
-      "title": "Iran Presses UAE Over Ex - Commander Air Raid Claims",
-      "url": "https://www.eurasiareview.com/22122026-iran-presses-uae-over-ex-commanders-air-raid-claims/",
+      "title": "From Theft To Money Laundering : How Organized Crime Exploits Latin America Fuel Industry - Analysis",
+      "url": "https://www.eurasiareview.com/22122026-from-theft-to-money-laundering-how-organized-crime-exploits-latin-americas-fuel-industry-analysis/",
       "domain": "eurasiareview.com",
       "country": "United States",
       "published": "2026-12-22T04:00:00+00:00"
      },
      {
-      "title": "Congress Urged to Halt SpaceX $8 Billion Deal Over Ukraine Starlink Restrictions",
-      "url": "https://www.kyivpost.com/post/93607",
-      "domain": "kyivpost.com",
-      "country": "Ukraine",
-      "published": "2026-12-22T01:15:00+00:00"
+      "title": "Big business bets on India 55 - tonne electric truck market",
+      "url": "https://www.moneycontrol.com/automobile/big-business-bets-on-india-s-55-tonne-electric-truck-market-article-14108515.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-12-22T04:00:00+00:00"
      },
      {
-      "title": "Analysis : 7 Times Ukraine Shattered Putin Narrative in 2026",
-      "url": "https://www.kyivpost.com/analysis/93605",
-      "domain": "kyivpost.com",
-      "country": "Ukraine",
-      "published": "2026-12-22T01:15:00+00:00"
+      "title": "EIG MidOcean Energy Completes Acquisition of Additional Gorgon LNG Interest from JERA",
+      "url": "https://www.elliotlakestandard.ca/press-releases/business-wire/eigs-midocean-energy-completes-acquisition-of-additional-gorgon-lng-interest-from-jera/",
+      "domain": "elliotlakestandard.ca",
+      "country": "Canada",
+      "published": "2026-12-22T04:00:00+00:00"
      },
      {
-      "title": "Oil steadies with vessel attacks , Trump - Eisenkot meeting in focus",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-steadies-vessel-attacks-trump-eisenkot-meeting-focus",
+      "title": "Currency Check | Rupee opens marginally lower at 92 . 43 per dollar ; Asian peers mixed",
+      "url": "https://www.moneycontrol.com/news/currency/currency-check-rupee-opens-marginally-lower-at-92-43-per-dollar-asian-peers-mixed-14108558.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "Vote : What was Utah top storyline in 2026 ?",
+      "url": "https://www.ksl.com:443/article/51653150/vote-what-was-utahs-top-storyline-in-2026",
+      "domain": "ksl.com",
+      "country": "United States",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "Ringgit opens higher against US dollar on sustained demand",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/ringgit-opens-higher-against-us-dollar-on-sustained-demand",
+      "domain": "freemalaysiatoday.com",
+      "country": "Malaysia",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "GIFT Nifty gains , signals mildly positive start for Sensex , Nifty ; Asian markets fall , Brent above $90",
+      "url": "https://www.moneycontrol.com/news/business/markets/gift-nifty-gains-signals-mildly-positive-start-for-sensex-nifty-asian-markets-fall-brent-above-90-14108832.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "EIG MidOcean Energy Completes Acquisition of Additional Gorgon LNG Interest from JERA",
+      "url": "https://torontosun.com/press-releases/business-wire/eigs-midocean-energy-completes-acquisition-of-additional-gorgon-lng-interest-from-jera/",
+      "domain": "torontosun.com",
+      "country": "Canada",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "2026 : When Net Zero Met Reality and Lost - Watts Up With That ?",
+      "url": "https://wattsupwiththat.com/2026/12/21/2026-when-net-zero-met-reality-and-lost/",
+      "domain": "wattsupwiththat.com",
+      "country": "United States",
+      "published": "2026-12-22T04:00:00+00:00"
+     },
+     {
+      "title": "Gold holds loss as crude rally revives inflation risks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-loss-rally-crude-oil-revives-inflation-risks",
       "domain": "businesstimes.com.sg",
       "country": "Singapore",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "Will South - east Asia currencies find relief in 2027 after bruising year under greenback heat ?",
+      "url": "https://www.businesstimes.com.sg/international/asean/will-south-east-asias-currencies-find-relief-2027-after-bruising-year-under-greenbacks-heat",
+      "domain": "businesstimes.com.sg",
+      "country": "Singapore",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "Asian tech stocks may decline as AI rally wavers",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-tech-stocks-may-decline-ai-rally-wavers",
+      "domain": "businesstimes.com.sg",
+      "country": "Singapore",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "DOE invokes wartime powers to spend millions on refining capacity",
+      "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4842105/energy-department-invokes-wartime-powers-spend-millions-refining-capacity/",
+      "domain": "washingtonexaminer.com",
+      "country": "United States",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "NNPC Targets 150 Gas Stations , 32 More CNG Facilities in Q1 2027 – THISDAYLIVE",
+      "url": "https://www.thisdaylive.com/2026/12/22/nnpc-targets-150-gas-stations-32-more-cng-facilities-in-q1-2027/",
+      "domain": "thisdaylive.com",
+      "country": "Nigeria",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "Pomerantz Law Firm Announces The Filing of a Class Action Against Caterpillar ...",
+      "url": "https://www.pr-inside.com/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-caterpillar-r5255982.htm",
+      "domain": "pr-inside.com",
+      "country": "United States",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
+      "title": "2027 Mitsubishi Pajero review",
+      "url": "http://www.racv.com.au/royalauto/car-reviews/mitsubishi/2027-mitsubishi-pajero-review.html",
+      "domain": "racv.com.au",
+      "country": "Australia",
       "published": "2026-12-22T01:15:00+00:00"
      },
      {
@@ -347,6 +389,13 @@
       "published": "2026-12-22T01:15:00+00:00"
      },
      {
+      "title": "Local Refineries Get 82 % of Crude Intake as Dangote Cuts Imported Oil by 47 % – THISDAYLIVE",
+      "url": "https://www.thisdaylive.com/2026/12/22/local-refineries-get-82-of-crude-intake-as-dangote-cuts-imported-oil-by-47/",
+      "domain": "thisdaylive.com",
+      "country": "Nigeria",
+      "published": "2026-12-22T01:15:00+00:00"
+     },
+     {
       "title": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
       "url": "https://oilprice.com/Energy/Crude-Oil/Big-Oil-Resists-Spending-Spree-Despite-Record-2026-Windfall.html",
       "domain": "oilprice.com",
@@ -354,132 +403,19 @@
       "published": "2026-12-22T01:15:00+00:00"
      },
      {
-      "title": "Saudi Arabia Overtakes Russia as China Top Oil Supplier in November",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html",
-      "domain": "oilprice.com",
-      "country": "United States",
+      "title": "TURNING AFRICA US INVESTMENT MOMENTUM INTO LASTING PROSPERITY – THISDAYLIVE",
+      "url": "https://www.thisdaylive.com/2026/12/22/turning-africas-us-investment-momentum-into-lasting-prosperity/",
+      "domain": "thisdaylive.com",
+      "country": "Nigeria",
       "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "Iran claims missile and drone attack on US base in Kuwait as sirens sound",
-      "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
-      "domain": "foxnews.com",
-      "country": "United States",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "Rubio Says US Is Not Closer to Ending Iran War as Strait of Hormuz Tanker Attacks Continue",
-      "url": "https://www.military.com/rubio-says-us-is-not-closer-to-ending-iran-war-as-strait-of-hormuz-tanker-attacks-continue",
-      "domain": "military.com",
-      "country": "United States",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
-      "url": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
-      "domain": "maritime-executive.com",
-      "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
-      "url": "https://www.republicanherald.com/2026/12/21/trump-national-parks/",
-      "domain": "republicanherald.com",
-      "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "What a Waterdrop Can Hold",
-      "url": "https://hyperallergic.com/what-a-waterdrop-can-hold/",
-      "domain": "hyperallergic.com",
-      "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "Britain Contacts 100 , 000 Veterans as Emergency Preparedness Expands Across Europe – NaturalNews . com",
-      "url": "https://www.naturalnews.com/2026-12-21-britain-contacts-veterans-emergency-preparedness-across-europe.html",
-      "domain": "naturalnews.com",
-      "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
-     },
-     {
-      "title": "US stocks tick higher as Wall Street heads for a 4th straight gain",
-      "url": "https://www.kvoa.com/news/national/us-stocks-tick-higher-as-wall-street-heads-for-a-4th-straight-gain/article_879b9bc9-4c09-58aa-8f11-9398fd9c9308.html",
-      "domain": "kvoa.com",
-      "country": "United States",
-      "published": "2026-12-21T23:30:00+00:00"
-     }
-    ],
-    "riesgos_climaticos": [
-     {
-      "title": "FM Nirmala Sitharaman Targets Congress Over Adani Group Criticism , Highlights Tribal Welfare Schemes , Punjab Debt & Maharashtra Flood Relief",
-      "url": "https://www.freepressjournal.in/business/fm-nirmala-sitharaman-targets-congress-over-adani-group-criticism-highlights-tribal-welfare-schemes-punjab-debt-maharashtra-flood-relief",
-      "domain": "freepressjournal.in",
-      "country": "India",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "Ranch technology on display in the Nebraska Panhandle",
-      "url": "https://www.thefencepost.com/news/ranch-technology-on-display-in-the-nebraska-panhandle/",
-      "domain": "thefencepost.com",
-      "country": "United States",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "As famine looms , the people of the world youngest nation are losing hope",
-      "url": "https://www.krcu.org/2026-12-22/as-famine-looms-the-people-of-the-worlds-youngest-nation-are-losing-hope",
-      "domain": "krcu.org",
-      "country": "United States",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "Long thaw : How global warming is melting Christmas magic",
-      "url": "https://www.heraldgoa.in/goa/long-thaw-how-global-warming-is-melting-christmas-magic/499705/",
-      "domain": "heraldgoa.in",
-      "country": "India",
-      "published": "2026-12-22T06:30:00+00:00"
-     },
-     {
-      "title": "LatAm Expat & Nomad Daily Guide for Tuesday , December 22 , 2026",
-      "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-tuesday-december-22-2026/",
-      "domain": "riotimesonline.com",
-      "country": "Brazil",
-      "published": "2026-12-22T06:30:00+00:00"
-     },
-     {
-      "title": "Eddie Murphy and Dan Aykroyd Got Rich Shorting Orange Juice Futures in Trading Places . Here How the Trade Really Works",
-      "url": "https://247wallst.com/investing/2026/12/21/eddie-murphy-and-dan-aykroyd-got-rich-shorting-orange-juice-futures-in-trading-places-heres-how-the-trade-really-works/",
-      "domain": "247wallst.com",
-      "country": "United States",
-      "published": "2026-12-22T01:15:00+00:00"
-     },
-     {
-      "title": "Digit Insurance , UNDP and LeadsConnect Launch First - of - Its - Kind Individual Farm - Level Crop Insurance Cover Across Four States",
-      "url": "https://www.business-standard.com/content/press-releases-ani/digit-insurance-undp-and-leadsconnect-launch-first-of-its-kind-individual-farm-level-crop-insurance-cover-across-four-states-126122100772_1.html",
-      "domain": "business-standard.com",
-      "country": "India",
-      "published": "2026-12-21T13:15:00+00:00"
-     },
-     {
-      "title": "Drum - Tidbit - Post Courier",
-      "url": "https://www.postcourier.com.pg/drum21-12-26/",
-      "domain": "postcourier.com.pg",
-      "country": "Papua New Guinea",
-      "published": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "title": "Supreme Court ruling on Kalshi sports betting likely to come in June",
-      "url": "https://fortune.com/2026/12/20/kalshi-supreme-court/",
-      "domain": "fortune.com",
-      "country": "United States",
-      "published": "2026-12-20T17:45:00+00:00"
      }
     ]
    },
    "errors": {
-    "energia": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "comercio_internacional": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "geopolitica": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "transporte_maritimo": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "produccion_agroindustrial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "economia_mundial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
    }
