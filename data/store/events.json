@@ -1,7 +1,7 @@
 {
  "nhc": {
   "ok": true,
-  "at": "2026-12-24T19:22:39-06:00",
+  "at": "2026-12-25T04:40:26-06:00",
   "data": {
    "storms": [],
    "url": "https://www.nhc.noaa.gov/"
@@ -9,7 +9,7 @@
  },
  "enso": {
   "ok": true,
-  "at": "2026-12-24T19:22:39-06:00",
+  "at": "2026-12-25T04:40:26-06:00",
   "data": {
    "status": "El Ni&ntilde;o Advisory &nbsp;",
    "synopsis_en": "&nbsp; A strong-to-very strong El Ni&ntilde;o is likely through January-March 2027 (remaining greater than an 81&#37; chance), before weakening through the Northern Hemisphere spring.",
@@ -18,264 +18,73 @@
  },
  "news": {
   "ok": true,
-  "at": "2026-12-24T19:22:39-06:00",
+  "at": "2026-12-25T04:40:26-06:00",
   "data": {
    "raw": {
-    "commodities_agricolas": [
-     {
-      "title": "Trump signs bill that protects farmers and delays food aid cuts",
-      "url": "https://www.columbian.com/news/2026/dec/24/trump-signs-bill-that-protects-farmers-and-delays-food-aid-cuts/",
-      "domain": "columbian.com",
-      "country": "United States",
-      "published": "2026-12-24T16:45:00+00:00"
-     },
-     {
-      "title": "Kwanzaa turns 60 with a feast that leaves the menu to the cook",
-      "url": "http://www.walkermn.com/around_the_web/health/kwanzaa-turns-60-with-a-feast-that-leaves-the-menu-to-the-cook/article_cb6ff2e5-912e-5d4e-b821-49f2815b2a15.html",
-      "domain": "walkermn.com",
-      "country": "United States",
-      "published": "2026-12-24T16:45:00+00:00"
-     },
-     {
-      "title": "Kwanzaa turns 60 with a feast that leaves the menu to the cook",
-      "url": "https://www.elpasoinc.com/news/national/kwanzaa-turns-60-with-a-feast-that-leaves-the-menu-to-the-cook/article_a6617498-e683-5c3e-ae84-40f47bb72fa1.html",
-      "domain": "elpasoinc.com",
-      "country": "United States",
-      "published": "2026-12-24T16:45:00+00:00"
-     },
-     {
-      "title": "Adequate wheat stocks available across country : Ishaq Dar",
-      "url": "https://en.dailypakistan.com.pk/24-Dec-2026/adequate-wheat-stocks-available-across-country-ishaq-dar",
-      "domain": "en.dailypakistan.com.pk",
-      "country": "Pakistan",
-      "published": "2026-12-24T16:00:00+00:00"
-     },
-     {
-      "title": "Pres Trump Signs Farm Bill Into Law | PowerTalk 1360 KFIV",
-      "url": "https://powertalk1360.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
-      "domain": "powertalk1360.iheart.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "Pres Trump Signs Farm Bill Into Law",
-      "url": "https://wtag.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
-      "domain": "wtag.iheart.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "Pres Trump Signs Farm Bill Into Law",
-      "url": "https://wccfradio.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
-      "domain": "wccfradio.iheart.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "Trump to sign farm bill expanding E15 , delaying SNAP changes",
-      "url": "https://www.ky3.com/2026/12/23/farm-bill-would-expand-ethanol-use-delay-snap-changes/",
-      "domain": "ky3.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "Pres Trump Signs Farm Bill Into Law",
-      "url": "https://wvoc.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
-      "domain": "wvoc.iheart.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "A 5 - year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
-      "url": "https://www.koat.com/article/farm-bill-to-expand-ethanol-in-gasoline-delay-snap-changes-becomes-law/74785893",
-      "domain": "koat.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "Pres Trump Signs Farm Bill Into Law",
-      "url": "https://knst.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
-      "domain": "knst.iheart.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "Pres Trump Signs Farm Bill Into Law | NewsRadio 1450 / 1370 WKIP",
-      "url": "https://1450wkip.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
-      "domain": "1450wkip.iheart.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "Pres Trump Signs Farm Bill Into Law",
-      "url": "https://wrko.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
-      "domain": "wrko.iheart.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "Pres Trump Signs Farm Bill Into Law | News Radio 1190 KEX",
-      "url": "https://1190kex.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
-      "domain": "1190kex.iheart.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "A 5 - year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
-      "url": "https://www.wcvb.com/article/farm-bill-to-expand-ethanol-in-gasoline-delay-snap-changes-becomes-law/74785893",
-      "domain": "wcvb.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "Pres Trump Signs Farm Bill Into Law | News Radio 570 WWNC",
-      "url": "https://wwnc.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
-      "domain": "wwnc.iheart.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "Pres Trump Signs Farm Bill Into Law | NewsRadio 560 WHYN",
-      "url": "https://whyn.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
-      "domain": "whyn.iheart.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "Pres Trump Signs Farm Bill Into Law | NewsRadio 104 . 9 WBUV",
-      "url": "https://newsradio1049.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
-      "domain": "newsradio1049.iheart.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "Northwest Illinois Agronomy Summit returns Jan . 27",
-      "url": "https://www.agrinews-pubs.com:443/news/science/2026/12/23/northwest-illinois-agronomy-summit-returns-jan-27/",
-      "domain": "agrinews-pubs.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "A 5 - year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
-      "url": "https://www.wdsu.com/article/farm-bill-to-expand-ethanol-in-gasoline-delay-snap-changes-becomes-law/74785893",
-      "domain": "wdsu.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "A 5 - year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
-      "url": "https://kfgo.com/2026/12/23/trump-administration-us-china-trade-truce-military-exercises-near-cuba-red-cross-headquarters-judge-blocks-title-x-grant-conditions-politics-a-5-year-farm-bill-to-expand-ethanol-in-gasoline-and-delay/",
-      "domain": "kfgo.com",
-      "country": "United States",
-      "published": "2026-12-24T01:15:00+00:00"
-     },
-     {
-      "title": "A 5 - year farm bill that delays SNAP changes is soon to become law",
-      "url": "https://www.thereporter.com/2026/12/23/farm-bill-snap-ethanol/",
-      "domain": "thereporter.com",
-      "country": "United States",
-      "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "China advances regenerative life support , gardening on space station",
-      "url": "http://www.southeastasiapost.com/news/279521083/china-advances-regenerative-life-support-gardening-on-space-station",
-      "domain": "southeastasiapost.com",
-      "country": "Pakistan",
-      "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "Trump to sign $1 . 4 trillion farm bill : What in it",
-      "url": "https://www.foxla.com/news/trump-sign-1-4-trillion-farm-bill-whats",
-      "domain": "foxla.com",
-      "country": "United States",
-      "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
-      "url": "http://www.batonrougepost.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
-      "domain": "batonrougepost.com",
-      "country": "United States",
-      "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
-      "url": "http://www.bangladeshsun.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
-      "domain": "bangladeshsun.com",
-      "country": "Bangladesh",
-      "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
-      "url": "http://www.jamaicantimes.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
-      "domain": "jamaicantimes.com",
-      "country": "Jamaica",
-      "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "Iowa ag leaders celebrate E15 language of bill",
-      "url": "https://siouxcityjournal.com/news/state-regional/business/article_48029f8e-6132-4a0a-b3c6-25cc2b52b72b.html",
-      "domain": "siouxcityjournal.com",
-      "country": "United States",
-      "published": "2026-12-23T14:30:00+00:00"
-     },
-     {
-      "title": "US Senate clears 5 - year farm bill with delay to SNAP funding changes",
-      "url": "https://www.mississippivalleypublishing.com/daily_gate/daily_gate/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/article_ead1337b-6f06-45f3-a957-62c34aacad30.html",
-      "domain": "mississippivalleypublishing.com",
-      "country": "United States",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "Senate Passes Five - Year Farm Bill in 88 - 9 Vote",
-      "url": "https://kchanews.com/2026/12/22/senate-passes-five-year-farm-bill-in-88-9-vote/",
-      "domain": "kchanews.com",
-      "country": "United States",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "China iconic noodles fuel a million jobs",
-      "url": "http://www.mexicostar.com/news/279517824/china-iconic-noodles-fuel-a-million-jobs",
-      "domain": "mexicostar.com",
-      "country": "Mexico",
-      "published": "2026-12-22T06:30:00+00:00"
-     },
-     {
-      "title": "Finally , New Farm Bill Offers A Little Stability",
-      "url": "https://www.yankton.net/opinion/editorials/article_94006aa7-1290-4ac8-9237-d71f6bcb64a6.html",
-      "domain": "yankton.net",
-      "country": "United States",
-      "published": "2026-12-22T06:30:00+00:00"
-     },
-     {
-      "title": "the temperate region of the world cannot do without importing a range of commodities ....",
-      "url": "https://yourdemocracy.net/drupal/node/62301",
-      "domain": "yourdemocracy.net",
-      "country": "",
-      "published": "2026-12-22T06:30:00+00:00"
-     },
-     {
-      "title": "China iconic noodles fuel a million jobs",
-      "url": "http://www.asiabulletin.com/news/279517824/china-iconic-noodles-fuel-a-million-jobs",
-      "domain": "asiabulletin.com",
-      "country": "China",
-      "published": "2026-12-22T04:00:00+00:00"
-     },
-     {
-      "title": "China iconic noodles fuel a million jobs",
-      "url": "http://www.bignewsnetwork.com/news/279517824/china-iconic-noodles-fuel-a-million-jobs",
-      "domain": "bignewsnetwork.com",
-      "country": "United States",
-      "published": "2026-12-22T04:00:00+00:00"
-     },
-     {
-      "title": "China iconic noodles fuel a million jobs",
-      "url": "http://www.japanherald.com/news/279517824/china-iconic-noodles-fuel-a-million-jobs",
-      "domain": "japanherald.com",
-      "country": "Japan",
-      "published": "2026-12-22T04:00:00+00:00"
-     }
-    ],
     "energia": [
+     {
+      "title": "Drivers with certain cars face £825 car tax bill from April 2027",
+      "url": "https://www.swindonadvertiser.co.uk/news/26846719.drivers-certain-cars-face-825-car-tax-bill-april-2027/",
+      "domain": "swindonadvertiser.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Yearender : A year of energy pressure : Asia - Pacific turns to renewables , EVs for resilience",
+      "url": "http://www.beijingbulletin.com/news/279523847/yearender-a-year-of-energy-pressure-asia-pacific-turns-to-renewables-evs-for-resilience",
+      "domain": "beijingbulletin.com",
+      "country": "China",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "From Two Customers to Nationwide Reach : Trustlub marks 10 years of growth",
+      "url": "https://www.premiumtimesng.com/promoted/934650-from-two-customers-to-nationwide-reach-trustlub-marks-10-years-of-growth.html",
+      "domain": "premiumtimesng.com",
+      "country": "Nigeria",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Rising living costs weigh on holiday celebrations across Europe",
+      "url": "http://www.afghanistannews.net/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+      "domain": "afghanistannews.net",
+      "country": "Afghanistan",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Strong dollar , year - end demand may keep rupee under pressure at 92 - 94 per USD : UBI",
+      "url": "http://www.afghanistannews.net/news/279524237/strong-dollar-year-end-demand-may-keep-rupee-under-pressure-at-92-94-per-usd-ubi",
+      "domain": "afghanistannews.net",
+      "country": "Afghanistan",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Japan approves a record $82 . 8 billion defense budget , ramping up drones and stealth strike",
+      "url": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece",
+      "domain": "thehindu.com",
+      "country": "India",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Rising living costs weigh on holiday celebrations across Europe",
+      "url": "http://www.zimbabwestar.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+      "domain": "zimbabwestar.com",
+      "country": "Zimbabwe",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Credit risks set to widen across global sectors in 2027 amid AI and geopolitical uncertainty : Fitch",
+      "url": "http://www.afghanistannews.net/news/279524248/credit-risks-set-to-widen-across-global-sectors-in-2027-amid-ai-and-geopolitical-uncertainty-fitch",
+      "domain": "afghanistannews.net",
+      "country": "Afghanistan",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Japan  s JFE Steel sells entire Formosa Ha Tinh holding",
+      "url": "https://vir.com.vn/japans-jfe-steel-sells-entire-formosa-ha-tinh-holding-167807.html",
+      "domain": "vir.com.vn",
+      "country": "Vietnam",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
      {
       "title": "New £210 charge for thousands of drivers in cars registered after 2017",
       "url": "https://www.birminghammail.co.uk/motoring/motoring-news/new-210-charge-thousands-drivers-35083021",
@@ -492,91 +301,238 @@
       "domain": "therural.com.au",
       "country": "Australia",
       "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "PCC Hydrogen starts up first - of - its - kind ethanol - to - hydrogen plant",
-      "url": "https://www.hydrocarbonprocessing.com/news/2026/12/pcc-hydrogen-starts-up-first-of-its-kind-ethanol-to-hydrogen-plant/",
-      "domain": "hydrocarbonprocessing.com",
-      "country": "United States",
-      "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
-      "url": "http://www.bangladeshsun.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
-      "domain": "bangladeshsun.com",
-      "country": "Bangladesh",
-      "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "Wisconsin water withdrawals fall 9 % below 10 - year average",
-      "url": "https://wrjn.com/news/2026/12/23/wisconsin-water-withdrawals-fall-9-below-10-year-average4",
-      "domain": "wrjn.com",
-      "country": "United States",
-      "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "Asia fuel oil faces downside risk in early 2027 as supplies improve",
-      "url": "https://www.hydrocarbonprocessing.com/news/2026/12/asia-fuel-oil-faces-downside-risk-in-early-2027-as-supplies-improve/",
-      "domain": "hydrocarbonprocessing.com",
-      "country": "United States",
-      "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
-      "url": "http://www.jamaicantimes.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
-      "domain": "jamaicantimes.com",
-      "country": "Jamaica",
-      "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "Futures Suggest Wall Street To Open Mostly Up",
-      "url": "https://www.rttnews.com/story.aspx?Id=3725248",
-      "domain": "rttnews.com",
-      "country": "United States",
-      "published": "2026-12-23T14:30:00+00:00"
-     },
-     {
-      "title": "Qatar among GCC fastest - growing economies in 2027 with projected 10 . 9 % surge : Fitch",
-      "url": "https://www.zawya.com/en/economy/qatar-among-gccs-fastest-growing-economies-in-2027-with-projected-10.9-surge-fitch-3088885",
-      "domain": "zawya.com",
-      "country": "United Arab Emirates",
-      "published": "2026-12-23T14:30:00+00:00"
-     },
-     {
-      "title": "Iowa ag leaders celebrate E15 language of bill",
-      "url": "https://siouxcityjournal.com/news/state-regional/business/article_48029f8e-6132-4a0a-b3c6-25cc2b52b72b.html",
-      "domain": "siouxcityjournal.com",
-      "country": "United States",
-      "published": "2026-12-23T14:30:00+00:00"
-     },
-     {
-      "title": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 %",
-      "url": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
-      "domain": "sandiegouniontribune.com",
-      "country": "United States",
-      "published": "2026-12-23T14:30:00+00:00"
      }
     ],
-    "comercio_internacional": [
+    "geopolitica": [
      {
-      "title": "Trump signs bill that protects farmers and delays food aid cuts",
-      "url": "https://www.columbian.com/news/2026/dec/24/trump-signs-bill-that-protects-farmers-and-delays-food-aid-cuts/",
-      "domain": "columbian.com",
+      "title": "Trump says weighing whether Cuba military action necessary – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/25/trump-says-weighing-whether-cuba-military-action-necessary/",
+      "domain": "ghanamma.com",
+      "country": "Ghana",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Macron calls on Iranian president to stop  hostile action against France – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/25/macron-calls-on-iranian-president-to-stop-hostile-actions-against-france/",
+      "domain": "ghanamma.com",
+      "country": "Ghana",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Take picture by January 1  as expert echoes same message as Martin Lewis and MSE",
+      "url": "https://www.stokesentinel.co.uk/news/uk-world-news/take-picture-january-1-expert-11292967",
+      "domain": "stokesentinel.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Yearender : A year of energy pressure : Asia - Pacific turns to renewables , EVs for resilience",
+      "url": "http://www.beijingbulletin.com/news/279523847/yearender-a-year-of-energy-pressure-asia-pacific-turns-to-renewables-evs-for-resilience",
+      "domain": "beijingbulletin.com",
+      "country": "China",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Carnival Calabar : the history , bands and politics of Nigeria Christmas festival – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/25/carnival-calabar-the-history-bands-and-politics-of-nigerias-christmas-festival-2/",
+      "domain": "ghanamma.com",
+      "country": "Ghana",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "China says U . S . should  cease threats of force  against Cuba",
+      "url": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece",
+      "domain": "thehindu.com",
+      "country": "India",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Let Cuba breathe !",
+      "url": "https://links.org.au/let-cuba-breathe",
+      "domain": "links.org.au",
+      "country": "Australia",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Crumbling IRGC leadership is lying : US Treasury Secretary Bessent hits out over claims of oil tankers hitting mines",
+      "url": "http://www.afghanistannews.net/news/279524235/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines",
+      "domain": "afghanistannews.net",
+      "country": "Afghanistan",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Iranian , French presidents discuss regional crisis by phone",
+      "url": "http://www.iranherald.com/news/279524435/iranian-french-presidents-discuss-regional-crisis-by-phone",
+      "domain": "iranherald.com",
+      "country": "Iran",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+      "url": "https://www.canoncitydailyrecord.com/2026/12/24/retailers-cost-cutting-holidays/",
+      "domain": "canoncitydailyrecord.com",
       "country": "United States",
       "published": "2026-12-24T16:45:00+00:00"
      },
      {
-      "title": "India economy still resilient , external sector gaining strength : RBI bulletin",
-      "url": "https://www.prokerala.com/news/articles/a1853253.html",
+      "title": "What to Know About Trump Meeting With Israel Eisenkot",
+      "url": "https://www.deccanchronicle.com/news/current-affairs/what-to-know-about-trumps-meeting-with-israels-eisenkot-2017155",
+      "domain": "deccanchronicle.com",
+      "country": "India",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+      "url": "https://www.broomfieldenterprise.com/2026/12/24/retailers-cost-cutting-holidays/",
+      "domain": "broomfieldenterprise.com",
+      "country": "United States",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "1 million people in Yemen Taiz trapped by fighting",
+      "url": "https://www.pakistantoday.com.pk/2026/12/24/1-million-people-in-yemens-taiz-trapped-by-fighting-cut-off-from-supplies-un",
+      "domain": "pakistantoday.com.pk",
+      "country": "Pakistan",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Home shoppers have options with sharply higher mortgage rates",
+      "url": "https://www.canoncitydailyrecord.com/2026/12/24/navigating-higher-mortgage-rates/",
+      "domain": "canoncitydailyrecord.com",
+      "country": "United States",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Fed favored inflation measure shows prices climbed 3 . 8 % last month , above central bank target",
+      "url": "https://www.phillytrib.com/news/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target/article_a1a45880-7b44-4489-9c2e-b75e30adb5f1.html",
+      "domain": "phillytrib.com",
+      "country": "United States",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Europe seeks own strategic course as transatlantic ties fray",
+      "url": "http://www.parisguardian.com/news/279522964/europe-seeks-own-strategic-course-as-transatlantic-ties-fray",
+      "domain": "parisguardian.com",
+      "country": "France",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "As Trump considers military intervention , the rocky US - Cuba relationship comes into focus - WSVN 7News | Miami News , Weather , Sports",
+      "url": "https://wsvn.com/news/us-world/us-cuba-relations-trump-era/",
+      "domain": "wsvn.com",
+      "country": "United States",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced , and other Mideast news",
+      "url": "https://toronto.citynews.ca/2026/12/24/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/",
+      "domain": "toronto.citynews.ca",
+      "country": "",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Houthi - Saudi confrontation drags on as 2026 ends , retaliatory attacks dampen peace prospects",
+      "url": "https://www.prokerala.com/news/articles/a1853259.html",
       "domain": "prokerala.com",
       "country": "India",
       "published": "2026-12-24T16:45:00+00:00"
      },
      {
-      "title": "Christmas is costing Americans more , and paying it off could soon get even more expensive",
-      "url": "https://www.kmbc.com/article/christmas-is-costing-americans-more-and-paying-it-off-could-soon-get-even-more-expensive/74785182",
-      "domain": "kmbc.com",
+      "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
+      "url": "http://www.goskagit.com/news/ap_business/some-retailers-cut-costs-to-avoid-holiday-price-hikes-that-might-turn-off-us-shoppers/article_987bf66c-97ef-54ae-b847-f96f03b4ab88.html",
+      "domain": "goskagit.com",
       "country": "United States",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Europe seeks own strategic course as transatlantic ties fray",
+      "url": "http://www.irishsun.com/news/279522964/europe-seeks-own-strategic-course-as-transatlantic-ties-fray",
+      "domain": "irishsun.com",
+      "country": "Ireland",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Can economic growth bounce back in 2027 ?",
+      "url": "https://www.philstar.com/business/2026/12/25/2578975/can-economic-growth-bounce-back-2027",
+      "domain": "philstar.com",
+      "country": "Philippines",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Home shoppers have options with sharply higher mortgage rates",
+      "url": "https://www.coloradohometownweekly.com/2026/12/24/navigating-higher-mortgage-rates/",
+      "domain": "coloradohometownweekly.com",
+      "country": "United States",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+      "url": "https://www.coloradohometownweekly.com/2026/12/24/retailers-cost-cutting-holidays/",
+      "domain": "coloradohometownweekly.com",
+      "country": "United States",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Oil falls on Trump comments ruling out immediate Iran action",
+      "url": "https://thefrontierpost.com/oil-falls-on-trump-comments-ruling-out-immediate-iran-action/",
+      "domain": "thefrontierpost.com",
+      "country": "Pakistan",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Wall Street ticks higher on China trade truce extension ahead of holiday weekend",
+      "url": "https://www.ktvo.com/news/nation-world/wall-street-ticks-higher-on-china-trade-truce-extension-ahead-of-holiday-weekend/article_7243eb67-1c04-5d91-b5d5-ece2b9994489.html",
+      "domain": "ktvo.com",
+      "country": "United States",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Home shoppers have options with sharply higher mortgage rates",
+      "url": "https://www.broomfieldenterprise.com/2026/12/24/navigating-higher-mortgage-rates/",
+      "domain": "broomfieldenterprise.com",
+      "country": "United States",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Beyond the pilgrimage , Pakistanis are rediscovering Saudi Arabia",
+      "url": "https://thefrontierpost.com/beyond-the-pilgrimage-pakistanis-are-rediscovering-saudi-arabia/",
+      "domain": "thefrontierpost.com",
+      "country": "Pakistan",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Indian economy remains resilient in Q3 , but inflationary pressures becoming broad - based : RBI Bulletin",
+      "url": "http://www.azerbaijannews.net/news/279523075/indian-economy-remains-resilient-in-q3-but-inflationary-pressures-becoming-broad-based-rbi-bulletin",
+      "domain": "azerbaijannews.net",
+      "country": "Azerbaijan",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+      "url": "https://www.reporterherald.com/2026/12/24/retailers-cost-cutting-holidays/",
+      "domain": "reporterherald.com",
+      "country": "United States",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Yemen Houthis seize key peak overlooking besieged city",
+      "url": "https://www.naharnet.com:443/stories/en/324653-yemen-s-houthis-seize-key-peak-overlooking-besieged-city",
+      "domain": "naharnet.com",
+      "country": "Syria",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Ebola took her family in eastern DRC . Now she helping others survive",
+      "url": "https://www.wfp.org:443/stories/ebola-took-her-family-eastern-drc-now-shes-helping-others-survive",
+      "domain": "wfp.org",
+      "country": "Syria",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Yearender : Houthi - Saudi confrontation drags on as retaliatory attacks dampen peace prospects",
+      "url": "http://www.russiaherald.com/news/279523016/yearender-houthi-saudi-confrontation-drags-on-as-retaliatory-attacks-dampen-peace-prospects",
+      "domain": "russiaherald.com",
+      "country": "Russia",
       "published": "2026-12-24T16:00:00+00:00"
      },
      {
@@ -587,11 +543,321 @@
       "published": "2026-12-24T16:00:00+00:00"
      },
      {
-      "title": "Loose ends in India - US trade deal - The HinduBusinessLine",
-      "url": "https://www.thehindubusinessline.com/opinion/loose-ends-in-india-us-trade-deal/article71849825.ece",
-      "domain": "thehindubusinessline.com",
+      "title": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced",
+      "url": "https://www.manilatimes.net/2026/12/24/world/americas-emea/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced/2497382",
+      "domain": "manilatimes.net",
+      "country": "Philippines",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+      "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+      "domain": "oilprice.com",
+      "country": "United States",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Private equity is cashing in on autism therapy . Children are paying the price",
+      "url": "https://www.reporterherald.com/2026/12/24/private-equity-autism-therapy/",
+      "domain": "reporterherald.com",
+      "country": "United States",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Yearender : Houthi - Saudi confrontation drags on as retaliatory attacks dampen peace prospects",
+      "url": "http://www.iranherald.com/news/279523016/yearender-houthi-saudi-confrontation-drags-on-as-retaliatory-attacks-dampen-peace-prospects",
+      "domain": "iranherald.com",
+      "country": "Iran",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced , and other Mideast news",
+      "url": "http://www.hngnews.com/nation_world/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/article_a25f2ae2-9724-596f-b948-7b95ba4aeec2.html",
+      "domain": "hngnews.com",
+      "country": "United States",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Former prisoners describe torture and starvation in RSF detention",
+      "url": "https://www.reporterherald.com/2026/12/24/sudan-tortured-prisoners/",
+      "domain": "reporterherald.com",
+      "country": "United States",
+      "published": "2026-12-24T16:00:00+00:00"
+     }
+    ],
+    "transporte_maritimo": [
+     {
+      "title": "Macron calls on Iranian president to stop  hostile action against France – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/25/macron-calls-on-iranian-president-to-stop-hostile-actions-against-france/",
+      "domain": "ghanamma.com",
+      "country": "Ghana",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Take picture by January 1  as expert echoes same message as Martin Lewis and MSE",
+      "url": "https://www.stokesentinel.co.uk/news/uk-world-news/take-picture-january-1-expert-11292967",
+      "domain": "stokesentinel.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Yearender : A year of energy pressure : Asia - Pacific turns to renewables , EVs for resilience",
+      "url": "http://www.beijingbulletin.com/news/279523847/yearender-a-year-of-energy-pressure-asia-pacific-turns-to-renewables-evs-for-resilience",
+      "domain": "beijingbulletin.com",
+      "country": "China",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Strong dollar , year - end demand may keep rupee under pressure at 92 - 94 per USD : UBI",
+      "url": "http://www.afghanistannews.net/news/279524237/strong-dollar-year-end-demand-may-keep-rupee-under-pressure-at-92-94-per-usd-ubi",
+      "domain": "afghanistannews.net",
+      "country": "Afghanistan",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Iran says 3 tankers caught fire after hitting mines in Hormuz Strait",
+      "url": "http://www.iranherald.com/news/279524394/iran-says-3-tankers-caught-fire-after-hitting-mines-in-hormuz-strait",
+      "domain": "iranherald.com",
+      "country": "Iran",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Asia - Europe shipping costs surge 39 % in a month as port congestion , demand push rates up : Emkay",
+      "url": "http://www.beijingbulletin.com/news/279524240/asia-europe-shipping-costs-surge-39-in-a-month-as-port-congestion-demand-push-rates-up-emkay",
+      "domain": "beijingbulletin.com",
+      "country": "China",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Above the Clouds : Asmara , Eritrea Sunlit Sky Island – Eritrea Ministry Of Information",
+      "url": "https://shabait.com/2026/12/25/above-the-clouds-asmara-eritreas-sunlit-sky-island/",
+      "domain": "shabait.com",
+      "country": "Eritrea",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves , questions American  superpower  status",
+      "url": "http://www.afghanistannews.net/news/279524327/us-debt-secretary-iran-abbas-pazouki-mocks-bessent-over-oil-reserves-questions-american-superpower-status",
+      "domain": "afghanistannews.net",
+      "country": "Afghanistan",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves , questions American  superpower  status",
+      "url": "http://www.iranherald.com/news/279524327/us-debt-secretary-iran-abbas-pazouki-mocks-bessent-over-oil-reserves-questions-american-superpower-status",
+      "domain": "iranherald.com",
+      "country": "Iran",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Crumbling IRGC leadership is lying : US Treasury Secretary Bessent hits out over claims of oil tankers hitting mines",
+      "url": "http://www.afghanistannews.net/news/279524235/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines",
+      "domain": "afghanistannews.net",
+      "country": "Afghanistan",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves , questions American  superpower  status",
+      "url": "http://www.zimbabwestar.com/news/279524327/us-debt-secretary-iran-abbas-pazouki-mocks-bessent-over-oil-reserves-questions-american-superpower-status",
+      "domain": "zimbabwestar.com",
+      "country": "Zimbabwe",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Iranian , French presidents discuss regional crisis by phone",
+      "url": "http://www.iranherald.com/news/279524435/iranian-french-presidents-discuss-regional-crisis-by-phone",
+      "domain": "iranherald.com",
+      "country": "Iran",
+      "published": "2026-12-25T10:15:00+00:00"
+     },
+     {
+      "title": "Red Sea Global Brings Fairmont Legacy to Shura Island",
+      "url": "https://www.standard-freeholder.com/press-releases/business-wire/red-sea-global-brings-fairmonts-legacy-to-shura-island/",
+      "domain": "standard-freeholder.com",
+      "country": "Canada",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Macron says he asked Iranian president to stop  hostile action against France – The Frontier Post",
+      "url": "https://thefrontierpost.com/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france/",
+      "domain": "thefrontierpost.com",
+      "country": "Pakistan",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Letter : Corps is following sound science on Mississippi River dredging",
+      "url": "https://cdispatch.com/opinions/letter-corps-is-following-sound-science-on-mississippi-river-dredging/",
+      "domain": "cdispatch.com",
+      "country": "United States",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "What to Know About Trump Meeting With Israel Eisenkot",
+      "url": "https://www.deccanchronicle.com/news/current-affairs/what-to-know-about-trumps-meeting-with-israels-eisenkot-2017155",
+      "domain": "deccanchronicle.com",
       "country": "India",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "How Wheaties became the accidental breakfast of champions",
+      "url": "https://www.inforum.com/news/the-vault/how-wheaties-became-the-accidental-breakfast-of-champions",
+      "domain": "inforum.com",
+      "country": "United States",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Fed favored inflation measure shows prices climbed 3 . 8 % last month , above central bank target",
+      "url": "https://www.phillytrib.com/news/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target/article_a1a45880-7b44-4489-9c2e-b75e30adb5f1.html",
+      "domain": "phillytrib.com",
+      "country": "United States",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "I - 26 projects through Wester NC have long history of controversy",
+      "url": "https://carolinapublicpress.org/83483/i-26-projects-through-nc-mountains-have-long-history-of-controversy/",
+      "domain": "carolinapublicpress.org",
+      "country": "United States",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Europe seeks own strategic course as transatlantic ties fray",
+      "url": "http://www.parisguardian.com/news/279522964/europe-seeks-own-strategic-course-as-transatlantic-ties-fray",
+      "domain": "parisguardian.com",
+      "country": "France",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced , and other Mideast news",
+      "url": "https://toronto.citynews.ca/2026/12/24/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/",
+      "domain": "toronto.citynews.ca",
+      "country": "",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Europe seeks own strategic course as transatlantic ties fray",
+      "url": "http://www.irishsun.com/news/279522964/europe-seeks-own-strategic-course-as-transatlantic-ties-fray",
+      "domain": "irishsun.com",
+      "country": "Ireland",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Red Sea Global Brings Fairmont Legacy to Shura Island",
+      "url": "https://edmontonsun.com/press-releases/business-wire/red-sea-global-brings-fairmonts-legacy-to-shura-island/",
+      "domain": "edmontonsun.com",
+      "country": "Canada",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Beyond the pilgrimage , Pakistanis are rediscovering Saudi Arabia",
+      "url": "https://thefrontierpost.com/beyond-the-pilgrimage-pakistanis-are-rediscovering-saudi-arabia/",
+      "domain": "thefrontierpost.com",
+      "country": "Pakistan",
+      "published": "2026-12-24T16:45:00+00:00"
+     },
+     {
+      "title": "Yemen Houthis seize key peak overlooking besieged city",
+      "url": "https://www.naharnet.com:443/stories/en/324653-yemen-s-houthis-seize-key-peak-overlooking-besieged-city",
+      "domain": "naharnet.com",
+      "country": "Syria",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Red Sea Global Brings Fairmont Legacy to Shura Island",
+      "url": "https://www.saultstar.com/press-releases/business-wire/red-sea-global-brings-fairmonts-legacy-to-shura-island/",
+      "domain": "saultstar.com",
+      "country": "Canada",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced",
+      "url": "https://www.manilatimes.net/2026/12/24/world/americas-emea/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced/2497382",
+      "domain": "manilatimes.net",
+      "country": "Philippines",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Macron says he asked Iranian president to stop  hostile action against France",
+      "url": "https://timesofmalta.com/article/macron-says-asked-iranian-president-stop-hostile-actions-france.1139056",
+      "domain": "timesofmalta.com",
+      "country": "Malta",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+      "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+      "domain": "oilprice.com",
+      "country": "United States",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced , and other Mideast news",
+      "url": "http://www.hngnews.com/nation_world/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/article_a25f2ae2-9724-596f-b948-7b95ba4aeec2.html",
+      "domain": "hngnews.com",
+      "country": "United States",
+      "published": "2026-12-24T16:00:00+00:00"
+     },
+     {
+      "title": "Billionaire Tzaneros family heir and socialite wife celebrate festive season at exclusive Sydney venue amid last ditch effort to keep collapsed shipping empire",
+      "url": "https://www.dailymail.com/news/article-16391749/Billionaire-Tzaneros-family-heir-socialite-wife-celebrate-festive-season-exclusive-Sydney-venue-amid-ditch-effort-shipping-empire.html",
+      "domain": "dailymail.com",
+      "country": "United States",
       "published": "2026-12-24T01:15:00+00:00"
+     },
+     {
+      "title": "St . John Theatre must move after parish ends lease",
+      "url": "https://www.wdsu.com/article/st-john-theatre-must-move-after-parish-ends-lease/74786051",
+      "domain": "wdsu.com",
+      "country": "United States",
+      "published": "2026-12-24T01:15:00+00:00"
+     },
+     {
+      "title": "Visitors from near and far descend upon the River Parishes to view traditional Christmas Eve levee bonfires",
+      "url": "https://louisianaradionetwork.com/2026/12/23/49393/",
+      "domain": "louisianaradionetwork.com",
+      "country": "United States",
+      "published": "2026-12-24T01:15:00+00:00"
+     },
+     {
+      "title": "FIRST ALERT WEATHER : Some could see teens overnight",
+      "url": "https://www.ky3.com/2026/12/24/first-alert-weather-some-could-see-teens-overnight/",
+      "domain": "ky3.com",
+      "country": "United States",
+      "published": "2026-12-24T01:15:00+00:00"
+     },
+     {
+      "title": "After Eisenkot Visit , Trump Strategy of Pressuring Iran Faces Growing Limits – NIAC",
+      "url": "https://niacouncil.org/after-eisenkots-visit-trumps-strategy-of-pressuring-iran-faces-growing-limits/",
+      "domain": "niacouncil.org",
+      "country": "Iran",
+      "published": "2026-12-24T01:15:00+00:00"
+     },
+     {
+      "title": "an appalling record of human rights abuses ....",
+      "url": "https://yourdemocracy.net/drupal/node/62317",
+      "domain": "yourdemocracy.net",
+      "country": "",
+      "published": "2026-12-23T21:15:00+00:00"
+     },
+     {
+      "title": "Year in Review Anoka County",
+      "url": "https://www.hometownsource.com/abc_newspapers/news/local/year-in-review-anoka-county/article_ee1a5e35-4f76-43e5-82aa-c8d24c12abe0.html",
+      "domain": "hometownsource.com",
+      "country": "United States",
+      "published": "2026-12-23T21:15:00+00:00"
+     },
+     {
+      "title": "Fed favored inflation measure shows prices climbed 3 . 8 % last month , above central bank target",
+      "url": "https://www.wtvy.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/",
+      "domain": "wtvy.com",
+      "country": "United States",
+      "published": "2026-12-23T21:15:00+00:00"
+     },
+     {
+      "title": "Oil Prices Drop 3 % After Trump Confirms No Military",
+      "url": "https://www.marinelink.com/news/oil-prices-drop-trump-confirms-military-545327",
+      "domain": "marinelink.com",
+      "country": "United States",
+      "published": "2026-12-23T21:15:00+00:00"
      },
      {
       "title": "U . S .- China Year in Review : Trump - Xi Summits , AI Competition",
@@ -599,134 +865,14 @@
       "domain": "foreignpolicy.com",
       "country": "United States",
       "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
-      "url": "http://www.batonrougepost.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
-      "domain": "batonrougepost.com",
-      "country": "United States",
-      "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
-      "url": "http://www.bangladeshsun.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
-      "domain": "bangladeshsun.com",
-      "country": "Bangladesh",
-      "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
-      "url": "http://www.jamaicantimes.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
-      "domain": "jamaicantimes.com",
-      "country": "Jamaica",
-      "published": "2026-12-23T21:15:00+00:00"
-     },
-     {
-      "title": "Transcript : Trump Aides Leak Damning Details about His Angry Delusions",
-      "url": "https://newrepublic.com/article/219347/transcript-trump-aides-leak-damning-details-angry-delusions",
-      "domain": "newrepublic.com",
-      "country": "United States",
-      "published": "2026-12-23T14:30:00+00:00"
-     },
-     {
-      "title": "US Senate clears 5 - year farm bill with delay to SNAP funding changes",
-      "url": "https://www.mississippivalleypublishing.com/daily_gate/daily_gate/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/article_ead1337b-6f06-45f3-a957-62c34aacad30.html",
-      "domain": "mississippivalleypublishing.com",
-      "country": "United States",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "People of UP will unravel BJP in 2027 elections : Akhilesh Yadav hits back at PM Modi over carpet industry remarks",
-      "url": "http://www.indiagazette.com/news/279519190/people-of-up-will-unravel-bjp-in-2027-elections-akhilesh-yadav-hits-back-at-pm-modi-over-carpet-industry-remarks",
-      "domain": "indiagazette.com",
-      "country": "India",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "People of UP will unravel BJP in 2027 elections : Akhilesh Yadav hits back at PM Modi over carpet industry remarks",
-      "url": "http://www.brazilsun.com/news/279519190/people-of-up-will-unravel-bjp-in-2027-elections-akhilesh-yadav-hits-back-at-pm-modi-over-carpet-industry-remarks",
-      "domain": "brazilsun.com",
-      "country": "Brazil",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "Westbrook Business Recovering From This Year Immigration Crackdown",
-      "url": "https://coast931.com/news/074470-immigration-crackdown-hits-westbrook-factory/",
-      "domain": "coast931.com",
-      "country": "United States",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "ASI proposes trade remedies on lamb imports to the US International Trade Commission",
-      "url": "https://www.thefencepost.com/news/asi-proposes-trade-remedies-on-lamb-imports-to-the-us-international-trade-commission/",
-      "domain": "thefencepost.com",
-      "country": "United States",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "People of UP will unravel BJP in 2027 elections : Akhilesh Yadav hits back at PM Modi over carpet industry remarks",
-      "url": "http://www.mainemirror.com/news/279519190/people-of-up-will-unravel-bjp-in-2027-elections-akhilesh-yadav-hits-back-at-pm-modi-over-carpet-industry-remarks",
-      "domain": "mainemirror.com",
-      "country": "United States",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "The Greatest Gift , 2026 Will End",
-      "url": "https://www.dailykos.com/stories/2026/12/22/800145059/community/the-greatest-gift-2026-will-end/",
-      "domain": "dailykos.com",
-      "country": "United States",
-      "published": "2026-12-22T18:15:00+00:00"
-     },
-     {
-      "title": "Smith : Not only fossil fuels",
-      "url": "https://www.rutlandherald.com/opinion/commentary/smith-not-only-fossil-fuels/article_2c395064-6039-5647-9f14-8a8ed9ecfaa0.html",
-      "domain": "rutlandherald.com",
-      "country": "United States",
-      "published": "2026-12-22T06:30:00+00:00"
-     },
-     {
-      "title": "Finally , New Farm Bill Offers A Little Stability",
-      "url": "https://www.yankton.net/opinion/editorials/article_94006aa7-1290-4ac8-9237-d71f6bcb64a6.html",
-      "domain": "yankton.net",
-      "country": "United States",
-      "published": "2026-12-22T06:30:00+00:00"
-     },
-     {
-      "title": "U . S . Senate losing OBGYN from Kansas but gaining one from Minnesota",
-      "url": "https://jcpost.com/posts/fbc20769-0d49-4e40-ab98-8b3e921cea6c",
-      "domain": "jcpost.com",
-      "country": "United States",
-      "published": "2026-12-22T04:00:00+00:00"
-     }
-    ],
-    "produccion_agroindustrial": [
-     {
-      "title": "Bangladesh ships first - ever consignment of brown eggs to Bhutan",
-      "url": "https://www.thedailystar.net/business/news/bangladesh-ships-first-ever-consignment-brown-eggs-bhutan-4368821",
-      "domain": "thedailystar.net",
-      "country": "Bangladesh",
-      "published": "2026-12-24T16:45:00+00:00"
-     },
-     {
-      "title": "DATCP Secretary Romanski Concludes Decades of Public Service , Leaving Evers Administration with a Legacy of Investing in Agriculture and Connecting the Dots between Farmers , Businesses , and Consumers",
-      "url": "https://wncy.com/2026/12/24/datcp-secretary-romanski-concludes-decades-of-public-service-leaving-evers-administration-with-a-legacy-of-investing-in-agriculture-and-connecting-the-dots-between-farmers-businesses-and-consumers/",
-      "domain": "wncy.com",
-      "country": "United States",
-      "published": "2026-12-24T16:00:00+00:00"
-     },
-     {
-      "title": "RAWR Recalled One Lot of Chicken Eats Raw Cat Food After an FDA Sample Found Salmonellaat a Distributor . The Company Says Its Own Test Came Back Negative and Wants FDA Paperwork . Fifteen Months Ago It Was the Same Product , Bird Flu , a Dead Cat an...",
-      "url": "https://www.foodpoisonjournal.com/food-poisoning-information/rawr-recalled-one-lot-of-chicken-eats-raw-cat-food-after-an-fda-sample-found-salmonellaat-a-distributor-the-company-says-its-own-test-came-back-negative-and-wants-fdas-paperwork-fiftee/",
-      "domain": "foodpoisonjournal.com",
-      "country": "United States",
-      "published": "2026-12-24T16:00:00+00:00"
      }
     ]
    },
    "errors": {
-    "geopolitica": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "transporte_maritimo": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "commodities_agricolas": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "comercio_internacional": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "produccion_agroindustrial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "economia_mundial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc"
    }
   }
