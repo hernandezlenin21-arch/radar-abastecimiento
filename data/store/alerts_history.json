@@ -1,5 +1,21 @@
 [
  {
+  "indicator": "usd_index",
+  "name": "Índice del dólar (amplio, nominal)",
+  "group": "macro",
+  "date": "2026-12-18",
+  "source": "FRED — Federal Reserve Bank of St. Louis",
+  "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+  "frequency": "diaria",
+  "id": "42b178a21f55",
+  "rule": "dato_obsoleto",
+  "severity": "informativo",
+  "title": "Índice del dólar (amplio, nominal): dato sin actualizar (8 días)",
+  "evidence": "Última observación 2026-12-18; frecuencia esperada diaria.",
+  "action": "Revisar el estado del conector o la publicación de la fuente.",
+  "first_seen": "2026-12-25T19:14:21-06:00"
+ },
+ {
   "indicator": "wti",
   "name": "Petróleo WTI (Cushing, spot)",
   "group": "energia",
