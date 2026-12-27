@@ -1,7 +1,7 @@
 {
  "nhc": {
   "ok": true,
-  "at": "2026-12-26T23:52:01-06:00",
+  "at": "2026-12-27T07:26:03-06:00",
   "data": {
    "storms": [],
    "url": "https://www.nhc.noaa.gov/"
@@ -9,7 +9,7 @@
  },
  "enso": {
   "ok": true,
-  "at": "2026-12-26T23:52:01-06:00",
+  "at": "2026-12-27T07:26:03-06:00",
   "data": {
    "status": "El Ni&ntilde;o Advisory &nbsp;",
    "synopsis_en": "&nbsp; A strong-to-very strong El Ni&ntilde;o is likely through January-March 2027 (remaining greater than an 81&#37; chance), before weakening through the Northern Hemisphere spring.",
@@ -18,379 +18,300 @@
  },
  "news": {
   "ok": true,
-  "at": "2026-12-26T23:52:01-06:00",
+  "at": "2026-12-27T07:26:03-06:00",
   "data": {
    "raw": {
-    "comercio_internacional": [
+    "energia": [
      {
-      "title": "70 , 000 gallons of diesel seized from ship headed to Cuba",
-      "url": "https://www.kcci.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
-      "domain": "kcci.com",
+      "title": "Energy sector reforms : Jigawa , ASAD sign ₦1bn CNG deal as Namadi inaugurates State Electricity Commission",
+      "url": "https://thesun.ng/energy-sector-reforms-jigawa-asad-sign-%E2%82%A61bn-cng-deal-as-namadi-inaugurates-state-electricity-commission/",
+      "domain": "thesun.ng",
+      "country": "",
+      "published": "2026-12-27T12:15:00+00:00"
+     },
+     {
+      "title": "Rupee Outlook 2027 : Strong Capital Flows & Trade Ties Could Cushion Global Turbulence",
+      "url": "https://www.freepressjournal.in/business/rupee-outlook-2027-strong-capital-flows-trade-ties-could-cushion-global-turbulence",
+      "domain": "freepressjournal.in",
+      "country": "India",
+      "published": "2026-12-27T12:15:00+00:00"
+     },
+     {
+      "title": "World Business | The Peninsula Qatar",
+      "url": "https://thepeninsulaqatar.com/category/World-Business",
+      "domain": "thepeninsulaqatar.com",
+      "country": "Qatar",
+      "published": "2026-12-27T12:00:00+00:00"
+     },
+     {
+      "title": "What will happen to global oil prices in 2028 ? Forecasts from leading banks and energy agencies",
+      "url": "https://news.az/news/what-will-happen-to-global-oil-prices-in-2028-forecasts-from-leading-banks-and-energy-agencies",
+      "domain": "news.az",
+      "country": "Azerbaijan",
+      "published": "2026-12-27T10:45:00+00:00"
+     },
+     {
+      "title": "FPIs pull out over ₹1 lakh crore from Indian equities in 2026",
+      "url": "https://www.thehindubusinessline.com/markets/fpis-pull-out-over-1-lakh-crore-from-indian-equities-in-2026/article71861423.ece",
+      "domain": "thehindubusinessline.com",
+      "country": "India",
+      "published": "2026-12-27T10:45:00+00:00"
+     },
+     {
+      "title": "Volatile ride ahead , but rupee set to navigate with more resilience in 2027",
+      "url": "https://www.business-standard.com/finance/news/volatile-ride-ahead-but-rupee-set-to-navigate-with-more-resilience-in-2027-126122700304_1.html",
+      "domain": "business-standard.com",
+      "country": "India",
+      "published": "2026-12-27T10:15:00+00:00"
+     },
+     {
+      "title": "Cement makers ramp up capacity as slower growth , fuel costs squeeze margins",
+      "url": "https://www.business-standard.com/industry/news/cement-makers-ramp-up-capacity-as-slower-growth-fuel-costs-squeeze-margins-126122700158_1.html",
+      "domain": "business-standard.com",
+      "country": "India",
+      "published": "2026-12-27T10:15:00+00:00"
+     },
+     {
+      "title": "Seriously rude joke that made the late Queen  shriek with laughter",
+      "url": "https://www.express.co.uk/news/royal/2276512/seriously-rude-joke-made-late",
+      "domain": "express.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-27T10:00:00+00:00"
+     },
+     {
+      "title": "What Made America Exceptional and What Undoing It",
+      "url": "https://www.americanthinker.com/articles/2026/12/what-made-america-exceptional-and-what-s-undoing-it/",
+      "domain": "americanthinker.com",
+      "country": "United States",
+      "published": "2026-12-27T10:00:00+00:00"
+     },
+     {
+      "title": "How bridges , ferries , pipelines reshape ties across Taiwan Strait",
+      "url": "http://www.beijingbulletin.com/news/279527205/how-bridges-ferries-pipelines-reshape-ties-across-taiwan-strait",
+      "domain": "beijingbulletin.com",
+      "country": "China",
+      "published": "2026-12-27T09:45:00+00:00"
+     },
+     {
+      "title": "Russia unveils 506 new weapons in 2026 as global energy crisis boosts oil revenue",
+      "url": "https://www.bankingnews.gr/diethni/articles/919388/russia-unveils-506-new-weapons-in-2026-as-global-energy-crisis-boosts-oil-revenue%20title=",
+      "domain": "bankingnews.gr",
+      "country": "Greece",
+      "published": "2026-12-27T09:45:00+00:00"
+     },
+     {
+      "title": "Is Your Vehicle Ready for South Georgia Next Cold Snap ?",
+      "url": "https://www.walb.com/sponsored/powerhouse-automotive-group/is-your-vehicle-ready-south-georgias-next-cold-snap/",
+      "domain": "walb.com",
+      "country": "United States",
+      "published": "2026-12-27T08:45:00+00:00"
+     },
+     {
+      "title": "Will Trump  maximum pressure  on Cuba turn into military action ?",
+      "url": "https://www.heraldscotland.com/news/26848040.will-trumps-maximum-pressure-cuba-turn-military-action/",
+      "domain": "heraldscotland.com",
+      "country": "United Kingdom",
+      "published": "2026-12-27T08:45:00+00:00"
+     },
+     {
+      "title": "Blind mystic Baba Vanga predictions for 2027 | News Weird",
+      "url": "https://metro.co.uk/2026/12/27/blind-mystic-baba-vangas-predictions-2027-29851972/",
+      "domain": "metro.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-27T08:00:00+00:00"
+     },
+     {
+      "title": "2026 : The year that was , in photos",
+      "url": "https://www.rappler.com/world/2026-biggest-news-in-photos/",
+      "domain": "rappler.com",
+      "country": "Philippines",
+      "published": "2026-12-27T08:00:00+00:00"
+     },
+     {
+      "title": "Oil prices , trading activity of foreign investors ,   IIP data to drive markets this week : Analysts",
+      "url": "https://www.dailyexcelsior.com/oil-prices-trading-activity-of-foreign-investors-iip-data-to-drive-markets-this-week-analysts/",
+      "domain": "dailyexcelsior.com",
+      "country": "India",
+      "published": "2026-12-27T08:00:00+00:00"
+     },
+     {
+      "title": "MOL targets 2030 start for geothermal heat production in Budapest",
+      "url": "https://tradearabia.com:443/News/491816/MOL-targets-2030-start-for-geothermal-heat-production-in-Budapest/OGN",
+      "domain": "tradearabia.com",
+      "country": "United Arab Emirates",
+      "published": "2026-12-27T07:00:00+00:00"
+     },
+     {
+      "title": "Three key trends shaping fuel cell adoption for data centre power",
+      "url": "https://tradearabia.com:443/News/491817/Three-key-trends-shaping-fuel-cell-adoption-for-data-centre-power/OGN",
+      "domain": "tradearabia.com",
+      "country": "United Arab Emirates",
+      "published": "2026-12-27T07:00:00+00:00"
+     },
+     {
+      "title": "Stock Market Outlook , Crude Oil Prices , FII Flows & IIP Data To Drive Final Trading Week Of 2026",
+      "url": "https://www.freepressjournal.in/business/stock-market-outlook-crude-oil-prices-fii-flows-iip-data-to-drive-final-trading-week-of-2026",
+      "domain": "freepressjournal.in",
+      "country": "India",
+      "published": "2026-12-27T07:00:00+00:00"
+     },
+     {
+      "title": "Kazakhstan 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
+      "url": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co",
+      "domain": "euronews.com",
+      "country": "United States",
+      "published": "2026-12-27T06:45:00+00:00"
+     },
+     {
+      "title": "Sensex , Nifty enter final trading week of 2026 after sharp losses : 7 key triggers to watch",
+      "url": "https://www.moneycontrol.com/news/business/markets/sensex-nifty-enter-final-trading-week-of-2026-after-sharp-losses-7-key-triggers-to-watch-14111829.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-12-27T06:45:00+00:00"
+     },
+     {
+      "title": "Chery Stockman spotted as exec admits diesel PHEV cost gap",
+      "url": "https://carnewschina.com/2026/12/27/chery-stockman-rely-hi800-spotted-diesel-phev-cost/",
+      "domain": "carnewschina.com",
+      "country": "China",
+      "published": "2026-12-27T06:45:00+00:00"
+     },
+     {
+      "title": "Bristol moved one stop closer on the line to an arena this year with new train station",
+      "url": "https://www.bristolpost.co.uk/news/bristol-news/bristol-moved-one-stop-closer-11264406",
+      "domain": "bristolpost.co.uk",
+      "country": "United Kingdom",
+      "published": "2026-12-27T06:45:00+00:00"
+     },
+     {
+      "title": "Pakistan 2026 energy crisis : Oil shock sends petrol to Rs458 per litre",
+      "url": "https://www.samaa.tv/2087362955-pakistan-s-2026-energy-crisis-oil-shock-sends-petrol-to-rs458-per-litre",
+      "domain": "samaa.tv",
+      "country": "Pakistan",
+      "published": "2026-12-27T06:45:00+00:00"
+     },
+     {
+      "title": "Argentina China - built EV ban could hit Ford , GM , and Tesla",
+      "url": "https://carnewschina.com/2026/12/27/argentina-china-built-ev-ban-ford-gm-tesla/",
+      "domain": "carnewschina.com",
+      "country": "China",
+      "published": "2026-12-27T06:45:00+00:00"
+     },
+     {
+      "title": "Canaries in a coal mine : Energy transitions in Appalachian coal regions , and a roadmap for the rocky transition out of coal",
+      "url": "https://www.ntxe-news.com/artman/publish/article_127933.shtml",
+      "domain": "ntxe-news.com",
       "country": "United States",
       "published": "2026-12-27T05:30:00+00:00"
      },
      {
-      "title": "Dominican diesel seizure fuels Cuba invasion theories",
-      "url": "https://www.dailyliberal.com.au/story/9414246/dominican-diesel-seizure-fuels-cuba-invasion-theories/",
-      "domain": "dailyliberal.com.au",
-      "country": "Australia",
+      "title": "10 Of The Most Satisfying Electric Vehicles Available Today ( According To Drivers )",
+      "url": "https://www.slashgear.com/2352290/most-satisying-electric-vehicles-according-drivers/",
+      "domain": "slashgear.com",
+      "country": "United States",
       "published": "2026-12-27T05:30:00+00:00"
      },
      {
-      "title": "Why are tensions high between the US and Cuba right now ?",
-      "url": "https://www.kosovarja-ks.com/en/2026/12/tensions-cuba/",
-      "domain": "kosovarja-ks.com",
-      "country": "Kosovo",
-      "published": "2026-12-27T04:30:00+00:00"
-     },
-     {
-      "title": "70 , 000 gallons of diesel seized from ship headed to Cuba",
-      "url": "https://www.koco.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
-      "domain": "koco.com",
+      "title": "Inside The U . S . Oil Play Unlocking Iraq 12 Million Bpd Megafield Reset  | Peak Oil News and Message Boards",
+      "url": "https://peakoil.com/production/inside-the-u-s-oil-play-unlocking-iraqs-12-million-bpd-megafield-reset",
+      "domain": "peakoil.com",
       "country": "United States",
       "published": "2026-12-27T04:30:00+00:00"
      },
      {
-      "title": "Dominican diesel seizure fuels Cuba invasion theories",
-      "url": "https://www.bendigoadvertiser.com.au/story/9414246/dominican-diesel-seizure-fuels-cuba-invasion-theories/",
-      "domain": "bendigoadvertiser.com.au",
-      "country": "Australia",
+      "title": "Agsafe Weekly Rural Report | infonews . co . nz New Zealand News",
+      "url": "https://www.infonews.co.nz/news.cfm?id=129475",
+      "domain": "infonews.co.nz",
+      "country": "New Zealand",
+      "published": "2026-12-27T04:30:00+00:00"
+     },
+     {
+      "title": "Strong dollar , year - end demand may keep rupee under pressure at 92 - 94 per USD : UBI",
+      "url": "http://www.northkoreatimes.com/news/279524237/strong-dollar-year-end-demand-may-keep-rupee-under-pressure-at-92-94-per-usd-ubi",
+      "domain": "northkoreatimes.com",
+      "country": "North Korea",
       "published": "2026-12-27T04:00:00+00:00"
      },
      {
-      "title": "Geoeconomic Predictions For 2027 - Analysis",
-      "url": "https://www.eurasiareview.com/27122026-geoeconomic-predictions-for-2027-analysis/",
+      "title": "Libya Loses $56 . 8 Million In Oil Revenue : Can The State Protect Its Wealth Amid Renewed Instability ? – Analysis",
+      "url": "https://www.eurasiareview.com/27122026-libya-loses-56-8-million-in-oil-revenue-can-the-state-protect-its-wealth-amid-renewed-instability-analysis/",
       "domain": "eurasiareview.com",
       "country": "United States",
       "published": "2026-12-27T04:00:00+00:00"
      },
      {
-      "title": "70 , 000 gallons of diesel seized from ship headed to Cuba",
-      "url": "https://www.wbaltv.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
-      "domain": "wbaltv.com",
+      "title": "Indian Railway 2026 safety push : Consequential train accidents fall to 7 amid Rs 1 . 20 lakh crore safety push , rapid Kavach rollout",
+      "url": "https://www.moneycontrol.com/news/business/indian-railways-2026-safety-push-consequential-train-accidents-fall-to-7-amid-rs-1-20-lakh-crore-safety-push-rapid-kavach-rollout-14111747.html",
+      "domain": "moneycontrol.com",
+      "country": "India",
+      "published": "2026-12-27T04:00:00+00:00"
+     },
+     {
+      "title": "LUNR Aerospace Announces Completion of Liquefied Natural Gas Run Tank for Anchor 1 , Progressing Toward ENGINE - 0 Test Preparation",
+      "url": "http://www.clevelandstar.com/news/279526890/lunr-aerospace-announces-completion-of-liquefied-natural-gas-run-tank-for-anchor-1-progressing-toward-engine-0-test-preparation",
+      "domain": "clevelandstar.com",
       "country": "United States",
       "published": "2026-12-27T04:00:00+00:00"
      },
      {
-      "title": "70 , 000 gallons of diesel seized from ship headed to Cuba",
-      "url": "https://www.wpbf.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
-      "domain": "wpbf.com",
-      "country": "United States",
-      "published": "2026-12-27T04:00:00+00:00"
-     },
-     {
-      "title": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba",
-      "url": "https://www.the-messenger.com/news/world/article_2276d6b2-d4e8-5d88-8496-a9a8cfa24522.html",
-      "domain": "the-messenger.com",
-      "country": "United States",
-      "published": "2026-12-27T04:00:00+00:00"
-     },
-     {
-      "title": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba",
-      "url": "http://www.leadertelegram.com/news/world/dominican-republic-seizes-70-000-gallons-of-diesel-from-ship-headed-to-cuba/article_ab9eb852-dd4f-5d70-8f66-c32eee6ef330.html",
-      "domain": "leadertelegram.com",
-      "country": "United States",
-      "published": "2026-12-27T04:00:00+00:00"
-     },
-     {
-      "title": "Dominican diesel seizure fuels Cuba invasion theories",
-      "url": "https://www.examiner.com.au/story/9414246/dominican-diesel-seizure-fuels-cuba-invasion-theories/",
-      "domain": "examiner.com.au",
-      "country": "Australia",
-      "published": "2026-12-27T04:00:00+00:00"
-     },
-     {
-      "title": "70 , 000 gallons of diesel seized from ship headed to Cuba",
-      "url": "https://www.wmtw.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
-      "domain": "wmtw.com",
-      "country": "United States",
-      "published": "2026-12-27T03:30:00+00:00"
-     },
-     {
-      "title": "Dominican diesel seizure fuels Cuba invasion theories",
-      "url": "https://www.newcastleherald.com.au/story/9414246/dominican-diesel-seizure-fuels-cuba-invasion-theories/",
-      "domain": "newcastleherald.com.au",
+      "title": "Governance should be principal campaign document of",
+      "url": "https://thesun.ng/governance-should-be-principal-campaign-document-of-an-incumbent-govt-ufomba/",
+      "domain": "thesun.ng",
       "country": "",
       "published": "2026-12-27T03:30:00+00:00"
      },
      {
-      "title": "Dominican diesel seizure fuels Cuba invasion theories",
-      "url": "https://www.westernadvocate.com.au/story/9414246/dominican-diesel-seizure-fuels-cuba-invasion-theories/",
-      "domain": "westernadvocate.com.au",
-      "country": "Australia",
-      "published": "2026-12-27T03:30:00+00:00"
-     },
-     {
-      "title": "Cuba will not surrender : President Diaz - Canel offers US dialogue but rules out giving up sovereignty",
-      "url": "https://economictimes.indiatimes.com/news/international/world-news/cuba-will-not-surrender-president-diaz-canel-offers-us-dialogue-but-rules-out-giving-up-sovereignty/articleshow/137073478.cms",
-      "domain": "economictimes.indiatimes.com",
+      "title": "Stocks to buy this week for short term : Gokaldas Exports , Natco Pharma , Engineers India , Adani Power",
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html",
+      "domain": "livemint.com",
       "country": "India",
       "published": "2026-12-27T03:30:00+00:00"
      },
      {
-      "title": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba",
-      "url": "https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524",
-      "domain": "abcnews.com",
-      "country": "United States",
+      "title": "Eskom hits six - year high , saves R4 . 1bn as SA marks 587 days without load shedding",
+      "url": "https://www.citizen.co.za/news/eskom-hits-six-year-high-saves-r4-1bn-sa-marks-587-days-without-load-shedding/",
+      "domain": "citizen.co.za",
+      "country": "South Africa",
       "published": "2026-12-27T03:00:00+00:00"
      },
      {
-      "title": "Sauce for the Goose : When NDC Shares Rice It Is  State Theft , When Bawumia Shares Rice It Is  Compassion  Exposing the Hypocrisy of Dennis Miracles Aboagye – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/27/sauce-for-the-goose-when-ndc-shares-rice-it-is-state-theft-when-bawumia-shares-rice-it-is-compassion-exposing-the-hypocrisy-of-dennis-miracles-aboagye-6/",
-      "domain": "ghanamma.com",
-      "country": "Ghana",
-      "published": "2026-12-27T03:00:00+00:00"
-     },
-     {
-      "title": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba",
-      "url": "https://jamaica-gleaner.com/article/world-news/20261226/dominican-republic-seizes-70000-gallons-diesel-ship-headed-cuba",
-      "domain": "jamaica-gleaner.com",
-      "country": "Jamaica",
-      "published": "2026-12-27T03:00:00+00:00"
-     },
-     {
-      "title": "70 , 000 gallons of diesel seized from ship headed to Cuba",
-      "url": "https://www.wvtm13.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
-      "domain": "wvtm13.com",
-      "country": "United States",
-      "published": "2026-12-27T03:00:00+00:00"
-     },
-     {
-      "title": "70 , 000 gallons of diesel seized from ship headed to Cuba",
-      "url": "https://www.wesh.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
-      "domain": "wesh.com",
+      "title": "Gas prices up in the Killeen area",
+      "url": "https://kdhnews.com/news/local/gas-prices-up-in-the-killeen-area/article_eb4994d6-8672-4d9f-b98f-10c433efe9a4.html",
+      "domain": "kdhnews.com",
       "country": "United States",
       "published": "2026-12-27T02:45:00+00:00"
      },
      {
-      "title": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba",
-      "url": "http://www.thegazette.com/news/world/dominican-republic-seizes-70-000-gallons-of-diesel-from-ship-headed-to-cuba/article_33193220-5d26-5aca-bcce-550bea4cecf7.html",
-      "domain": "thegazette.com",
-      "country": "United States",
-      "published": "2026-12-27T02:45:00+00:00"
-     },
-     {
-      "title": "Sauce for the Goose : When NDC Shares Rice It Is  State Theft , When Bawumia Shares Rice It Is  Compassion  Exposing the Hypocrisy of Dennis Miracles Aboagye – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/27/sauce-for-the-goose-when-ndc-shares-rice-it-is-state-theft-when-bawumia-shares-rice-it-is-compassion-exposing-the-hypocrisy-of-dennis-miracles-aboagye-5/",
-      "domain": "ghanamma.com",
-      "country": "Ghana",
-      "published": "2026-12-27T02:45:00+00:00"
-     },
-     {
-      "title": "Dominican Republic seizes 265k litres of diesel from ship headed to Cuba",
-      "url": "https://www.asiaone.com:443/world/dominican-republic-seizes-265k-litres-diesel-ship-headed-cuba",
-      "domain": "asiaone.com",
-      "country": "Singapore",
-      "published": "2026-12-27T02:45:00+00:00"
-     },
-     {
-      "title": "70 , 000 gallons of diesel seized from ship headed to Cuba",
-      "url": "https://www.mynbc5.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
-      "domain": "mynbc5.com",
-      "country": "United States",
-      "published": "2026-12-27T02:45:00+00:00"
-     },
-     {
-      "title": "70 , 000 gallons of diesel seized from ship headed to Cuba",
-      "url": "https://www.4029tv.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
-      "domain": "4029tv.com",
-      "country": "United States",
-      "published": "2026-12-27T02:45:00+00:00"
-     },
-     {
-      "title": "Sauce for the Goose : When NDC Shares Rice It Is  State Theft , When Bawumia Shares Rice It Is  Compassion  Exposing the Hypocrisy of Dennis Miracles Aboagye – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/27/sauce-for-the-goose-when-ndc-shares-rice-it-is-state-theft-when-bawumia-shares-rice-it-is-compassion-exposing-the-hypocrisy-of-dennis-miracles-aboagye-4/",
-      "domain": "ghanamma.com",
-      "country": "Ghana",
-      "published": "2026-12-27T02:30:00+00:00"
-     },
-     {
-      "title": "Are these four popular new year resolutions good for the planet ?",
-      "url": "https://theshillongtimes.com/2026/12/27/are-these-four-popular-new-year-resolutions-good-for-the-planet/",
-      "domain": "theshillongtimes.com",
-      "country": "India",
-      "published": "2026-12-27T02:00:00+00:00"
-     },
-     {
-      "title": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba",
-      "url": "https://www.wlrn.org/americas/2026-12-26/dominican-republic-seizes-70-000-gallons-of-diesel-from-ship-headed-to-cuba",
-      "domain": "wlrn.org",
+      "title": "LUNR Aerospace Announces Completion of Liquefied Natural Gas Run Tank for Anchor 1 , Progressing Toward ENGINE - 0 Test Preparation",
+      "url": "http://www.hawaiitelegraph.com/news/279526890/lunr-aerospace-announces-completion-of-liquefied-natural-gas-run-tank-for-anchor-1-progressing-toward-engine-0-test-preparation",
+      "domain": "hawaiitelegraph.com",
       "country": "United States",
       "published": "2026-12-27T02:00:00+00:00"
      },
      {
-      "title": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba",
-      "url": "http://www.sitkasentinel.com/stories/dominican-republic-seizes-70000-gallons-of-diesel-from-ship-headed-to-cuba,195711",
-      "domain": "sitkasentinel.com",
+      "title": "LUNR Aerospace Announces Completion of Liquefied Natural Gas Run Tank for Anchor 1 , Progressing Toward ENGINE - 0 Test Preparation",
+      "url": "http://www.bostonstar.com/news/279526890/lunr-aerospace-announces-completion-of-liquefied-natural-gas-run-tank-for-anchor-1-progressing-toward-engine-0-test-preparation",
+      "domain": "bostonstar.com",
       "country": "United States",
-      "published": "2026-12-27T01:45:00+00:00"
+      "published": "2026-12-27T02:00:00+00:00"
      },
      {
-      "title": "Dominican Republic seizes 70 , 000 gallons of diesel from ship headed to Cuba - WSVN 7News | Miami News , Weather , Sports",
-      "url": "https://wsvn.com/news/us-world/dominican-republic-seizes-70000-gallons-of-diesel-from-ship-headed-to-cuba/",
-      "domain": "wsvn.com",
-      "country": "United States",
-      "published": "2026-12-27T01:45:00+00:00"
-     },
-     {
-      "title": "This factory tried to bring back  Made in America . Trump immigration crackdown hurt it",
-      "url": "https://www.texarkanagazette.com/news/2026/dec/26/this-factory-tried-to-bring-back-made-in-america/",
-      "domain": "texarkanagazette.com",
-      "country": "United States",
-      "published": "2026-12-26T23:30:00+00:00"
-     },
-     {
-      "title": "Dunelm 3p - an - hour to run  cosy  heated throw now £15  saves money on heating",
-      "url": "https://www.chroniclelive.co.uk/whats-on/shopping/dunelms-3p-hour-run-cosy-35092097",
-      "domain": "chroniclelive.co.uk",
-      "country": "United Kingdom",
-      "published": "2026-12-26T06:30:00+00:00"
-     },
-     {
-      "title": "Dunelm 3p - an - hour to run  cosy  heated throw now £15  saves money on heating",
-      "url": "https://www.bristolpost.co.uk/whats-on/shopping/dunelms-3p-hour-run-cosy-11292548",
-      "domain": "bristolpost.co.uk",
-      "country": "United Kingdom",
-      "published": "2026-12-26T06:30:00+00:00"
-     },
-     {
-      "title": "Dunelm 3p - an - hour to run  cosy  heated throw now £15  saves money on heating",
-      "url": "https://www.gazettelive.co.uk/whats-on/shopping/dunelms-3p-hour-run-cosy-35092097",
-      "domain": "gazettelive.co.uk",
-      "country": "United Kingdom",
-      "published": "2026-12-26T06:30:00+00:00"
-     },
-     {
-      "title": "Dunelm 3p - an - hour to run  cosy  heated throw now £15  saves money on heating",
-      "url": "https://www.dailypost.co.uk/whats-on/shopping/dunelms-3p-hour-run-cosy-35092097",
-      "domain": "dailypost.co.uk",
-      "country": "United Kingdom",
-      "published": "2026-12-26T06:30:00+00:00"
-     },
-     {
-      "title": "How Donald Trump Shaped Mark Carney Popularity in 2026",
-      "url": "https://www.newsweek.com/donald-trump-shaped-mark-carneys-popularity-2026-12860915",
-      "domain": "newsweek.com",
-      "country": "United States",
-      "published": "2026-12-25T12:00:00+00:00"
-     },
-     {
-      "title": "Sugar market forecasts price hikes , leaving candy customers with a bitter taste",
-      "url": "https://www.wvxu.org/2026-12-25/sugar-market-forecasts-price-hikes-leaving-candy-customers-with-a-bitter-taste",
-      "domain": "wvxu.org",
-      "country": "United States",
-      "published": "2026-12-25T12:00:00+00:00"
-     },
-     {
-      "title": "Let Cuba breathe !",
-      "url": "https://links.org.au/let-cuba-breathe",
-      "domain": "links.org.au",
-      "country": "Australia",
-      "published": "2026-12-25T10:15:00+00:00"
-     },
-     {
-      "title": "Trump signs bill that protects farmers and delays food aid cuts",
-      "url": "https://www.columbian.com/news/2026/dec/24/trump-signs-bill-that-protects-farmers-and-delays-food-aid-cuts/",
-      "domain": "columbian.com",
-      "country": "United States",
-      "published": "2026-12-24T16:45:00+00:00"
-     },
-     {
-      "title": "India economy still resilient , external sector gaining strength : RBI bulletin",
-      "url": "https://www.prokerala.com/news/articles/a1853253.html",
-      "domain": "prokerala.com",
-      "country": "India",
-      "published": "2026-12-24T16:45:00+00:00"
-     }
-    ],
-    "riesgos_climaticos": [
-     {
-      "title": "Putting Farmers First | Capital Newspaper",
-      "url": "https://capitalethiopia.com/2026/12/27/putting-farmers-first/",
-      "domain": "capitalethiopia.com",
-      "country": "Ethiopia",
-      "published": "2026-12-27T03:30:00+00:00"
-     },
-     {
-      "title": "Put food systems at centre of COP32 , former Costa Rican president urges Ethiopia",
-      "url": "https://capitalethiopia.com/2026/12/27/put-food-systems-at-centre-of-cop32-former-costa-rican-president-urges-ethiopia/",
-      "domain": "capitalethiopia.com",
-      "country": "Ethiopia",
-      "published": "2026-12-27T03:30:00+00:00"
-     },
-     {
-      "title": "Required Salvific Works : 100 More NT Passages",
-      "url": "https://www.patheos.com/blogs/davearmstrong/2026/12/required-salvific-works-100-more-nt-passages.html",
-      "domain": "patheos.com",
-      "country": "United States",
-      "published": "2026-12-27T02:45:00+00:00"
-     },
-     {
-      "title": "From monsoon shocks to shrinking farm share : How 2026 tested Indian agriculture and what must change in 2027",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/from-monsoon-shocks-to-shrinking-farm-share-how-2026-tested-indian-agriculture-and-what-must-change-in-2027/article71857211.ece",
-      "domain": "thehindubusinessline.com",
-      "country": "India",
-      "published": "2026-12-26T06:30:00+00:00"
-     },
-     {
-      "title": "Wine critic party tips : best bubbles and versatile red wine",
-      "url": "https://www.wellandtribune.ca/life/food-and-drink/a-wine-critic-s-guide-to-party-hosting/article_27923163-198d-54ad-99de-c785f87c516b.html",
-      "domain": "wellandtribune.ca",
-      "country": "Canada",
-      "published": "2026-12-24T16:45:00+00:00"
-     }
-    ],
-    "produccion_agroindustrial": [
-     {
-      "title": "Maggots on the menu : Fish farmers turn to cheap alternatives , safety concerns mount ( 2 )",
-      "url": "https://punchng.com/maggots-on-the-menu-fish-farmers-turn-to-cheap-alternatives-safety-concerns-mount-2/",
-      "domain": "punchng.com",
-      "country": "Nigeria",
-      "published": "2026-12-27T04:00:00+00:00"
-     },
-     {
-      "title": "Indian animal agriculture in 2026 : Key trends , challenges , and the road ahead for 2027",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-animal-agriculture-in-2026-key-trends-challenges-and-the-road-ahead-for-2027/article71857237.ece",
-      "domain": "thehindubusinessline.com",
-      "country": "India",
-      "published": "2026-12-26T06:30:00+00:00"
-     },
-     {
-      "title": "From monsoon shocks to shrinking farm share : How 2026 tested Indian agriculture and what must change in 2027",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/from-monsoon-shocks-to-shrinking-farm-share-how-2026-tested-indian-agriculture-and-what-must-change-in-2027/article71857211.ece",
-      "domain": "thehindubusinessline.com",
-      "country": "India",
-      "published": "2026-12-26T06:30:00+00:00"
-     },
-     {
-      "title": "Bangladesh ships first - ever consignment of brown eggs to Bhutan",
-      "url": "https://www.thedailystar.net/business/news/bangladesh-ships-first-ever-consignment-brown-eggs-bhutan-4368821",
-      "domain": "thedailystar.net",
-      "country": "Bangladesh",
-      "published": "2026-12-24T16:45:00+00:00"
-     },
-     {
-      "title": "RAWR Recalled One Lot of Chicken Eats Raw Cat Food After an FDA Sample Found Salmonellaat a Distributor . The Company Says Its Own Test Came Back Negative and Wants FDA Paperwork . Fifteen Months Ago It Was the Same Product , Bird Flu , a Dead Cat an...",
-      "url": "https://www.foodpoisonjournal.com/food-poisoning-information/rawr-recalled-one-lot-of-chicken-eats-raw-cat-food-after-an-fda-sample-found-salmonellaat-a-distributor-the-company-says-its-own-test-came-back-negative-and-wants-fdas-paperwork-fiftee/",
-      "domain": "foodpoisonjournal.com",
-      "country": "United States",
-      "published": "2026-12-24T16:00:00+00:00"
-     },
-     {
-      "title": "DATCP Secretary Romanski Concludes Decades of Public Service , Leaving Evers Administration with a Legacy of Investing in Agriculture and Connecting the Dots between Farmers , Businesses , and Consumers",
-      "url": "https://wncy.com/2026/12/24/datcp-secretary-romanski-concludes-decades-of-public-service-leaving-evers-administration-with-a-legacy-of-investing-in-agriculture-and-connecting-the-dots-between-farmers-businesses-and-consumers/",
-      "domain": "wncy.com",
-      "country": "United States",
-      "published": "2026-12-24T16:00:00+00:00"
+      "title": "Revenues swell , still unsafe tracks remain a concern",
+      "url": "https://tribune.com.pk/story/2647541/revenues-swell-still-unsafe-tracks-remain-a-concern",
+      "domain": "tribune.com.pk",
+      "country": "Pakistan",
+      "published": "2026-12-27T02:00:00+00:00"
      }
     ]
    },
    "errors": {
     "commodities_agricolas": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "energia": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "comercio_internacional": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "geopolitica": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
     "transporte_maritimo": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
-    "economia_mundial": "Sin respuesta tras 3 intentos: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=45)"
+    "riesgos_climaticos": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "produccion_agroindustrial": "Sin respuesta tras 3 intentos: HTTP 429 en https://api.gdeltproject.org/api/v2/doc/doc",
+    "economia_mundial": "GDELT: {\"articles\": [ { \"url\": \"https://www.cbc.ca/news/canada/prince-edward-island/pei-food-inflation-grocery-prices-levelled-off-9.7457094\", \"url_mobile\": \"\", \"title"
    }
   }
  }
