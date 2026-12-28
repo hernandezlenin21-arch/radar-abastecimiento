@@ -1,5 +1,22 @@
 [
  {
+  "id": "8fd02d69252f",
+  "indicator": "cp-ormuz",
+  "name": "Punto crítico logístico",
+  "group": "logistica",
+  "date": "2026-12-28",
+  "rule": "evento_riesgo",
+  "severity": "alto",
+  "title": "Estrecho de Ormuz: 1 titular(es) en las últimas horas",
+  "evidence": "Titular principal: “Iran says third tanker on fire after mine strike east of Hormuz | Hellenic Shipping News Worldwide” (hellenicshippingnews.com). Señal de prensa: confirmar con la autoridad o naviera.",
+  "action": "Consultar con navieras/agentes el impacto en tiempos de tránsito",
+  "source": "hellenicshippingnews.com",
+  "url": "https://www.hellenicshippingnews.com/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz/",
+  "frequency": "evento",
+  "official": false,
+  "first_seen": "2026-12-27T19:13:17-06:00"
+ },
+ {
   "indicator": "usd_index",
   "name": "Índice del dólar (amplio, nominal)",
   "group": "macro",
