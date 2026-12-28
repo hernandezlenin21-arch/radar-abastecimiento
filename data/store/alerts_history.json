@@ -1,5 +1,22 @@
 [
  {
+  "id": "b6980c674698",
+  "indicator": "cp-ormuz",
+  "name": "Punto crítico logístico",
+  "group": "logistica",
+  "date": "2026-12-28",
+  "rule": "evento_riesgo",
+  "severity": "alto",
+  "title": "Estrecho de Ormuz: 1 titular(es) en las últimas horas",
+  "evidence": "Titular principal: “First the Strait of Hormuz , now Straits of Florida : Cuba strike highlights another energy chokepoint” (fortune.com). Señal de prensa: confirmar con la autoridad o naviera.",
+  "action": "Consultar con navieras/agentes el impacto en tiempos de tránsito",
+  "source": "fortune.com",
+  "url": "https://fortune.com/2026/12/28/us-airstrike-cuba-straits-of-florida-yucatan-channel-shipping-routes-oil-lng-energy-exports/",
+  "frequency": "evento",
+  "official": false,
+  "first_seen": "2026-12-28T16:32:43-06:00"
+ },
+ {
   "id": "8fd02d69252f",
   "indicator": "cp-ormuz",
   "name": "Punto crítico logístico",
