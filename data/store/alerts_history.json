@@ -1,5 +1,22 @@
 [
  {
+  "id": "7731b452e175",
+  "indicator": "cp-mar_rojo",
+  "name": "Punto crítico logístico",
+  "group": "logistica",
+  "date": "2026-12-29",
+  "rule": "evento_riesgo",
+  "severity": "alto",
+  "title": "Mar Rojo / Bab el-Mandeb: 6 titular(es) en las últimas horas",
+  "evidence": "Titular principal: “Yemen Houthis claim attacks on energy facilities , airport in Saudi Arabia” (heraldglobe.com). Señal de prensa: confirmar con la autoridad o naviera.",
+  "action": "Consultar con navieras/agentes el impacto en tiempos de tránsito",
+  "source": "heraldglobe.com",
+  "url": "http://www.heraldglobe.com/news/279532421/yemen-houthis-claim-attacks-on-energy-facilities-airport-in-saudi-arabia",
+  "frequency": "evento",
+  "official": false,
+  "first_seen": "2026-12-29T17:43:10-06:00"
+ },
+ {
   "id": "f09b7b497393",
   "indicator": "cp-mar_rojo",
   "name": "Punto crítico logístico",
