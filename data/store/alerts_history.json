@@ -1,5 +1,21 @@
 [
  {
+  "indicator": "diesel_nyh",
+  "name": "Diésel ULSD (New York Harbor, mayorista)",
+  "group": "energia",
+  "date": "2026-12-29",
+  "source": "FRED — Federal Reserve Bank of St. Louis",
+  "url": "https://fred.stlouisfed.org/series/DDFUELNYH",
+  "frequency": "diaria",
+  "id": "3780520c93d4",
+  "rule": "cambio_7d",
+  "severity": "medio",
+  "title": "Diésel ULSD (New York Harbor, mayorista): -11.9% acumulado en 7 días",
+  "evidence": "0.90 (2026-12-22) → 0.79. Umbral ±8.0%.",
+  "action": "Evaluar adelantar compras o negociar precio con proveedores.",
+  "first_seen": "2026-12-30T13:22:42-06:00"
+ },
+ {
   "id": "97612c7e1c55",
   "indicator": "cp-mar_rojo",
   "name": "Punto crítico logístico",
