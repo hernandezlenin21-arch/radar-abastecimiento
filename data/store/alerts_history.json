@@ -1,5 +1,22 @@
 [
  {
+  "id": "cfd96c020c85",
+  "indicator": "cp-ormuz",
+  "name": "Punto crítico logístico",
+  "group": "logistica",
+  "date": "2026-12-31",
+  "rule": "evento_riesgo",
+  "severity": "alto",
+  "title": "Estrecho de Ormuz: 1 titular(es) en las últimas horas",
+  "evidence": "Titular principal: “Hormuz attacks boosted the Gulf Coast importance . Cuba attacks expose its vulnerability .” (peakoil.com). Señal de prensa: confirmar con la autoridad o naviera.",
+  "action": "Consultar con navieras/agentes el impacto en tiempos de tránsito",
+  "source": "peakoil.com",
+  "url": "https://peakoil.com/publicpolicy/hormuz-attacks-boosted-the-gulf-coasts-importance-cuba-attacks-expose-its-vulnerability",
+  "frequency": "evento",
+  "official": false,
+  "first_seen": "2026-12-31T17:39:55-06:00"
+ },
+ {
   "indicator": "diesel_nyh",
   "name": "Diésel ULSD (New York Harbor, mayorista)",
   "group": "energia",
