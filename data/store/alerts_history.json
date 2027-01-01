@@ -1,5 +1,22 @@
 [
  {
+  "id": "24eb693d915d",
+  "indicator": "cp-ormuz",
+  "name": "Punto crítico logístico",
+  "group": "logistica",
+  "date": "2027-01-01",
+  "rule": "evento_riesgo",
+  "severity": "alto",
+  "title": "Estrecho de Ormuz: 2 titular(es) en las últimas horas",
+  "evidence": "Titular principal: “Strait of Hormuz traffic remains 81 % below pre - war levels amid war , blockades in 2026” (article.wn.com). Señal de prensa: confirmar con la autoridad o naviera.",
+  "action": "Consultar con navieras/agentes el impacto en tiempos de tránsito",
+  "source": "article.wn.com",
+  "url": "https://article.wn.com/view/2027/01/01/Strait_of_Hormuz_traffic_remains_81_below_prewar_levels_amid/",
+  "frequency": "evento",
+  "official": false,
+  "first_seen": "2027-01-01T11:29:34-06:00"
+ },
+ {
   "id": "46661fa1427c",
   "indicator": "cp-ormuz",
   "name": "Punto crítico logístico",
