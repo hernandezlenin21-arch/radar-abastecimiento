@@ -1,5 +1,38 @@
 [
  {
+  "id": "46661fa1427c",
+  "indicator": "cp-ormuz",
+  "name": "Punto crítico logístico",
+  "group": "logistica",
+  "date": "2027-01-01",
+  "rule": "evento_riesgo",
+  "severity": "alto",
+  "title": "Estrecho de Ormuz: 4 titular(es) en las últimas horas",
+  "evidence": "Titular principal: “Two Indians missing after attack on oil tanker with 13 nationals in Hormuz” (rediff.com). Señal de prensa: confirmar con la autoridad o naviera.",
+  "action": "Consultar con navieras/agentes el impacto en tiempos de tránsito",
+  "source": "rediff.com",
+  "url": "https://www.rediff.com/news/report/two-indians-missing-after-attack-on-oil-tanker-with-13-nationals-in-hormuz/20270101.htm",
+  "frequency": "evento",
+  "official": false,
+  "first_seen": "2027-01-01T01:01:15-06:00"
+ },
+ {
+  "indicator": "usd_index",
+  "name": "Índice del dólar (amplio, nominal)",
+  "group": "macro",
+  "date": "2026-12-24",
+  "source": "FRED — Federal Reserve Bank of St. Louis",
+  "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
+  "frequency": "diaria",
+  "id": "45401fa7c8fa",
+  "rule": "dato_obsoleto",
+  "severity": "informativo",
+  "title": "Índice del dólar (amplio, nominal): dato sin actualizar (8 días)",
+  "evidence": "Última observación 2026-12-24; frecuencia esperada diaria.",
+  "action": "Revisar el estado del conector o la publicación de la fuente.",
+  "first_seen": "2027-01-01T01:01:15-06:00"
+ },
+ {
   "id": "cfd96c020c85",
   "indicator": "cp-ormuz",
   "name": "Punto crítico logístico",
